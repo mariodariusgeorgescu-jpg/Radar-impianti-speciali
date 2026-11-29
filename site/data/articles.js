@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-11-28T23:39:37.189344+00:00",
+ "updated": "2026-11-29T07:24:26.902067+00:00",
  "articles": [
+  {
+   "id": "4dcf5dbfd380",
+   "title": "Case Green, l’Italia in ritardo: Bruxelles invia un parere motivato",
+   "title_original": "Case Green, l’Italia in ritardo: Bruxelles invia un parere motivato",
+   "url": "https://www.lamiafinanza.it/2026/11/case-green-litalia-in-ritardo-bruxelles-invia-un-parere-motivato/",
+   "source": "La Mia Finanza",
+   "date": "2026-11-28T12:26:00+00:00",
+   "added": "2026-11-29T07:24:26.902067+00:00",
+   "image": "https://www.lamiafinanza.it/wp-content/uploads/2026/11/case-green-litalia-in-ritardo-bruxelles-invia-un-parere-motivato.png",
+   "summary": [
+    "A metà novembre 2026 l’Italia non aveva ancora un decreto per recepire la direttiva europea Case Green (UE 2024/1275), il cui termine era scaduto il 29 maggio 2026.",
+    "A Bruxelles manca anche la bozza del Piano nazionale di ristrutturazione degli edifici, attesa entro il 31 dicembre 2025.",
+    "Il Piano definitivo è dovuto entro il 31 dicembre 2026.",
+    "Per gli immobili non residenziali, invece, la direttiva prevede soglie minime nazionali e la riqualificazione del 16% degli edifici meno efficienti entro il 2030 e del 26% entro il 2033."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "1c5ad1cc3c0f",
    "title": "Basler presenta un sistema semplice per il controllo di obiettivi e illuminatori tramite la telecamera",
