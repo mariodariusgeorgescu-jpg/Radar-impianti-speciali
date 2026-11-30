@@ -1,6 +1,73 @@
 {
- "updated": "2026-11-29T17:49:19.287680+00:00",
+ "updated": "2026-11-30T00:12:20.074125+00:00",
  "articles": [
+  {
+   "id": "8406bb8f87e6",
+   "title": "Sistema EVAC per la Stazione AV Napoli Afragola",
+   "title_original": "Sistema EVAC per la Stazione AV Napoli Afragola",
+   "url": "https://www.secsolution.com/notizia.asp?id=22250&c=6",
+   "source": "SecSolution",
+   "date": "2026-11-30T00:12:20.074125+00:00",
+   "added": "2026-11-30T00:12:20.074125+00:00",
+   "image": "https://www.secsolution.com/pict/news/22250.jpg",
+   "summary": [
+    "La Stazione AV Napoli Afragola, gestita da RFI S.p.A., è un’infrastruttura strategica per l’alta velocità, con oltre un milione di viaggiatori all’anno. Gli ampi spazi architettonici, i flussi continui di passeggeri e la complessità acustica degli ambienti richiedono sistemi di sicurezza capaci di assicurare comunicazioni di emergenza tempestive e intelligibili.",
+    "L’esigenza del committente era dunque realizzare un impianto di evacuazione vocale affidabile, conforme alle normative vigenti e integrato con i sistemi di sicurezza esistenti, completando l’intervento in tempi particolarmente ridotti e senza interferire con l’operatività della stazione."
+   ],
+   "refs": [],
+   "categories": [
+    "evac"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "9ddc34a88cec",
+   "title": "Controllo accessi: se il badge e' lo smartphone",
+   "title_original": "Controllo accessi: se il badge e' lo smartphone",
+   "url": "https://www.secsolution.com/articolo.asp?id=1663",
+   "source": "SecSolution",
+   "date": "2026-11-30T00:12:20.074125+00:00",
+   "added": "2026-11-30T00:12:20.074125+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1663.jpg",
+   "summary": [
+    "Lo smartphone al posto del badge o del transponder.",
+    "Nei sistemi elettronici di controllo accessi è sempre più diffuso l’impiego dei dispositivi mobili (cellulari, smartwatch, tablet ecc.) in sostituzione del badge fisico.",
+    "Un sistema elettronico di controllo accessi riconosce gli utenti che chiedono di entrare e uscire nell’ambito di un edificio o di un’area riservata attraverso la verifica di un oggetto che il soggetto detiene, un codice personale (PIN) oppure una caratteristica biometrica individuale.",
+    "Con lo smartphone il modo di operare è simile al badge mentre le tecnologie di comunicazione disponibili sono tre: NFC (Near Field Communication), BLE (Bluetooth Low Energy) e QR code (lettura ottica)."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "f17e23cda9f9",
+   "title": "Rivelazione incendi: l'evoluzione tecnologica per i mercati ad alta complessita'",
+   "title_original": "Rivelazione incendi: l'evoluzione tecnologica per i mercati ad alta complessita'",
+   "url": "https://www.secsolution.com/intervista.asp?id=363",
+   "source": "SecSolution",
+   "date": "2026-11-30T00:12:20.074125+00:00",
+   "added": "2026-11-30T00:12:20.074125+00:00",
+   "image": "https://www.secsolution.com/pict/interviste/363.jpg",
+   "summary": [
+    "Dal modello di approccio al mercato alla tecnologia di early fire detection utilizzata, Thermostick ha fatto della non convenzionalità la propria cifra distintiva.",
+    "Forte di oltre sessant’anni anni di esperienza nella rivelazione incendio, negli ultimi anni l’azienda sta attraversando una nuova fase di crescita che la vede sempre più attiva all’estero e in tutti quegli ambiti applicativi più complessi.",
+    "Con oltre 60 anni di attività, Thermostick è un’azienda storica nella rivelazione incendio.",
+    "Siamo riusciti a introdurre i nostri sistemi di rivelazione lineare di temperatura intercettando una nuova esigenza di sicurezza: il trasporto delle auto elettriche, più vulnerabili al surriscaldamento in caso di malfunzionamento delle batterie."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "4dcf5dbfd380",
    "title": "Case Green, l’Italia in ritardo: Bruxelles invia un parere motivato",
