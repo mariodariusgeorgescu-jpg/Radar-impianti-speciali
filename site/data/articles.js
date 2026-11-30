@@ -1,6 +1,48 @@
 window.NEWS_DATA = {
- "updated": "2026-11-30T08:19:10.079016+00:00",
+ "updated": "2026-11-30T22:31:30.110011+00:00",
  "articles": [
+  {
+   "id": "7f4779c946ba",
+   "title": "Modulo rilevatore di fumo UL-217 con rilevamento di disturbi",
+   "title_original": "UL-217 Smoke Detector Module with Nuisance Detection",
+   "url": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
+   "source": "EE Times",
+   "date": "2026-11-30T07:00:00+00:00",
+   "added": "2026-11-30T22:31:30.110011+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.t6yIWuXfn5RsP11cOrbP9Q&pid=News",
+   "summary": [
+    "I moderni rilevatori di fumo devono rilevare rapidamente più tipi di incendio evitando i falsi allarmi causati da attività quotidiane come cucinare. Questo documento spiega..."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "d01344f1264d",
+   "title": "A Formigine oltre 210 telecamere e 28 varchi di lettura targhe attivi sul territorio",
+   "title_original": "A Formigine oltre 210 telecamere e 28 varchi di lettura targhe attivi sul territorio",
+   "url": "https://www.sassuolo2000.it/2026/11/30/a-formigine-oltre-210-telecamere-e-28-varchi-di-lettura-targhe-attivi-sul-territorio/",
+   "source": "Sassuolo 2000",
+   "date": "2026-11-30T06:22:00+00:00",
+   "added": "2026-11-30T22:31:30.110011+00:00",
+   "image": "https://www.sassuolo2000.it/img/2026/11/Videosorveglianza-Formigine.jpg",
+   "summary": [
+    "Il sistema di videosorveglianza del Comune di Formigine supera oggi quota 214 telecamere attive e 28 varchi OCR per la lettura automatica delle targhe, distribuiti tra il capoluogo e le frazioni.",
+    "Questo assetto è il risultato degli investimenti realizzati dall’Amministrazione comunale per potenziare la rete tecnologica a presidio del territorio e si accompagna ora all’aggiornamento del quadro normativo interno, grazie anche all’approvazione all’unanimità in Consiglio comunale del nuovo Regolamento per la disciplina della videosorveglianza.",
+    "La revisione del regolamento nasce anche dall’esigenza di disciplinare le nuove strumentazioni entrate nella disponibilità dell’Ente, come le bodycam oltre che per meglio gestire le attività di polizia giudiziaria e stradale in base alle attuali normative in vigore."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "0227ace91ab4",
    "title": "Più sicurezza con la videoanalisi del trasporto pubblico",
