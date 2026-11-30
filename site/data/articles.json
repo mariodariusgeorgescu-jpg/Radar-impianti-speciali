@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-30T00:12:20.074125+00:00",
+ "updated": "2026-11-30T08:19:10.079016+00:00",
  "articles": [
+  {
+   "id": "0227ace91ab4",
+   "title": "Più sicurezza con la videoanalisi del trasporto pubblico",
+   "title_original": "Più sicurezza con la videoanalisi del trasporto pubblico",
+   "url": "https://www.impiantinews.it/sicurezza/realizzazioni/piu-sicurezza-con-la-videoanalisi-del-trasporto-pubblico/",
+   "source": "Impianti News",
+   "date": "2026-11-30T06:00:59+00:00",
+   "added": "2026-11-30T08:19:10.079016+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/composizione-impianto_5_26-e1795008911528-1024x731.png",
+   "summary": [
+    "Home » Più sicurezza con la videoanalisi del trasporto pubblico I sistemi di videosorveglianza evolu­ta, che utilizzano l’intelligenza arti­ficiale per il monitoraggio continuo di mezzi e fermate, offrono strumen­ti fondamentali per lo sviluppo di mo­delli di gestione più sicuri ed efficienti.",
+    "Il trasporto pubblico opera spesso in contesti ad alta complessità operativa, in cui bisogna garantire sicurezza di personale e passeggeri, rispetto delle normative, continuità del servizio e qualità dell’esperienza degli utenti, senza compromessi per la rapidità d’intervento, che può fare la differenza tra un banale incidente e un evento drammatico."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0e7a91b5a123",
+   "title": "Passione e innovazione dal 1945",
+   "title_original": "Passione e innovazione dal 1945",
+   "url": "https://www.impiantinews.it/elettro/produzione/passione-e-innovazione-dal-1945/",
+   "source": "Impianti News",
+   "date": "2026-11-30T06:00:29+00:00",
+   "added": "2026-11-30T08:19:10.079016+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/produz_Vimar_9_26_1-e1794904118848.jpg",
+   "summary": [
+    "Da oltre 80 anni Vimar porta avanti una storia fatta di Made in Italy, innovazione e attenzione alle evoluzioni del mercato.",
+    "Ne parliamo con Gian Carlo Corvi, responsabile marketing operativo e comunicazione vimar, per scoprire strategie, novità e prospettive future.",
+    "«Le principali novità di Vimar riguardano gli investimenti nell’innovazione tecnologica, nelle soluzioni smart home e IoT e nella sostenibilità, oltre che nelle innovazioni produttive.",
+    "«Come sempre Vimar propone nuovi prodotti sul mercato e, anche quest’anno, ci saranno interessanti novità nelle soluzioni per la gestione integrata ed efficiente dell’edificio."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "8406bb8f87e6",
    "title": "Sistema EVAC per la Stazione AV Napoli Afragola",
