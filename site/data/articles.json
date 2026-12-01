@@ -1,6 +1,141 @@
 {
- "updated": "2026-11-30T22:31:30.110011+00:00",
+ "updated": "2026-12-01T16:02:15.943364+00:00",
  "articles": [
+  {
+   "id": "7639214e3105",
+   "title": "IC Intracom. Una gamma rack per tutte le esigenze di installazione",
+   "title_original": "IC Intracom. Una gamma rack per tutte le esigenze di installazione",
+   "url": "https://www.impiantinews.it/elettro/elettro-2026-speciale-innovazione/ic-intracom-una-gamma-rack-per-tutte-le-esigenze-di-installazione/",
+   "source": "Impianti News",
+   "date": "2026-12-01T13:36:46+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/PR_-IC_Intracom-_10_26_1-1024x614.png",
+   "summary": [
+    "Una gamma rack per tutte le esigenze di installazione Un punto rete in ufficio, una sala server, un impianto industriale: le esigenze cambiano, così come le soluzioni necessarie.",
+    "Gli armadi rack Techly Professional presidiano contesti installativi differenti: dal networking agli ambienti più complessi.",
+    "Un’evoluzione che trova riscontro nella gamma Techly Professional, brand di IC Intracom Italia, che comprende famiglie di armadi dedicate al networking, alle infrastrutture server, agli impianti audio video, agli ambienti industriali e alla distribuzione della fibra ottica.",
+    "L’innovazione non riguarda solo l’introduzione di una nuova tecnologia, ma anche la capacità di far evolvere prodotti e soluzioni consolidate interpretando le nuove esigenze del mercato»."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ce83268ac557",
+   "title": "Hager Bocchiotti. Approccio all-in-one per il controllo centralizzato delle camere",
+   "title_original": "Hager Bocchiotti. Approccio all-in-one per il controllo centralizzato delle camere",
+   "url": "https://www.impiantinews.it/elettro/elettro-2026-speciale-innovazione/hager-bocchiotti-approccio-all-in-one-per-il-controllo-centralizzato-delle-camere/",
+   "source": "Impianti News",
+   "date": "2026-12-01T13:36:45+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/Speciale_Hager-_10_26_1-e1796027563870-1024x728.png",
+   "summary": [
+    "Approccio all-in-one per il controllo centralizzato delle camere Con i Room Controller KNX Secure TYFS808H e TYFS816L, Hager Bocchiotti integra le principali funzioni delle camere d’hotel in un’unica soluzione, semplificando progettazione, installazione e gestione, all’insegna di comfort ed efficienza energetica.",
+    "Per rispondere a questa esigenza, Hager Bocchiotti ha ampliato la propria offerta KNX Secure con i Room Controller TYFS808H e TYFS816L, sviluppati specificamente per il settore hospitality e pensati per concentrare in un unico dispositivo il controllo delle principali funzioni della camera.",
+    "L’approccio all-in-one rappresenta uno dei punti di forza della soluzione."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0d48cff034ea",
+   "title": "Vimar. Soluzioni digitali evolute per l’hospitality del futuro",
+   "title_original": "Vimar. Soluzioni digitali evolute per l’hospitality del futuro",
+   "url": "https://www.impiantinews.it/elettro/elettro-2026-speciale-innovazione/vimar-soluzioni-digitali-evolute-per-lhospitality-del-futuro/",
+   "source": "Impianti News",
+   "date": "2026-12-01T13:36:41+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/PR_Vimar_10_26_3.jpg",
+   "summary": [
+    "Soluzioni digitali evolute per l’hospitality del futuro Con View Suite e le nuove soluzioni per il controllo accessi, Vimar offre una piattaforma completa per la gestione intelligente delle strutture ricettive, migliorando efficienza operativa ed esperienza degli ospiti.",
+    "Nel settore Hospitality, Vimar si distingue per un’offerta completa dedicata all’automazione di camera e alla supervisione dell’intera struttura ricettiva, garantendo al contempo una perfetta coerenza estetica tra tutti i dispositivi.",
+    "Tra le novità dedicate al controllo accessi si distingue il nuovo pannello fuoriporta Tactil che, basato su tecnologia KNX Secure, coniuga design, sicurezza e semplicità d’uso.",
+    "«Dai boutique hotel alle catene alberghiere, Vimar offre soluzioni flessibili per le esigenze della struttura e degli attori coinvolti."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "b22087831a25",
+   "title": "Videx. L’inizio di una nuova era per il controllo accessi wireless",
+   "title_original": "Videx. L’inizio di una nuova era per il controllo accessi wireless",
+   "url": "https://www.impiantinews.it/elettro/elettro-2026-speciale-innovazione/videx-linizio-di-una-nuova-era-per-il-controllo-accessi-wireless/",
+   "source": "Impianti News",
+   "date": "2026-12-01T13:36:41+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/PR_-Videx_10_26_1-scaled-e1796036169184.jpg",
+   "summary": [
+    "L’inizio di una nuova era per il controllo accessi wireless Videx ridefinisce il concetto di controllo accessi wireless con Era GSM, una soluzione compatta e versatile che sfrutta la rete mobile per gestire chiamate, aperture e utenti senza cablaggi, garantendo massima flessibilità installativa e gestione da remoto.",
+    "Videx lancia Era GSM, il posto esterno della serie Era con tecnologia GSM.",
+    "L’app SMS Wizard permette a utenti e amministratori di effettuare rapidamente modifiche a numeri telefonici, codici e utenti registrati.",
+    "La piattaforma GSM Cloud consente inoltre di programmare, monitorare e gestire da remoto più dispositivi Videx da qualsiasi luogo, offrendo un controllo centralizzato ed efficiente."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "efea59ed7aed",
+   "title": "Fracarro. Semplicità e affidabilità per ogni rete grazie agli switch unmanaged",
+   "title_original": "Fracarro. Semplicità e affidabilità per ogni rete grazie agli switch unmanaged",
+   "url": "https://www.impiantinews.it/elettro/elettro-2026-speciale-innovazione/fracarro-semplicita-e-affidabilita-per-ogni-rete-grazie-agli-switch-unmanaged/",
+   "source": "Impianti News",
+   "date": "2026-12-01T13:36:41+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/Screenshot-2026-11-27-alle-12.19.00.png",
+   "summary": [
+    "Semplicità e affidabilità per ogni rete grazie agli switch unmanaged Connessioni stabili, installazione immediata e massima praticità d’impiego: la gamma di switch ethernet unmanaged Fracarro offre soluzioni efficienti per realizzare reti cablate in ambito residenziale e professionale, anche con modelli dotati di tecnologia PoE+.",
+    "Per rispondere a queste esigenze, Fracarro arricchisce la propria offerta Networking con una gamma di switch Ethernet unmanaged, progettata per semplificare la realizzazione di reti cablate e garantire prestazioni affidabili nelle installazioni di piccole e medie dimensioni. l principale punto di forza degli switch unmanaged è la semplicità di utilizzo."
+   ],
+   "refs": [],
+   "categories": [
+    "cablaggio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "044f6b38ce0a",
+   "title": "Midya Smart: Sicurezza Smart per spazi compatti",
+   "title_original": "Midya Smart: Sicurezza Smart per spazi compatti",
+   "url": "https://www.secsolution.com/newsletterweb4.asp?id=2415",
+   "source": "SecSolution",
+   "date": "2026-12-01T02:00:00+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://www.secsolution.com/pict/imgrss/2026-12-01_Combivox.jpg",
+   "summary": [
+    "Midya Smart è la centrale di allarme Combivox 8 zone, con comunicatore 4G/LTE integrato, che rivoluziona il concetto di Sicurezza per spazi compatti, dal design rinnovato per una collocazione in qualsiasi ambiente.",
+    "La centrale Midya si evolve e diventa Smart, con nuove prestazioni avanzate grazie alle funzioni Macro, domotiche e di videoverifica.",
+    "Con il modulo Fast Web Video la centrale Midya Smart è in grado gestire le telecamere (NVR) con IA, come zone virtuali e/o associate a zone reali; comando/gestione dispositivi IP tramite stringhe.",
+    "Programmazione telecamere direttamente da software programmazione centrali."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "7f4779c946ba",
    "title": "Modulo rilevatore di fumo UL-217 con rilevamento di disturbi",
@@ -218,6 +353,28 @@
    "refs": [],
    "categories": [
     "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "d6e6af04a689",
+   "title": "Palestre sospese ad Aprilia: Tiligna (Agire) e Zingaretti (PD) contro lo stop delle Commissarie.",
+   "title_original": "Palestre sospese ad Aprilia: Tiligna (Agire) e Zingaretti (PD) contro lo stop delle Commissarie.",
+   "url": "https://www.studio93.it/palestre-sospese-ad-aprilia-tiligna-agire-e-zingaretti-pd-contro-lo-stop-delle-commissarie",
+   "source": "studio93",
+   "date": "2026-11-28T06:43:00+00:00",
+   "added": "2026-12-01T16:02:15.943364+00:00",
+   "image": "https://cdn12.webmaster360.it/2026/11/covers/01M8H6B24DEFDBYHV97CC0S2GQ.jpg",
+   "summary": [
+    "Chiusi senza preavviso gli impianti comunali per verifiche sulla SCIA antincendio: oltre mille atleti e società sportive fuori a stagione in corso, chiesti il riesame del provvedimento e un tavolo urgente.",
+    "La nota di Davide Tiligna del movimento “AGIRE – Idee e Territorio”: «Da oggi le associazioni sportive di Aprilia sono di nuovo fuori dalle palestre.",
+    "Gli obblighi antincendio per le palestre non nascono oggi: se l'uso pomeridiano richiede adempimenti in più, vanno messi in ordine prima di assegnare gli spazi, non a stagione in corso, scaricando il peso su chi lo sport lo tiene in piedi."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": false,
    "lang": "it",
