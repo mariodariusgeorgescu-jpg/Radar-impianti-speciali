@@ -1,6 +1,74 @@
 window.NEWS_DATA = {
- "updated": "2026-12-01T16:02:15.943364+00:00",
+ "updated": "2026-12-02T15:06:49.862820+00:00",
  "articles": [
+  {
+   "id": "f822b6c78253",
+   "title": "Monopoli, 600mila euro per videosorveglianza e fibra ottica. Nuove telecamere in città",
+   "title_original": "Monopoli, 600mila euro per videosorveglianza e fibra ottica. Nuove telecamere in città",
+   "url": "https://www.link24.it/monopoli-600mila-euro-per-videosorveglianza-e-fibra-ottica-nuove-telecamere-in-citta/",
+   "source": "link24",
+   "date": "2026-12-02T05:40:00+00:00",
+   "added": "2026-12-02T15:06:49.862820+00:00",
+   "image": "https://www.link24.it/wp-content/uploads/2020/02/piazza-lyss.jpeg",
+   "summary": [
+    "È stato sottoscritto il 30 novembre 2026 il contratto d’appalto relativo ai lavori di messa a norma della videosorveglianza comunale e all’attivazione della rete in fibra ottica cittadina.",
+    "Un intervento dal valore complessivo di 600mila euro, finalizzato a riattivare il sistema di videosorveglianza esistente, adeguarlo alle normative vigenti e potenziarne la copertura attraverso l’installazione di nuove telecamere.",
+    "Il progetto prevede, oltre alla riattivazione e all’adeguamento degli impianti esistenti, la realizzazione di nuovi punti di videosorveglianza e l’attivazione di una rete di trasmissione dati in fibra ottica che coprirà l’intera città."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "f3cef12b1b4f",
+   "title": "Videosorveglianza: il Garante torna su informativa e conservazione immagini",
+   "title_original": "Videosorveglianza: il Garante torna su informativa e conservazione immagini",
+   "url": "https://www.secsolution.com/notizia.asp?id=22256&c=4",
+   "source": "SecSolution",
+   "date": "2026-12-02T03:30:00+00:00",
+   "added": "2026-12-02T15:06:49.862820+00:00",
+   "image": "https://www.secsolution.com/pict/news/22256.jpg",
+   "summary": [
+    "Un recente provvedimento del Garante Privacy riporta al centro dell'attenzione il tema della videosorveglianza e della conservazionedelle immagini registrate.",
+    "Il caso riguarda un impianto installato all'interno di una struttura sportiva e si è concluso con una sanzione nei confronti del titolare del trattamento.",
+    "La decisione offre un'occasione per riflettere sull'equilibrio tra esigenze di sicurezza, tutela del patrimonio e protezione dei dati personali, tema destinato a rimanere centrale per progettisti, installatori e utilizzatori di sistemi di videosorveglianza.",
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia"
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "e06420fb4aa6",
+   "title": "Trieste: 900mila euro per sistemi antintrusione",
+   "title_original": "Trieste: 900mila euro per sistemi antintrusione",
+   "url": "https://www.secsolution.com/notizia.asp?id=22258&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-02T03:00:00+00:00",
+   "added": "2026-12-02T15:06:49.862820+00:00",
+   "image": "https://www.secsolution.com/pict/news/22258.jpg",
+   "summary": [
+    "Oltre 900mila euro aggiuntivi saranno destinati ai sistemi antintrusione nelle abitazioni di Trieste.",
+    "L'annuncio è stato presentato dall'assessore regionale alla Sicurezza Pierpaolo Roberti insieme all'assessore comunale Caterina de Gavardo.",
+    "Per il settore della sicurezza si tratta di un segnale importante, perché l'iniziativa potrebbe incentivare ulteriori investimenti in sistemi antintrusione e sicurezza residenziale.",
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "7639214e3105",
    "title": "IC Intracom. Una gamma rack per tutte le esigenze di installazione",
