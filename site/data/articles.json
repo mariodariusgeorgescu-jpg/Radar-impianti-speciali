@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-02T15:06:49.862820+00:00",
+ "updated": "2026-12-03T17:16:59.916897+00:00",
  "articles": [
+  {
+   "id": "8c5ab1846b6e",
+   "title": "Il canoista sponsorizzato dalla VMS Co. fa un'offerta per la selezione olimpica",
+   "title_original": "VMS Co. sponsored canoeist makes bid for Olympic selection",
+   "url": "https://securityjournaluk.com/vms-canoeist-makes-bid-for-olympic-selection/",
+   "source": "Security Journal UK",
+   "date": "2026-12-03T12:29:38+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/VMS-Co.-sponsored-canoeist-makes-bid-for-Olympic-selection.jpg",
+   "summary": [
+    "Il canoista britannico e aspirante alle Olimpiadi del 2028, Peter Linksted, sponsorizzato da Video Management Servers (VMS Co.), ha raggiunto tutti i suoi obiettivi per la stagione 2026. Dopo un intervento chirurgico alla spalla alla fine del 2024, è tornato nella squadra britannica e nelle competizioni internazionali. Il momento clou del suo anno è stato l'oro ai Campionati mondiali di canoa slalom ICF con i compagni di squadra britannici Adam Burgess e Ryan Westley.",
+    "Peter ha dichiarato: \"Mi sono piaciute le serie di Coppa del Mondo 2026 in Slovenia, Repubblica Ceca, Germania, Francia e Spagna, compresi gli eventi che contribuiscono alla qualificazione olimpica. Ai Campionati Europei in Italia, mi sono qualificato con un ottimo 12° posto, ma un errore in semifinale ha messo fine alla mia corsa, a ricordarmi di quanto brutale e spietata possa essere la competizione in canoa."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "82fb89aed64f",
+   "title": "Canale ICT: dieci trend che ridisegneranno il mercato nel 2027",
+   "title_original": "Canale ICT: dieci trend che ridisegneranno il mercato nel 2027",
+   "url": "https://www.secsolution.com/notizia.asp?id=22259&c=8",
+   "source": "SecSolution",
+   "date": "2026-12-03T02:30:00+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://www.secsolution.com/pict/news/22259.jpg",
+   "summary": [
+    "Dal boom dell'intelligenza artificiale alla stretta della NIS2, passando per robotica, servizi gestiti e convergenza tra sicurezza fisica e digitale.",
+    "Sono questi alcuni dei temi emersi durante l'ICT Solutions Day di Allnet.Italia, che offrono una fotografia delle trasformazioni che attendono il canale ICT nei prossimi mesi.",
+    "Tuttavia, con il progressivo esaurimento della spinta garantita dal PNRR e l'entrata nella fase operativa degli obblighi previsti dalla direttiva NIS2, partner, system integrator e managed service provider saranno chiamati a individuare nuove leve di crescita e a rafforzare il proprio ruolo consulenziale.",
+    "In questo scenario la NIS2 rappresenta non solo un obbligo normativo, ma anche un'opportunità per sviluppare nuovi servizi legati a compliance, gestione del rischio e resilienza."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ae9c5bcd3588",
+   "title": "HANWHA VISION: iniettori PoE industriali",
+   "title_original": "HANWHA VISION: iniettori PoE industriali",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22273&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-03T02:00:00+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://www.secsolution.com/pict/news/22273.jpg",
+   "summary": [
+    "Gli iniettori Smart Network Industrial (SNI) Power over Ethernet (PoE) sono progettati per semplificare le installazioni delle telecamere e garantire prestazioni affidabili in ambienti esigenti.",
+    "La gamma SNI include l'iniettore industriale SNI-1PI-PS90-UK PoE e l'iniettore ibrido multimediale industriale SNI-2HMC-PS90-UK PoE; l'iniettore industriale SNI-1PI-PS90-EU PoE e l'iniettore ibrido multimediale industriale SNI-2HMC-PS90-EU PoE incorporano spine UE.",
+    "Supportando requisiti di potenza PoE da 15W a 90W, gli iniettori offrono una soluzione versatile per alimentare una vasta gamma di telecamere di rete Hanwha Vision, inclusi modelli con esigenze di potenza elevate."
+   ],
+   "refs": [],
+   "categories": [
+    "cablaggio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "8174f0fdb4ef",
+   "title": "Monopoli, firmato il contratto da 600mila euro per la nuova videosorveglianza e la fibra ottica",
+   "title_original": "Monopoli, firmato il contratto da 600mila euro per la nuova videosorveglianza e la fibra ottica",
+   "url": "https://italiafreepress.it/monopolipress/monopoli-firmato-il-contratto-da-600mila-euro-per-la-nuova-videosorveglianza-e-la-fibra-ottica/",
+   "source": "italiafreepress.it",
+   "date": "2026-12-03T01:53:00+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://italiafreepress.it/wp-content/uploads/2021/04/telecamere_per_videosorveglianza.jpg",
+   "summary": [
+    "Torna a essere operativo e si rinnova il sistema di telecamere cittadine a Monopoli.",
+    "Il 30 novembre 2026 è stato infatti sottoscritto il contratto d’appalto per i lavori di adeguamento normativo della videosorveglianza comunale e per l’attivazione della rete cittadina in fibra ottica.",
+    "Il nuovo progetto punta a superare queste criticità, realizzando un’infrastruttura aggiornata che permetta una corretta gestione dei filmati e il loro eventuale impiego anche in ambito giudiziario.",
+    "Tra le principali novità spiccano l’introduzione della lettura delle targhe in punti strategici e il monitoraggio mirato delle zone di maggiore aggregazione, così da rafforzare la sicurezza urbana anche a supporto dei flussi turistici."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "3535636cd693",
+   "title": "POSTE ITALIANE: IN PROVINCIA DI GORIZIA 172 TELECAMERE E 37 SISTEMI DI SICUREZZA PER PROTEGGERE UFFICI POSTALI…",
+   "title_original": "POSTE ITALIANE: IN PROVINCIA DI GORIZIA 172 TELECAMERE E 37 SISTEMI DI SICUREZZA PER PROTEGGERE UFFICI POSTALI, SEDI DIREZIONALI E ATM POSTAMAT",
+   "url": "https://www.nordestnews.it/2026/12/03/poste-italiane-in-provincia-di-gorizia-172-telecamere-e-37-sistemi-di-sicurezza-per-proteggere-uffici-postali-sedi-direzionali-e-atm-postamat/",
+   "source": "nordestnews.it",
+   "date": "2026-12-02T16:00:00+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "",
+   "summary": [
+    "Inserito da Paolo Bencich | Dic 3, 2026 | Senza categoria | 0 | Ben 172 telecamere, 37 impianti antintrusione e 44 impianti di videosorveglianza proteggono quotidianamente 35 uffici postali, 27 sportelli automatici Postamat e altre sedi di Poste Italiane nel territorio di Gorizia e provincia.",
+    "Tutti i dispositivi sono collegati alla Control Room di Poste Italiane di Milano, operativa 24 ore su 24, 365 giorni l’anno. Da qui operatori specializzati monitorano in tempo reale la rete aziendale, garantendo supporto alle sedi e una gestione tempestiva delle eventuali situazioni di rischio.",
+    "«La Security Room svolge una funzione strategica per la sicurezza fisica delle sedi di Poste Italiane nella provincia di Gorizia», spiega Stefano Pongan, responsabile di Tutela Aziendale dell’Area Nordest di Poste Italiane."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "f822b6c78253",
    "title": "Monopoli, 600mila euro per videosorveglianza e fibra ottica. Nuove telecamere in città",
@@ -176,6 +287,28 @@
    "refs": [],
    "categories": [
     "cablaggio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ff6650a423c8",
+   "title": "Sottoscritto il contratto di videosorveglianza comunale e fibra ottica",
+   "title_original": "Sottoscritto il contratto di videosorveglianza comunale e fibra ottica",
+   "url": "https://www.canale7.tv/news/17317/sottoscritto-il-contratto-di-videosorveglianza-comunale-e-fibra-ottica.html",
+   "source": "canale7",
+   "date": "2026-12-01T10:24:00+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://www.canale7.tv/upload/66c5b760a21fd-telecamere-videosorveglianza.jpg",
+   "summary": [
+    "Previsti anche il controllo delle targhe e nuovi punti di monitoraggio sul territorio di Monopoli. ( Da comunicato) - È stato sottoscritto il 30 novembre 2026 il contratto d’appalto relativo ai lavori di messa a norma della videosorveglianza comunale e all’attivazione della rete in fibra ottica cittadina.",
+    "Un intervento dal valore complessivo di 600mila euro, finalizzato a riattivare il sistema di videosorveglianza esistente, adeguarlo alle normative vigenti e potenziarne la copertura attraverso l’installazione di nuove telecamere.",
+    "Il progetto prevede, oltre alla riattivazione e all'adeguamento degli impianti esistenti, la realizzazione di nuovi punti di videosorveglianza e l'attivazione di una rete di trasmissione dati in fibra ottica che coprirà l'intera città."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
@@ -445,6 +578,27 @@
     "antincendio"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ce3e07f94282",
+   "title": "Case green, l’Italia è in ritardo sulla direttiva ma il mercato ha già fissato il prezzo dell’inefficienza",
+   "title_original": "Case green, l’Italia è in ritardo sulla direttiva ma il mercato ha già fissato il prezzo dell’inefficienza",
+   "url": "https://www.msn.com/it-it/money/economia/case-green-l-italia-%C3%A8-in-ritardo-sulla-direttiva-ma-il-mercato-ha-gi%C3%A0-fissato-il-prezzo-dell-inefficienza/ar-AA2iojLp",
+   "source": "Italpress on MSN",
+   "date": "2026-11-27T13:56:42+00:00",
+   "added": "2026-12-03T17:16:59.916897+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.O0ovj1U8Zm1S_gD1pxA7Ew&pid=News",
+   "summary": [
+    "Il recepimento della EPBD è fermo alla legge di delegazione europea e sul Piano di ristrutturazione Bruxelles ha inviato un parere motivato.",
+    "Intanto il divario di valore tra una casa in classe G e una ..."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
