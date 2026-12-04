@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-04T09:39:56.024049+00:00",
+ "updated": "2026-12-04T20:48:55.404740+00:00",
  "articles": [
   {
    "id": "71f082f4a8cb",
@@ -84,6 +84,31 @@ window.NEWS_DATA = {
    "refs": [],
    "categories": [
     "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "270eb08b78ac",
+   "title": "Rivelazione incendio wireless: il vero significato della ridondanza",
+   "title_original": "Rivelazione incendio wireless: il vero significato della ridondanza",
+   "url": "https://www.secsolution.com/articolo.asp?id=1678",
+   "source": "SecSolution",
+   "date": "2026-12-04T02:00:00+00:00",
+   "added": "2026-12-04T20:48:55.404740+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1678.jpg",
+   "summary": [
+    "Nei sistemi di rivelazione e allarme incendio wireless, affidabilità della comunicazione e continuità di funzionamento sono requisiti essenziali.",
+    "Dalla resilienza della comunicazione alla ridondanza della funzione Una rete wireless può essere progettata per reagire a condizioni differenti di indisponibilità.",
+    "Nel sistema di rivelazione incendio wireless il gateway, o traslatore, svolge una funzione centrale: costituisce l'interfaccia tra i dispositivi radio e la parte cablata dell'impianto.",
+    "È su questa distinzione che la ridondanza diventa parte integrante dell'architettura di un sistema di rivelazione incendio wireless."
+   ],
+   "refs": [
+    "UNI9795"
+   ],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": false,
    "lang": "it",
