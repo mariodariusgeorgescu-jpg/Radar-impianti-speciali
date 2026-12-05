@@ -1,6 +1,27 @@
 window.NEWS_DATA = {
- "updated": "2026-12-05T11:55:03.256428+00:00",
+ "updated": "2026-12-05T20:28:00.072322+00:00",
  "articles": [
+  {
+   "id": "9a789fd2c05e",
+   "title": "La NOAA fa avanzare il futuro della rilevazione incendi",
+   "title_original": "NOAA Advances Future Of Fire Detection",
+   "url": "https://www.yahoo.com/news/videos/noaa-advances-future-fire-detection-150259652.html",
+   "source": "Yahoo",
+   "date": "2026-12-05T07:02:00+00:00",
+   "added": "2026-12-05T20:28:00.072322+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/2c3e11ba3aef66e7570d80632b06339085a5033e175813b37f0e71e627b50579/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclimate_crisis_247_604%2F5f0cb3e980df4234db97d747f37005c9.jpg",
+   "summary": [
+    "Il suo nuovo sistema di rilevamento degli incendi cambierà il modo in cui il governo monitora gli incendi. Il vecchio e obsoleto servizio significava che gli incendi spesso venivano rilevati tardi e avevano maggiori probabilità di bruciare vaste aree.",
+    "Altro da ClimateCrisis 247Il riscaldamento globale ucciderà 38.000 persone all'anno2 pollici di pioggia colpiscono il luogo più caldo del mondo..."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
   {
    "id": "56dc754814f1",
    "title": "Rivelazione incendio wireless: quando la ridondanza Hyfire e’ davvero tale?",
@@ -718,6 +739,28 @@ window.NEWS_DATA = {
    "refs": [],
    "categories": [
     "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "56dddbd42af2",
+   "title": "POSTE ITALIANE: IN PROVINCIA DI UDINE 665 TELECAMERE E 185 SISTEMI DI SICUREZZA PER PROTEGGERE UFFICI POSTALI…",
+   "title_original": "POSTE ITALIANE: IN PROVINCIA DI UDINE 665 TELECAMERE E 185 SISTEMI DI SICUREZZA PER PROTEGGERE UFFICI POSTALI, SEDI DIREZIONALI E ATM POSTAMAT",
+   "url": "https://www.nordestnews.it/2026/11/30/poste-italiane-in-provincia-di-udine-665-telecamere-e-185-sistemi-di-sicurezza-per-proteggere-uffici-postali-sedi-direzionali-e-atm-postamat/",
+   "source": "nordestnews.it",
+   "date": "2026-11-29T16:00:00+00:00",
+   "added": "2026-12-05T20:28:00.072322+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.t7TtNrK4h4BkFVPBkSABpg&pid=News",
+   "summary": [
+    "Ben 665 telecamere, 185 impianti antintrusione e 209 impianti di videosorveglianza proteggono quotidianamente 180 uffici postali, 139 sportelli automatici Postamat e altre sedi di Poste Italiane in provincia di Udine.",
+    "Tutti i dispositivi sono collegati alla Control Room di Poste Italiane di Milano, operativa 24 ore su 24, 365 giorni l’anno. Da qui operatori specializzati monitorano in tempo reale la rete aziendale, garantendo supporto alle sedi e una gestione tempestiva delle eventuali situazioni di rischio.",
+    "«La Security Room svolge una funzione strategica per la sicurezza fisica delle sedi di Poste Italiane nella provincia di Udine», spiega Stefano Pongan, responsabile di Tutela Aziendale dell’Area Nordest di Poste Italiane."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
