@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-04T20:48:55.404740+00:00",
+ "updated": "2026-12-05T02:54:07.041525+00:00",
  "articles": [
+  {
+   "id": "56dc754814f1",
+   "title": "Rivelazione incendio wireless: quando la ridondanza Hyfire e’ davvero tale?",
+   "title_original": "Rivelazione incendio wireless: quando la ridondanza Hyfire e’ davvero tale?",
+   "url": "https://www.secsolution.com/notizia.asp?id=22290&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-05T02:30:00+00:00",
+   "added": "2026-12-05T02:54:07.041525+00:00",
+   "image": "https://www.secsolution.com/pict/news/22290.jpg",
+   "summary": [
+    "Una rete mesh e la disponibilità di canali radio alternativi rendono un sistema wireless più resiliente, ma sono sufficienti a garantirne la continuità di funzionamento?",
+    "Nel campo della rivelazione incendio, il concetto di ridondanza richiede qualche distinzione in più.",
+    "Hyfire approfondisce il ruolo dei diversi livelli di protezione, mettendo a confronto la resilienza della comunicazione radio e la ridondanza hardware del gateway, con particolare attenzione all'architettura Taurus Evolution e alle implicazioni progettuali richiamate dalla UNI 9795.",
+    "Un approfondimento per comprendere cosa significa progettare un sistema non soltanto capace di comunicare, ma anche di mantenere operative le proprie funzioni in caso di guasto."
+   ],
+   "refs": [
+    "UNI9795"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ce97bbe2eaa8",
+   "title": "Sicurezza e AI: ma l'uomo resta il centro",
+   "title_original": "Sicurezza e AI: ma l'uomo resta il centro",
+   "url": "https://www.secsolution.com/articolo.asp?id=1668",
+   "source": "SecSolution",
+   "date": "2026-12-05T02:00:00+00:00",
+   "added": "2026-12-05T02:54:07.041525+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1668.jpg",
+   "summary": [
+    "di Giovanni Villarosa - Laureato in Scienze dell’Intelligence e della Sicurezza, esperto di Sicurezza Fisica per Infrastrutture, CSO e DPO, membro del comitato tecnico-scientifico del CESPIS, Centro Studi Prevenzione, Investigazione e Sicurezza Installazione for Dummies, la rubrica dedicata ai professionisti della security, affronta regolarmente il tema della videosorveglianza e dell’intelligenza artificiale.",
+    "Si tratta di una sfida che coinvolge pienamente i professionisti della sicurezza, poiché nell’ambito della sicurezza integrata (antintrusione, controllo accessi, building automation e rivelazione incendi) il VSS (Video Surveillance System, norma CEI EN 62676-4:2026) rappresenta un elemento cardine."
+   ],
+   "refs": [
+    "CEI EN 62676-4:2026"
+   ],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "71f082f4a8cb",
    "title": "Vimar vince gli Archiproducts Design Awards 2026 con Touch View",
@@ -4060,6 +4108,26 @@
    "refs": [],
    "categories": [
     "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0e6a2db80e83",
+   "title": "Prase amplia il portfolio con i sistemi Bosch Public Address & Voice Alarm",
+   "title_original": "Prase amplia il portfolio con i sistemi Bosch Public Address & Voice Alarm",
+   "url": "https://www.integrationmag.it/prase-amplia-il-portfolio-con-i-sistemi-bosch-public-address-voice-alarm/",
+   "source": "integrationmag.it",
+   "date": "2026-11-02T20:00:00+00:00",
+   "added": "2026-12-05T02:54:07.041525+00:00",
+   "image": "",
+   "summary": [
+    "Prase annuncia una nuova partnership strategica con Keenfinity Group per la distribuzione sul mercato italiano dei sistemi Bosch Public Address & Voice Alarm (PAVA)."
+   ],
+   "refs": [],
+   "categories": [
+    "evac"
    ],
    "is_norm": false,
    "lang": "it",
