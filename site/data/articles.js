@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-12-06T02:19:23.567492+00:00",
+ "updated": "2026-12-06T11:51:58.590012+00:00",
  "articles": [
+  {
+   "id": "5a64e2fbe4be",
+   "title": "Punti luce filo muro AVE: design minimale e impianti elettrici a zero sporgenza",
+   "title_original": "Punti luce filo muro AVE: design minimale e impianti elettrici a zero sporgenza",
+   "url": "https://www.impiantinews.it/elettro/prodotti/punti-luce-filo-muro-ave-design-minimale-e-impianti-elettrici-a-zero-sporgenza/",
+   "source": "Impianti News",
+   "date": "2026-12-06T08:15:14+00:00",
+   "added": "2026-12-06T11:51:58.590012+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/0_COVER_punti-luce-filo-muro-ave-impianti-elettrici-design.jpg",
+   "summary": [
+    "Da oltre dieci anni, anticipando le tendenze dell’interior design, AVE definisce gli standard del punto luce filo muro.",
+    "La proposta filo muro AVE garantisce una perfetta integrazione con la parete, offrendo zero millimetri di rilievo rispetto alla superficie.",
+    "L’esperienza maturata da AVE nelle soluzioni filo muro si traduce anche in elevate possibilità di personalizzazione.",
+    "Con oltre dieci anni di esperienza nello sviluppo di sistemi filo muro, AVE mette a disposizione dei professionisti una soluzione tecnicamente affidabile ed esteticamente evoluta, pensata per eliminare le interferenze visive e lasciare che siano luce, materiali e architettura a definire lo spazio."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "70ff22dbca35",
    "title": "Elkron punta sulla formazione Fire",
@@ -2247,6 +2270,28 @@ window.NEWS_DATA = {
    "refs": [],
    "categories": [
     "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "85996d3ec5a8",
+   "title": "Comelit firma il progetto di sicurezza del Museo del Mare di Trieste",
+   "title_original": "Comelit firma il progetto di sicurezza del Museo del Mare di Trieste",
+   "url": "https://www.bergamonews.it/2026/11/19/comelit-firma-il-progetto-di-sicurezza-del-museo-del-mare-di-trieste/938393/",
+   "source": "Bergamonews",
+   "date": "2026-11-19T03:06:00+00:00",
+   "added": "2026-12-06T11:51:58.590012+00:00",
+   "image": "https://cdn.bergamonews.it/photogallery_new/images/2026/11/generico-novembre-2026-846636.jpg",
+   "summary": [
+    "La collaborazione ultradecennale con Edil Costruzioni Group si rinnova in un progetto che integra rivelazione incendi, evacuazione vocale, videosorveglianza e antintrusione Comelit è stata scelta da Edil Costruzioni Group come unico partner tecnologico per la sicurezza del Museo del Mare di Trieste, ospitato nel Magazzino 26, uno degli edifici più rappresentativi del Porto Vecchio.",
+    "Una realtà che ha scelto di affidarsi a Comelit per rispondere alle diverse esigenze di sicurezza del museo.",
+    "“La scelta di Comelit è stata naturale, frutto di una collaborazione che dura dal 2012”, spiega Giampaolo Di Sante, responsabile della progettazione elettrica per le grandi commesse di Edil Costruzioni Group."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
