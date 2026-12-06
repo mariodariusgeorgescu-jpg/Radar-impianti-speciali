@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-06T11:51:58.590012+00:00",
+ "updated": "2026-12-06T20:29:11.546773+00:00",
  "articles": [
   {
    "id": "5a64e2fbe4be",
