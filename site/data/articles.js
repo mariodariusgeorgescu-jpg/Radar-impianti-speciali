@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-12-05T20:28:00.072322+00:00",
+ "updated": "2026-12-06T02:19:23.567492+00:00",
  "articles": [
+  {
+   "id": "70ff22dbca35",
+   "title": "Elkron punta sulla formazione Fire",
+   "title_original": "Elkron punta sulla formazione Fire",
+   "url": "https://www.secsolution.com/notizia.asp?id=22263&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-06T02:00:00+00:00",
+   "added": "2026-12-06T02:19:23.567492+00:00",
+   "image": "https://www.secsolution.com/pict/news/22263.jpg",
+   "summary": [
+    "La crescita tecnologica dei sistemi di rivelazione incendio richiede competenze sempre più specialistiche.",
+    "In questo scenario, la formazione assume un ruolo strategico non soltanto per l'aggiornamento professionale, ma anche per garantire la diffusione di una solida cultura della sicurezza.",
+    "È con questo obiettivo che Elkron, marchio specializzato nelle soluzioni di sicurezza professionale, ha sviluppato la Fire Academy, un programma di incontri tecnici dedicati al mondo della protezione antincendio e rivolti a progettisti, installatori, manutentori, periti e professionisti del settore.",
+    "L'iniziativa nasce da un approccio che vede la formazione come condivisione di competenze e aggiornamento normativo, superando la tradizionale logica della presentazione di prodotto."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "9a789fd2c05e",
    "title": "La NOAA fa avanzare il futuro della rilevazione incendi",
