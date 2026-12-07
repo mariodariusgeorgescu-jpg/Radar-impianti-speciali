@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:29:11.546773+00:00",
+ "updated": "2026-12-07T02:32:04.928486+00:00",
  "articles": [
   {
    "id": "5a64e2fbe4be",
@@ -1916,6 +1916,29 @@
     "La versione gratuita può essere scaricata dal sito ufficiale AIPro (www.aipro.ai/download) senza registrazione o login. Le funzioni base fornite gratuitamente non hanno limiti di tempo di utilizzo.",
     "La versione gratuita supporta un totale di tre canali: un canale di rilevamento incendi AI e due canali di monitoraggio generale.",
     "Visualizza il contenuto originale per scaricare contenuti multimediali: https://www.prnewswire.com/news-releases/aipro-releases-free-version-of-vistapro-ai-fire-early-detection-software-working-with-existing-cctv-302947706.html"
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "e41256b96d3b",
+   "title": "AIPro rilascia la versione gratuita del software di rilevamento precoce degli incendi AI \"VistaPro\", che funziona con le telecamere CCTV esistenti",
+   "title_original": "AIPro Releases Free Version of ‘VistaPro’ AI Fire Early-Detection Software, Working with Existing CCTV",
+   "url": "https://www.plataformamedia.com/en/2026/11/23/aipro-releases-free-version-of-vistapro-ai-fire-early-detection-software-working-with-existing-cctv/",
+   "source": "Plataforma Media",
+   "date": "2026-11-22T15:53:00+00:00",
+   "added": "2026-12-07T02:32:04.928486+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.gU2wSry3cFUrnDZGK9h59Q&pid=News",
+   "summary": [
+    "Il download non richiede registrazione; funzionalità di base disponibili senza limiti di tempo; include 1 canale di rilevamento AI e 2 canali di monitoraggio generale SEOUL, Corea del Sud, 23 novembre 2026 /PRNewswire/ — AIPro, una società di analisi video AI, ha rilasciato una versione gratuita di VistaPro, il suo software di monitoraggio di rilevamento di incendi e fumi.",
+    "Esempio delle funzioni di analisi e monitoraggio video di VistaPro.",
+    "L'immagine include funzionalità di configurazioni a pagamento e personalizzate; la versione gratuita fornisce un canale di rilevamento incendi AI e due canali di monitoraggio generale.",
+    "La versione gratuita supporta un totale di tre canali: un canale di rilevamento incendi AI e due canali di monitoraggio generale."
    ],
    "refs": [],
    "categories": [
