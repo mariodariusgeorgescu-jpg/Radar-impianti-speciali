@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-07T02:32:04.928486+00:00",
+ "updated": "2026-12-07T13:20:47.174478+00:00",
  "articles": [
+  {
+   "id": "016c95d3a0ca",
+   "title": "Requisiti e certificazioni obbligatorie per gli installatori del settore elettrico, elettronico e antincendio",
+   "title_original": "Requisiti e certificazioni obbligatorie per gli installatori del settore elettrico, elettronico e antincendio",
+   "url": "https://www.impiantinews.it/elettro/norme-leggi/requisiti-e-certificazioni-obbligatorie-per-gli-installatori-del-settore-elettrico-elettronico-e-antincendio/",
+   "source": "Impianti News",
+   "date": "2026-12-07T06:00:23+00:00",
+   "added": "2026-12-07T13:20:47.174478+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/Professional-electrician-AdobeStock_2064932831_23255651_View-scaled-e1795425412450.jpeg",
+   "summary": [
+    "Home » Requisiti e certificazioni obbligatorie per gli installatori del settore elettrico, elettronico e antincendio Una bussola normativa dedicata agli installatori per orientarsi tra obblighi, abilitazioni e percorsi di aggiornamento continuo nei settori dell’impiantistica elettrica, elettronica, sicurezza e antincendio, al fine di garantire alle installazioni regola d’arte, efficienza e sicurezza.",
+    "La radice di tutto l’impianto nor­mativo e legislativo alla base del settore elettrico è costitui­ta dalla storica Legge n. 186 del 01/03/1968 che impone l’obbligo generale di realizzare qualsiasi impianto o componente elettri­co ed elettronico a regola d’arte per garantirne sicurezza e qua­lità (art. 1) e sancisce la presun­zione di conformità delle norme del CEI (art. 2)."
+   ],
+   "refs": [
+    "CEI 11"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "5a64e2fbe4be",
    "title": "Punti luce filo muro AVE: design minimale e impianti elettrici a zero sporgenza",
