@@ -1,6 +1,79 @@
 window.NEWS_DATA = {
- "updated": "2026-12-08T04:21:56.657887+00:00",
+ "updated": "2026-12-08T18:21:44.183150+00:00",
  "articles": [
+  {
+   "id": "95466d39dd74",
+   "title": "Materiali isolanti nei prodotti da costruzione - Vigilanza del mercato",
+   "title_original": "Materiali isolanti nei prodotti da costruzione - Vigilanza del mercato",
+   "url": "https://www.certifico.com/marcatura-ce/documenti-marcatura-ce/documenti-enti/materiali-isolanti-nei-prodotti-da-costruzione-vigilanza-del-mercato",
+   "source": "Certifico",
+   "date": "2026-12-08T13:11:55+00:00",
+   "added": "2026-12-08T18:21:44.183150+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/Materiali%20isolanti%20nei%20prodotti%20da%20costruzione%20-%20Vigilanza%20del%20mercato%20-%20Rapporto%20finale%20JACOP%202025.png",
+   "summary": [
+    "L’attività specifica per prodotto (ASP) n. 2 sui materiali isolanti nei prodotti da costruzione ha valutato la conformità dei prodotti per l’isolamento termico immessi sul mercato dell’Unione europea (UE), in conformità con il regolamento sui prodotti da costruzione (CPR) e le norme armonizzate pertinenti.",
+    "L’attività mirava a: individuare i prodotti isolanti non conformi presenti sul mercato dell’UE, compresi quelli importati; verificare la conformità alle prestazioni dichiarate mediante prove di laboratorio relative alla resistenza termica e alla reazione al fuoco; incoraggiare un approccio armonizzato tra le AVM in materia di valutazione dei rischi e misure correttive per i prodotti non conformi.",
+    "Questa attività si è concentrata sulle cartucce di gas metalliche non rica..."
+   ],
+   "refs": [
+    "EN 13163",
+    "EN 13164",
+    "EN 13167",
+    "EN 13168",
+    "EN 13171"
+   ],
+   "categories": [
+    "cablaggio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "3cd0ef7f678f",
+   "title": "Videosorveglianza nel Crotonese: risorse per Belvedere e Cerenzia",
+   "title_original": "Videosorveglianza nel Crotonese: risorse per Belvedere e Cerenzia",
+   "url": "https://www.ilcrotonese.it/2026/12/08/videosorveglianza-nel-crotonese-risorse-per-belvedere-e-cerenzia/1743638/",
+   "source": "Il Crotonese",
+   "date": "2026-12-08T07:17:00+00:00",
+   "added": "2026-12-08T18:21:44.183150+00:00",
+   "image": "https://cdn.ilcrotonese.it/photogallery_new/images/2022/01/sicurezza-urbana-videosorveglianza-e1639227663478-1618.jpg",
+   "summary": [
+    "Il decreto del Viminale: intelligenza artificiale, lettura targhe e supporto ai Carabinieri.",
+    "È tra le sole tre proposte ammesse in Calabria CERENZIA – Arriva il via libera del Ministero dell’Interno al finanziamento di 249.717,49 euro per il nuovo impianto per la videosorveglianza nel Crotonese destinato ai Comuni di Belvedere di Spinello e Cerenzia.",
+    "Il traguardo è stato sancito dal decreto firmato a Roma lo scorso 3 dicembre 2026 dal ministro dell’Interno Matteo Piantedosi, che ha approvato la graduatoria definitiva delle richieste di finanziamento presentate dagli enti locali per l’annualità 2025, inserendo tra i beneficiari l’associazione dei Comuni di Belvedere di Spinello e Cerenzia."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "09851c5b7da8",
+   "title": "La NOAA fa avanzare il futuro della rilevazione incendi",
+   "title_original": "NOAA advances the future of fire detection",
+   "url": "https://dailydispatch.com/fire-news/wildland/noaa-advances-the-future-of-fire-detection/",
+   "source": "dailydispatch",
+   "date": "2026-12-08T06:50:00+00:00",
+   "added": "2026-12-08T18:21:44.183150+00:00",
+   "image": "https://dailydispatch.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-174358-e1796694388618.png",
+   "summary": [
+    "I prodotti NGFS in tempo quasi reale sono disponibili anche per la più ampia comunità di utenti tramite il NESDIS Wildland Fire Data Portal.",
+    "“I satelliti sono fondamentali per ridurre l’impatto degli incendi”, ha affermato Irene Parker, assistente amministratore della NOAA per il servizio nazionale di satelliti, dati e informazioni ambientali della NOAA (NESDIS).",
+    "“Il sistema antincendio di nuova generazione aiuta i vigili del fuoco a individuare tempestivamente gli incendi, il che è essenziale per combatterli prima che vadano fuori controllo e per salvare vite umane e proteggere le proprietà”. Ricevi notizie personalizzate su incendi e emergenze statali consegnate gratuitamente nella tua casella di posta.",
+    "Controlla la tua casella di posta (o la cartella spam) per confermare la tua iscrizione. Controlla la tua casella di posta per ricevere un'e-mail di conferma e fai clic sul collegamento per attivare l'abbonamento."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
   {
    "id": "1e9196ecba0b",
    "title": "Prevenzione incendi nelle attività di intrattenimento e di spettacolo a carattere pubblico",
