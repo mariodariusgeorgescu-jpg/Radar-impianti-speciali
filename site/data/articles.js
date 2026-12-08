@@ -1,6 +1,31 @@
 window.NEWS_DATA = {
- "updated": "2026-12-07T13:20:47.174478+00:00",
+ "updated": "2026-12-08T04:21:56.657887+00:00",
  "articles": [
+  {
+   "id": "1e9196ecba0b",
+   "title": "Prevenzione incendi nelle attività di intrattenimento e di spettacolo a carattere pubblico",
+   "title_original": "Prevenzione incendi nelle attività di intrattenimento e di spettacolo a carattere pubblico",
+   "url": "https://www.certifico.com/prevenzione-incendi/prevenzione-incendi-nelle-attivita-di-intrattenimento-e-di-spettacolo-a-carattere-pubblico",
+   "source": "Certifico",
+   "date": "2026-12-08T03:59:11+00:00",
+   "added": "2026-12-08T04:21:56.657887+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/Prevenzione%20incendi%20nelle%20attivita%20di%20intrattenimento%20e%20di%20spettacolo%20a%20carattere%20pubblico.png",
+   "summary": [
+    "Allegato del d.m. 19 agosto 1996 e s.m.i.",
+    "V.1, V.2, V.3 e V.13) CollegatiCodice Prevenzione Incendi DM 3 agosto 2015 | RTO IID.M. 19 Agosto 1996Registro antincendio locali di pubblico spettacoloAttività pubblico spettacolo: Quadro normativo PI OGGETTO: Porte resistenti al fuoco ricadenti nel campo di applicazione del Regolamento (UE) n. 305/2011 sui p...",
+    "Presentazione nella seduta del 28 maggio 2026 il Comitato Centrale Tecnico Scientifico (CCT...",
+    "Testata editoriale iscritta al n. 22/2024 del registro periodici della cancelleria del Tribunale di Perugia in data 19.11.2024"
+   ],
+   "refs": [
+    "Regolamento (UE) n. 305/2011"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "016c95d3a0ca",
    "title": "Requisiti e certificazioni obbligatorie per gli installatori del settore elettrico, elettronico e antincendio",
