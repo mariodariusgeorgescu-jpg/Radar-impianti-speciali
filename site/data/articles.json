@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-08T18:21:44.183150+00:00",
+ "updated": "2026-12-09T05:41:55.702346+00:00",
  "articles": [
+  {
+   "id": "62a34b071987",
+   "title": "Controllo accessi: 20 miliardi USD nel 2032",
+   "title_original": "Controllo accessi: 20 miliardi USD nel 2032",
+   "url": "https://www.secsolution.com/notizia.asp?id=22266&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-09T03:00:00+00:00",
+   "added": "2026-12-09T05:41:55.702346+00:00",
+   "image": "https://www.secsolution.com/pict/news/22266.jpg",
+   "summary": [
+    "La trasformazione digitale della sicurezza fisica continua ad accelerare.",
+    "Secondo una recente analisi di mercato di Marketsandmarkets, il settore globale del controllo accessi raggiungerà un valore di circa 20 miliardi di dollari entro il 2032, rispetto agli 11,5 miliardi stimati nel 2026, con una crescita media annua del 9,6%.",
+    "A trainare il mercato sono soprattutto la diffusione delle piattaforme cloud e l'integrazione delle tecnologie Internet of Things (IoT), che stanno modificando profondamente l'approccio alla gestione degli accessi nelle organizzazioni pubbliche e private.",
+    "Questa soluzione permette alle organizzazioni di controllare accessi e autorizzazioni attraverso piattaforme web centralizzate, semplificando aggiornamenti, monitoraggio e gestione multi-sito."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "38c97d7d3fa8",
+   "title": "Farmaci: nuove regole per sicurezza, accessi e tracciabilita’",
+   "title_original": "Farmaci: nuove regole per sicurezza, accessi e tracciabilita’",
+   "url": "https://www.secsolution.com/notizia.asp?id=22269&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-09T02:30:00+00:00",
+   "added": "2026-12-09T05:41:55.702346+00:00",
+   "image": "https://www.secsolution.com/pict/news/22269.jpg",
+   "summary": [
+    "Il recente furto di alcune fiale di fentanyl da un ospedale romano ha riportato l'attenzione sulla protezione dei medicinali stupefacenti e psicotropi.",
+    "In risposta, il Ministero della Salute ha introdotto requisiti più stringenti per la conservazione, la movimentazione e la tracciabilità di questi farmaci.",
+    "Le nuove disposizioni prevedono sistemi di custodia certificati, controllo degli accessi, videosorveglianza delle aree sensibili e procedure documentate per la gestione delle responsabilità tra gli operatori.",
+    "Particolare attenzione è inoltre dedicata alla movimentazione interna dei medicinali, con verifiche periodiche delle giacenze e obblighi di segnalazione in caso di anomalie o ammanchi."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "8054f458a206",
+   "title": "DAITEM: sistema antincendio via radio",
+   "title_original": "DAITEM: sistema antincendio via radio",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22196&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-09T02:00:00+00:00",
+   "added": "2026-12-09T05:41:55.702346+00:00",
+   "image": "https://www.secsolution.com/pict/news/22196.jpg",
+   "summary": [
+    "Il sistema Beka consente di installare fino a 148 rivelatori su di un'unica rete, completa e sicura.",
+    "È inoltre possibile integrare fino a 10 ripetitori di segnale per aumentarne la portata di trasmissione.",
+    "Il protocollo bidirezionale radio brevettato DynaBand®, con trasmissione radio su due bande di frequenza, prevede la ricerca in automatico del segnale migliore, tra le 20 frequenze nella banda 434 MHz e le 4 nella banda 868 MHz.",
+    "Inoltre, il protocollo di trasmissione brevettato con percorso radio monitorato è certificato secondo EN 54-25."
+   ],
+   "refs": [
+    "EN 54-25"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "f4f99fd92dec",
+   "title": "Tecnoalarm rivoluziona l’integrazione video",
+   "title_original": "Tecnoalarm rivoluziona l’integrazione video",
+   "url": "https://www.secsolution.com/newsletterweb4.asp?id=2418",
+   "source": "SecSolution",
+   "date": "2026-12-09T02:00:00+00:00",
+   "added": "2026-12-09T05:41:55.702346+00:00",
+   "image": "https://www.secsolution.com/pict/imgrss/2026-12-09_Tecnoalarm_02.jpg",
+   "summary": [
+    "Negli anni, Tecnoalarm si è sempre distinta per l'alto livello di sicurezza dei propri prodotti, l'elevato grado di innovazione ed il design unico.",
+    "Oggi presenta le sue nuove tecnologie d'avanguardia in quanto a dispositivi di videosorveglianza e integrazione per gli impianti di sicurezza.",
+    "La gamma Tecnovision porta la videosorveglianza ad alte prestazioni direttamente nel cuore dei sistemi Tecnoalarm.",
+    "Monitoraggio di sosta e movimento sospetto di persone all'interno di un'area delimitata."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "95466d39dd74",
    "title": "Materiali isolanti nei prodotti da costruzione - Vigilanza del mercato",
