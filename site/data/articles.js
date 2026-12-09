@@ -1,6 +1,94 @@
 window.NEWS_DATA = {
- "updated": "2026-12-09T05:41:55.702346+00:00",
+ "updated": "2026-12-09T20:54:52.581383+00:00",
  "articles": [
+  {
+   "id": "03cf94e26cda",
+   "title": "Rapporto “2027 State of Physical Security” pubblicato da Genetec",
+   "title_original": "‘2027 State of Physical Security’ report published by Genetec",
+   "url": "https://securityjournaluk.com/genetec-27-state-of-physical-security-report/",
+   "source": "Security Journal UK",
+   "date": "2026-12-09T13:31:00+00:00",
+   "added": "2026-12-09T20:54:52.581383+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/2027-State-of-Physical-Security-report-published-by-Genetec.jpg",
+   "summary": [
+    "Genetec Inc. ha pubblicato il suo settimo rapporto annuale sullo stato della sicurezza fisica, basato sulle analisi di 8.320 professionisti della sicurezza fisica (inclusi utenti finali, partner di canale, consulenti e produttori).",
+    "Di coloro che intendono investire nel 2027, l’88% si sta concentrando sulla modernizzazione dei sistemi esistenti, rispetto al 52% che prevede di implementare nuove tecnologie da zero e al 50% che sta cercando di sostituire i sistemi.",
+    "Il rapporto “2027 Genetec State of Physical Security” può essere scaricato qui.",
+    "Metodologia del sondaggio: il rapporto si basa su 8.320 risposte complete al sondaggio da parte di professionisti della sicurezza fisica in sei regioni globali: Stati Uniti e Canada; America Latina e Caraibi; Europa; Asia-Pacifico; Medio Oriente e Africa; e Australia e Nuova Zelanda."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "00ff0d1fda07",
+   "title": "Videosorveglianza urbana, il sindaco Soricone: “Pescina prima in Abruzzo e nel centro-sud Italia”",
+   "title_original": "Videosorveglianza urbana, il sindaco Soricone: “Pescina prima in Abruzzo e nel centro-sud Italia”",
+   "url": "https://azinforma.com/videosorveglianza-urbana-il-sindaco-soricone-pescina-prima-in-abruzzo-e-nel-centro-sud-italia/",
+   "source": "azinforma",
+   "date": "2026-12-09T07:49:00+00:00",
+   "added": "2026-12-09T20:54:52.581383+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.1emC09ILe5CQzfJKtZ7Gbg&pid=News",
+   "summary": [
+    "Nuove risorse per potenziare il sistema di videosorveglianza urbana e rafforzare la sicurezza sul territorio comunale."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "20e09a12a440",
+   "title": "Un sondaggio globale rivela un divario nella preparazione alla videosorveglianza AI",
+   "title_original": "Global survey reveals AI video surveillance readiness gap",
+   "url": "https://securityjournaluk.com/survey-reveals-ai-video-surveillance-gap/",
+   "source": "Security Journal UK",
+   "date": "2026-12-09T07:45:00+00:00",
+   "added": "2026-12-09T20:54:52.581383+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/Global-survey-reveals-AI-video-surveillance-readiness-gap.jpg",
+   "summary": [
+    "Hanwha Vision, in collaborazione con la società di ricerche di mercato Drive Research, ha pubblicato il suo rapporto globale sulla videosorveglianza AI 2026, \"The Readiness Gap: Turning AI Into Operational Value\".",
+    "Sebbene l’adozione sia in crescita, gli intervistati notano che l’esecuzione quotidiana rimane impegnativa. Circa il 68% ha affermato di aspettarsi un aumento degli investimenti nella sorveglianza da parte della propria organizzazione nei prossimi tre anni, ma il 63% ritiene che la spesa sarà ancora inferiore alle esigenze future.",
+    "“Come indicano i risultati di questo rapporto, l’adozione della videosorveglianza AI sta entrando in una nuova fase”, ha affermato John Lutz Boorman, responsabile prodotto e marketing di Hanwha Vision. “La conversazione si sta spostando dall’implementazione all’esecuzione, poiché le organizzazioni cercano di massimizzare il valore dell’intelligenza artificiale in termini di sicurezza, operazioni e IT."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "211ed19f7f00",
+   "title": "Il mercato della protezione antincendio dei data center vale 11,14 miliardi di dollari entro il 2032 - Report esclusivo di MarketsandMarkets™",
+   "title_original": "Data Center Fire Protection Market worth $11.14 billion by 2032 - Exclusive Report by MarketsandMarkets™",
+   "url": "https://finance.yahoo.com/technology/articles/data-center-fire-protection-market-151500129.html",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T07:15:00+00:00",
+   "added": "2026-12-09T20:54:52.581383+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/1ec08bfac0a2d74af15b39f4822ae1b93744f96c9e9551c124e96ff25184027f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Fd97e9aa56ba8381f4af36e525fe45733.jpg",
+   "summary": [
+    "DELRAY BEACH, Florida, 9 dicembre 2026 /PRNewswire/ -- Secondo MarketsandMarkets™, si prevede che il mercato della protezione antincendio dei data center crescerà da 5,76 miliardi di dollari nel 2026 a 11,14 miliardi di dollari entro il 2032, registrando un CAGR dell'11,6% durante il periodo di previsione.",
+    "I crescenti investimenti in nuovi campus di data center, insieme all’ammodernamento delle installazioni esistenti, stanno espandendo ulteriormente le opportunità per i fornitori di servizi di protezione antincendio nei mercati globali.",
+    "Si prevede che lo sviluppo di nuovi campus di data center e l’ammodernamento delle strutture operative rafforzeranno ulteriormente la domanda del mercato in tutto il mondo.",
+    "Si prevede che i servizi registreranno il CAGR più elevato nel mercato della protezione antincendio dei data center durante il periodo di previsione."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
   {
    "id": "62a34b071987",
    "title": "Controllo accessi: 20 miliardi USD nel 2032",
