@@ -1,6 +1,100 @@
 window.NEWS_DATA = {
- "updated": "2026-12-10T09:33:43.395762+00:00",
+ "updated": "2026-12-11T05:50:53.197798+00:00",
  "articles": [
+  {
+   "id": "93acfcca16e5",
+   "title": "Come uno smart building aumenta la sicurezza per le persone",
+   "title_original": "Come uno smart building aumenta la sicurezza per le persone",
+   "url": "https://elettricomagazine.it/smart-tech-tecnologie-intelligenti/come-smart-building-aumenta-sicurezza-persone/",
+   "source": "Elettricomagazine",
+   "date": "2026-12-11T02:18:00+00:00",
+   "added": "2026-12-11T05:50:53.197798+00:00",
+   "image": "https://elettricomagazine.it/wp-content/uploads/2026/12/smart-building-sicurezza-tecnologie-impianti.jpg",
+   "summary": [
+    "Trasformazione digitale e ricerca della massima efficienza energetica hanno, negli anni, trasformato in modo radicale il modo in cui gli edifici vengono progettati, gestiti e utilizzati.",
+    "Ora, grazie anche ad una conoscenza maggiore delle tecnologie e a una loro diffusione in continua crescita, il concetto di smart building non è più associato solo all’efficienza energetica, assume un significato più ampio, che comprende anche il benessere, l’accessibilità e la sicurezza delle persone.",
+    "Le applicazioni, quando si parla di smart building e sicurezza, sono numerose e riguardano sia la prevenzione degli incidenti, che la protezione della salute e dell’incolumità degli occupanti."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "712844f0e556",
+   "title": "La specifica nel progetto di prevenzione incendi",
+   "title_original": "La specifica nel progetto di prevenzione incendi",
+   "url": "https://www.certifico.com/prevenzione-incendi/la-specifica-nel-progetto-di-prevenzione-incendi",
+   "source": "Certifico",
+   "date": "2026-12-10T23:34:55+00:00",
+   "added": "2026-12-11T05:50:53.197798+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/La%20specifica%20nel%20progetto%20di%20prevenzione%20incendi%20-%20Fondazione%20Promozione%20acciaio%202026.png",
+   "summary": [
+    "La strategia antincendio del progetto di prevenzione incendi di un’attività deve comprendere la specifica della Misura S2, in cui sono documentati i criteri progettuali sui quali è basata la verifica delle prestazioni di resistenza al fuoco.",
+    "La specifica della resistenza al fuoco deve riportare i dati tecnici su cui è basato il progetto della prestazione di resistenza al fuoco.",
+    "Non è da sottovalutare anche l’importanza di questa Specifica per consentire le ordinarie procedure di rinnovo della validità della prestazione di resistenza al fuoco, oltreché la fattibilità di eventuali future modifiche dell’attività.",
+    "CollegatiProntuario soluzioni progettuali misura S2 e check list Circolare VVF del 16 settembre 2024 n. 14538 - Marcature CE di materassi antide..."
+   ],
+   "refs": [
+    "EN13381"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "2628be46ab3d",
+   "title": "Guida CEI 64-56:2026",
+   "title_original": "Guida CEI 64-56:2026",
+   "url": "https://www.certifico.com/impianti/documenti-impianti/documenti-impianti-cei/guida-cei-64-56-2026",
+   "source": "Certifico",
+   "date": "2026-12-10T11:48:46+00:00",
+   "added": "2026-12-11T05:50:53.197798+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/Guida%20CEI%2064-56%202026%20.png",
+   "summary": [
+    "La presente Guida è destinata ai progettisti, agli installatori, ai verificatori e ai manutentori di questi impianti, oltre che ai committenti, ai progettisti edili e ai direttori dei lavori.",
+    "Questa Guida contiene alcune modifiche tecniche che recepiscono le variazioni introdotte dalla pubblicazione della nuova Sezione 710 pubblicata con la nona edizione della Norma CEI 64-8 edizione 2024 s.m.i e del Codice di Prevenzione Incendi di cui al DM 03/08/2015 e s.m.i."
+   ],
+   "refs": [
+    "CEI 64-56:2026",
+    "CEI 64-8",
+    "CEI 64-56:2026-11",
+    "CEI EN 60601-1",
+    "UNI EN 12464-1"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "7bcd8c17d460",
+   "title": "Videosorveglianza, anche cancellare le immagini può violare la privacy",
+   "title_original": "Videosorveglianza, anche cancellare le immagini può violare la privacy",
+   "url": "https://ntpluscondominio.ilsole24ore.com/art/videosorveglianza-anche-cancellare-immagini-puo-violare-privacy-AJOOimgC",
+   "source": "ntpluscondominio.ilsole24ore",
+   "date": "2026-12-10T10:44:00+00:00",
+   "added": "2026-12-11T05:50:53.197798+00:00",
+   "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/10/Immagini/Ritagli/telecamere6-U54683623310vvD-1440x752@IlSole24Ore-Web.jpg?r=672x351",
+   "summary": [
+    "Si pensi all’ipotesi in cui un condomino, caduto nell’androne dello stabile in prossimità di un gradino dissestato, chieda all’amministratore di conservare le immagini dell’accaduto, precisando il giorno e l’ora del sinistro, al fine..."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "5fb50bf24e64",
    "title": "DOINGPRO: soluzione per protezione telecamere esistenti",
@@ -370,6 +464,30 @@ window.NEWS_DATA = {
     "antincendio"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "e07dd0e97ab4",
+   "title": "Telecamere private: cosa si può riprendere e come difendersi dal vicino troppo curioso",
+   "title_original": "Telecamere private: cosa si può riprendere e come difendersi dal vicino troppo curioso",
+   "url": "https://www.lindipendente.online/2026/12/07/telecamere-private-cosa-si-puo-riprendere-e-come-difendersi-dal-vicino-troppo-curioso/",
+   "source": "L'Indipendente",
+   "date": "2026-12-07T04:44:00+00:00",
+   "added": "2026-12-11T05:50:53.197798+00:00",
+   "image": "https://www.lindipendente.online/wp-content/uploads/2026/12/sorvegliaza-privata.png",
+   "summary": [
+    "Ora che la tua vita corre finalmente felice sui binari della mezza età, niente sembra poter fare deragliare quel treno di stabilità piccolo borghese.",
+    "La disciplina di riferimento si basa principalmente sul Regolamento (UE) 2016/679 (noto a tutti come G.D.P.R.) e sul D.L.vo 196/2003 (Codice in materia di protezione dei dati personali), come interpretati dalla giurisprudenza e dai provvedimenti del Garante per la protezione dei dati personali.",
+    "La disciplina varia significativamente a seconda che il trattamento dei dati (le immagini) sia effettuato per fini esclusivamente personali o per scopi diversi."
+   ],
+   "refs": [
+    "Regolamento (UE) 2016/679"
+   ],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
