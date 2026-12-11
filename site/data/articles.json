@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-11T05:50:53.197798+00:00",
+ "updated": "2026-12-11T23:27:06.364438+00:00",
  "articles": [
+  {
+   "id": "e2ac85f44bae",
+   "title": "Telecamere per il controllo del traffico: occhio alla privacy",
+   "title_original": "Telecamere per il controllo del traffico: occhio alla privacy",
+   "url": "https://www.secsolution.com/notizia.asp?id=22279&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-11T23:27:06.364438+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.secsolution.com/pict/news/22279.jpg",
+   "summary": [
+    "La gestione dei sistemi di rilevazione automatica delle infrazioni stradali torna sotto la lente del Garante per la protezione dei dati personali.",
+    "Con due recenti provvedimenti, l'Autorità ha sanzionato le modalità con cui un Comune e il relativo fornitore tecnologico hanno trattato i dati raccolti attraverso telecamere utilizzate per l'accertamento del passaggio con semaforo rosso.",
+    "L'Autorità ha inoltre rilevato incongruenze nelle finalità dichiarate per il sistema di videosorveglianza, giudicando non corretto l'accostamento tra attività di accertamento delle infrazioni (controllo del traffico) e finalità riconducibili alla sicurezza urbana, soggette a presupposti normativi differenti."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "dda48c4a3a4a",
+   "title": "La sicurezza e' una catena",
+   "title_original": "La sicurezza e' una catena",
+   "url": "https://www.secsolution.com/articolo.asp?id=1674",
+   "source": "SecSolution",
+   "date": "2026-12-11T23:27:06.364438+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1674.jpg",
+   "summary": [
+    "La sicurezza, in altre parole, è una catena.",
+    "I cavi resistenti al fuoco rappresentano, in questo senso, un componente fondamentale dell’infrastruttura di sicurezza.",
+    "Progettare la sicurezza significa quindi guardare oltre il singolo prodotto e considerare l’intera catena.",
+    "In definitiva, la sicurezza non si misura soltanto da ciò che un sistema riesce a rilevare."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "5fd1b08449ce",
+   "title": "Quesiti Sicurezza MLPS D.Lgs. 81/2008 Istanza Interpello n. 6/2026",
+   "title_original": "Quesiti Sicurezza MLPS D.Lgs. 81/2008 Istanza Interpello n. 6/2026",
+   "url": "https://www.certifico.com/sicurezza-lavoro/legislazione-sicurezza/interpelli/quesiti-sicurezza-mlps-d-lgs-81-2008-istanza-interpello-n-6-2026",
+   "source": "Certifico",
+   "date": "2026-12-11T16:29:17+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.certifico.com/images/articoli/news2017/06/interpelli.png",
+   "summary": [
+    "Decreto Direttoriale del 28 settembre 2011Con Decreto Direttoriale del 28 settembre 2011 è stata istituita la Commissione per gli interpelli prevista dall’articolo 12 comma 2 del Testo Unico in materia di salute e sicurezza nel lavoro (Decreto Legislativo 9 aprile 2008 n. 81) ed è stato attivato l’indirizzo di posta elettronica Questo indirizzo email è protetto dagli spambots.",
+    "L'individuazione dei lavoratori incaricati rientra, pertanto, nelle scelte organizzative demandate al datore di lavoro, nel rispetto dell'obbligo di assicurare un'organizzazione del servizio di primo soccorso e antincendio adeguata alle caratteristiche del luogo di lavoro e ai rischi presenti."
+   ],
+   "refs": [
+    "D.Lgs. 81/2008"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "82be6ed9da18",
+   "title": "Gunnebo, il controllo accessi entra in una nuova dimensione",
+   "title_original": "Gunnebo, il controllo accessi entra in una nuova dimensione",
+   "url": "https://www.impiantinews.it/sicurezza/protagonisti/gunnebo-il-controllo-accessi-entra-in-una-nuova-dimensione/",
+   "source": "Impianti News",
+   "date": "2026-12-11T15:18:17+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/testaAeroporti-cop.jpg",
+   "summary": [
+    "Home » Gunnebo, il controllo accessi entra in una nuova dimensione Un 2026 che ha visto Gunnebo Italia Entrance Control raggiungere obiettivi ambiziosi, razionalizzare la propria offerta e introdurre importanti innovazioni tecnologiche apre la strada a un 2027 segnato da nuove sfide normative e dall’accordo per l’ingresso nel Gruppo ASSA ABLOY.",
+    "Il 2026 è stato un anno di importanti novità per Gunnebo Italia Entrance Control.",
+    "Manterremo la nostra neutralità tecnologica, garantendo l’interoperabilità dei varchi Gunnebo con le piattaforme e i sistemi di controllo accessi presenti sul mercato."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "274231e69b61",
+   "title": "Report Genetec 2027 sulla sicurezza fisica: le aziende non sfruttano appieno le tecnologie già in uso",
+   "title_original": "Report Genetec 2027 sulla sicurezza fisica: le aziende non sfruttano appieno le tecnologie già in uso",
+   "url": "https://www.impiantinews.it/sicurezza/attualita/report-genetec-2027-sulla-sicurezza-fisica-le-aziende-non-sfruttano-appieno-le-tecnologie-gia-in-uso/",
+   "source": "Impianti News",
+   "date": "2026-12-11T10:36:25+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/PRImage_IT_Cover-State-of-Physical-Security-cop.jpg",
+   "summary": [
+    "Home » Report Genetec 2027 sulla sicurezza fisica: le aziende non sfruttano appieno le tecnologie già in uso Genetec Inc. (“Genetec”), fornitore leader a livello mondiale di software per la sicurezza fisica, ha pubblicato la settima edizione del report annuale di settore.",
+    "Secondo l’edizione 2027, le aziende stanno adottando un approccio più mirato agli investimenti nella sicurezza fisica, concentrandosi su tre priorità: ottimizzazione delle tecnologie già presenti, aggiornamenti graduali e verifica dell’effettivo ritorno degli investimenti.",
+    "Per le organizzazioni che devono gestire requisiti diversi tra più sedi, decidere dove far risiedere sistemi e dati diventa parte integrante dell’intera strategia di aggiornamento."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "aa128150c3e2",
+   "title": "Riserva idrica per impianti antincendio a sprinkler e idranti: criteri di scelta e integrazione impiantistica",
+   "title_original": "Riserva idrica per impianti antincendio a sprinkler e idranti: criteri di scelta e integrazione impiantistica",
+   "url": "https://ediltecnico.it/riserva-idrica-impianti-antincendio-sprinkler-idranti/",
+   "source": "Ediltecnico",
+   "date": "2026-12-11T05:22:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://ediltecnico.it/wp-content/uploads/2026/12/pexels-manh-cuong-le-2155495806-34030225.jpg",
+   "summary": [
+    "Dal volume utile della vasca alle condizioni di aspirazione delle pompe, dalla portata e prevalenza ai vincoli di installazione: vediamo quali parametri considerare nella progettazione della riserva idrica antincendio e come le soluzioni prefabbricate di GAZEBO consentono di integrare vasca, gruppo di pompaggio e locale tecnico.",
+    "Quando l’alimentazione prevede una riserva idrica antincendio e un gruppo di pompaggio, il volume utile richiesto è il punto di partenza per la scelta della vasca.",
+    "Clicca qui, è gratis Valutare una riserva idrica in fase di progetto di un nuovo impianto o di integrazione di un’alimentazione esistente significa mettere sprinkler e idranti in condizione di disporre in anticipo di tutta l’acqua necessaria, accumulata in una vasca riservata a questo impiego e pronta nel momento in cui l’impianto entra in funzione."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "4ee44408b0c5",
+   "title": "Prevenzione incendi nei locali di pubblico spettacolo: INAIL approfondisce la RTV V.15",
+   "title_original": "Prevenzione incendi nei locali di pubblico spettacolo: INAIL approfondisce la RTV V.15",
+   "url": "https://www.insic.it/prevenzione-incendi/progettazione-antincendio/prevenzione-incendi-nei-locali-di-pubblico-spettacolo-inail-approfondisce-la-rtv-v-15/",
+   "source": "InSic",
+   "date": "2026-12-11T03:12:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/INAIL_Locali-pubblico-spettacolo.png",
+   "summary": [
+    "La progettazione antincendio delle attività di intrattenimento e di spettacolo a carattere pubblico è al centro di una nuova pubblicazione INAIL.",
+    "Il volume analizza l’applicazione della Regola Tecnica Verticale V.15 del Codice di prevenzione incendi attraverso un caso studio dedicato alla realizzazione di un teatro, confrontando i risultati con quelli ottenuti applicando la normativa tradizionale.",
+    "La pubblicazione Prevenzione incendi nelle attività di intrattenimento e di spettacolo a carattere pubblico.",
+    "Prevenzione incendi negli edifici residenziali: la nuova pubblicazione INAIL sulla RTV V.14Prevenzione incendi nelle strutture sanitarie: pubblicazione INAILPrevenzione incendi in edifici tutelati: una pubblicazione INAIL"
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "93acfcca16e5",
    "title": "Come uno smart building aumenta la sicurezza per le persone",
@@ -18,6 +175,70 @@
    "refs": [],
    "categories": [
     "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "95d2e0bcafdc",
+   "title": "Le 10 migliori aziende di sicurezza antincendio in India nel 2027",
+   "title_original": "Top 10 Best Fire Safety Companies In India In 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-fire-safety-companies-in-india-in-2027/",
+   "source": "Inventiva",
+   "date": "2026-12-11T02:18:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.inventiva.co.in/wp-content/uploads/2026/11/Inventiva-26.jpg",
+   "summary": [
+    "Ceasefire offre un ampio portafoglio di estintori portatili, inclusi estintori a polvere secca ABC, estintori ad anidride carbonica, estintori a schiuma, estintori a base d'acqua ed estintori con agenti puliti.",
+    "NewAge Fire Fighting Company Limited è un produttore di attrezzature per la sicurezza antincendio e la risposta alle emergenze con sede nel Gujarat, fondato nel 1960.",
+    "L'azienda è specializzata in manichette antincendio, attrezzature antincendio industriali, veicoli di risposta alle emergenze, infrastrutture per idranti e tecnologie di soppressione specializzate. NewAge serve i vigili del fuoco municipali, le squadre di risposta alle emergenze industriali, le compagnie petrolifere, le imprese manifatturiere, gli aeroporti, i porti e le organizzazioni infrastrutturali."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "5067241b9a3b",
+   "title": "Le 10 migliori aziende di attrezzature antincendio in India nel 2027",
+   "title_original": "Top 10 Best Fire Protection Equipment Companies In India In 2027",
+   "url": "https://www.inventiva.co.in/trends/top-10-best-fire-protection-equipment-companies-in-india-in-2027/",
+   "source": "Inventiva",
+   "date": "2026-12-11T02:15:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.inventiva.co.in/wp-content/uploads/2026/11/Inventiva-26.jpg",
+   "summary": [
+    "Ceasefire Industries è una delle aziende leader in India nel settore delle apparecchiature antincendio, specializzata in estintori, sistemi automatici di estinzione incendi, apparecchiature di rilevamento incendi e soluzioni integrate di sicurezza antincendio.",
+    "NewAge Fire Fighting Company Limited è un affermato produttore indiano di attrezzature antincendio, sistemi antincendio industriali, manichette antincendio, veicoli antincendio e infrastrutture di risposta alle emergenze.",
+    "L’infrastruttura produttiva di NewAge supporta l’approvvigionamento nazionale e la distribuzione internazionale delle apparecchiature. La sua vasta esperienza nell'hardware antincendio la distingue dalle aziende che si concentrano principalmente sulla rilevazione elettronica degli incendi o sugli estintori portatili."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "ab20cc50a825",
+   "title": "Videosorveglianza in condominio, quando cancellare le immagini può costituire una violazione della privacy",
+   "title_original": "Videosorveglianza in condominio, quando cancellare le immagini può costituire una violazione della privacy",
+   "url": "https://www.federprivacy.org/strumenti/accesso-ristretto/videosorveglianza-in-condominio-quando-cancellare-le-immagini-puo-costituire-una-violazione-della-privacy",
+   "source": "Federprivacy",
+   "date": "2026-12-11T01:43:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.federprivacy.org/images/videosorveglianza-condominio.jpg",
+   "summary": [
+    "Nella gestione della videosorveglianza condominiale, una delle principali preoccupazioni dell’amministratore riguarda la corretta individuazione dei tempi di conservazione delle immagini, nella consapevolezza che una loro ingiustificata protrazione possa esporre il condominio a una violazione della normativa in materia di protezione dei dati personali."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
@@ -45,6 +266,28 @@
     "antincendio"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "5f0a353f96f0",
+   "title": "Citerna investe nella sicurezza: un nuovo sistema di videosorveglianza e lettura targhe",
+   "title_original": "Citerna investe nella sicurezza: un nuovo sistema di videosorveglianza e lettura targhe",
+   "url": "https://www2.saturnonotizie.it/news/read/211569/telecamere-videosorveglianza.html",
+   "source": "www2.saturnonotizie",
+   "date": "2026-12-10T16:00:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www2.saturnonotizie.it/uploads/news/posts/2026/12/211569/1c96237f2048f7eb50c3f3407a389a485d591243_full.jpeg",
+   "summary": [
+    "Nuove telecamere a Pistrino, Fighille e Citerna e un varco elettronico LPR sulla SP 100 nella rotatoria d’ingresso alla frazione di Pistrino. Il Comune avvia un piano di rafforzamento della sicurezza urbana che proseguirà nei prossimi anni.",
+    "Un importante investimento per rafforzare la sicurezza urbana e il controllo del territorio, attraverso la realizzazione di un nuovo sistema integrato di videosorveglianza e lettura automatica delle targhe.",
+    "Il nuovo varco sarà dotato di una telecamera LPR SELEA per la lettura automatica delle targhe, con sensore di contesto in grado di rilevare anche marca, modello, colore e classe del veicolo."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
@@ -115,6 +358,30 @@
    ],
    "categories": [
     "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "099a363ea56c",
+   "title": "Rivista Antincendio: è online il numero di dicembre 2026",
+   "title_original": "Rivista Antincendio: è online il numero di dicembre 2026",
+   "url": "https://www.insic.it/prevenzione-incendi/rivista-antincendio-e-online-il-numero-di-dicembre-2026/",
+   "source": "InSic",
+   "date": "2026-12-10T02:13:00+00:00",
+   "added": "2026-12-11T23:27:06.364438+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/Antincendio-12_2026.png",
+   "summary": [
+    "E’ online sul sito di EPC Editore, Antincendio dicembre 2026, la rivista punto di riferimento per migliaia di professionisti del settore.",
+    "A cinque anni dalla sua emanazione, il D.M. 1° settembre 2021, il cosiddetto “Decreto Controlli”, rappresenta molto più di una riforma della disciplina della manutenzione antincendio.",
+    "Giovanni Scudier – PadovaIng. Guido Cassella, Esse Ti Esse Ingegneria – Padova, Coordinatore Commissione Antincendio Ordine Ingegneri Padova Il presente contributo approfondisce i profili soggettivi introdotti dal D.M. 1° settembre 2021, ponendo al centro dell’analisi la figura del Tecnico Manutentore Qualificato (TMQ) e il suo rilevante impatto sotto il profilo normativo, tecnico e di mercato."
+   ],
+   "refs": [
+    "UNI 9494-2"
+   ],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": false,
    "lang": "it",
