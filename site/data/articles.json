@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:27:06.364438+00:00",
+ "updated": "2026-12-12T14:46:20.376142+00:00",
  "articles": [
   {
    "id": "e2ac85f44bae",
@@ -64,6 +64,30 @@
    ],
    "categories": [
     "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "a56c0bb1b25d",
+   "title": "Case green, il Governo italiano si impegna formalmente a recepire la direttiva",
+   "title_original": "Case green, il Governo italiano si impegna formalmente a recepire la direttiva",
+   "url": "https://www.ilsole24ore.com/art/case-green-governo-italiano-si-impegna-formalmente-recepire-direttiva-AJJuWZjC",
+   "source": "Il Sole 24 Ore",
+   "date": "2026-12-11T15:59:00+00:00",
+   "added": "2026-12-12T14:46:20.376142+00:00",
+   "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/12/Immagini/Ritagli/AdobeStock_117915417-U60824874352viQ-1440x752@IlSole24Ore-Web.jpeg?r=1170x507",
+   "summary": [
+    "Translated by AI.For feedback, please contact english@ilsole24ore.com Translated by AI.For feedback, please contact english@ilsole24ore.com Il Governo si impegna formalmente, per la prima volta, a recepire la direttiva Case green. Dicono questo i due ordini del giorno, presentati da Pd e M5s e approvati in commissione Politiche Ue al Senato, nell’ambito della discussione sul Ddl di delegazione europea.",
+    "Nello specifico, l’Italia avrebbe dovuto recepire il testo entro il 29 maggio scorso: un adempimento necessario ad adeguare le nostre norme ai principi comunicati.",
+    "Impegnandosi formalmente con due ordini del giorno, nei quali si spiega che l’esecutivo darà attuazione alla direttiva 2024/1275 sulla prestazione energetica nell’edilizia."
+   ],
+   "refs": [
+    "direttiva 2024/1275"
+   ],
+   "categories": [
+    "bms"
    ],
    "is_norm": true,
    "lang": "it",
