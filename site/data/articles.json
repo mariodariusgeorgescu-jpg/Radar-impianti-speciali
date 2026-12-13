@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-12T14:46:20.376142+00:00",
+ "updated": "2026-12-13T05:57:04.916451+00:00",
  "articles": [
+  {
+   "id": "162eaec16dcb",
+   "title": "Data center: perche’ la sicurezza fisica diventa strategica quanto la cybersecurity",
+   "title_original": "Data center: perche’ la sicurezza fisica diventa strategica quanto la cybersecurity",
+   "url": "https://www.secsolution.com/notizia.asp?id=22280&c=8",
+   "source": "SecSolution",
+   "date": "2026-12-13T02:00:00+00:00",
+   "added": "2026-12-13T05:57:04.916451+00:00",
+   "image": "https://www.secsolution.com/pict/news/22280.jpg",
+   "summary": [
+    "La crescita di cloud, intelligenza artificiale e servizi digitali sta trasformando i data center in infrastrutture sempre più critiche per l'economia europea.",
+    "In questo scenario, la protezione delle strutture non può più limitarsi alla sola cybersecurity, ma deve integrare un approccio multilivello capace di difendere persone, dati e asset fisici.",
+    "A evidenziarlo è Hanwha Vision, secondo cui l'evoluzione delle minacce impone una maggiore convergenza tra sicurezza informatica e sicurezza fisica.",
+    "Con l'entrata in vigore delle nuove normative europee sulla cyber-resilience, la protezione dei sistemi di videosorveglianza diventa parte integrante della strategia complessiva di difesa."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "43c4b14def0a",
+   "title": "Videosorveglianza, via libera ai fondi per tre Comuni dell’area metropolitana: c’è anche San Paolo Bel Sito",
+   "title_original": "Videosorveglianza, via libera ai fondi per tre Comuni dell’area metropolitana: c’è anche San Paolo Bel Sito",
+   "url": "https://www.ilgiornalelocale.it/2026/12/videosorveglianza-ce-il-via-libera-ai-fondi-per-tre-comuni-dellarea-metropolitana/",
+   "source": "Ilgiornalelocale.it",
+   "date": "2026-12-12T06:51:00+00:00",
+   "added": "2026-12-13T05:57:04.916451+00:00",
+   "image": "https://www.ilgiornalelocale.it/wp-content/uploads/2026/03/videosorveglianza-scaled.jpg",
+   "summary": [
+    "NAPOLI (rgl) – Il Ministero dell’Interno finanzia i progetti di videosorveglianza di Massa Lubrense, San Paolo Bel Sito e Casola di Napoli.",
+    "I tre Comuni figurano nella graduatoria definitiva approvata con decreto ministeriale del 3 dicembre 2026, nell’ambito del programma di cofinanziamento destinato a rafforzare la sicurezza urbana e la prevenzione dei reati.",
+    "A comunicarlo è il prefetto di Napoli, Michele Di Bari, che ha reso noto l’esito della procedura rivolta ai Comuni dell’area metropolitana.",
+    "Le telecamere potranno rappresentare uno strumento di supporto alle forze dell’ordine nelle attività di prevenzione e nelle indagini, oltre a svolgere una funzione deterrente contro furti, vandalismi e fenomeni di microcriminalità."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "e2ac85f44bae",
    "title": "Telecamere per il controllo del traffico: occhio alla privacy",
@@ -288,6 +334,26 @@
    ],
    "categories": [
     "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "9b05f9aa592c",
+   "title": "Gunnebo Italia, il controllo accessi entra in una nuova dimensione",
+   "title_original": "Gunnebo Italia, il controllo accessi entra in una nuova dimensione",
+   "url": "https://www.edilportale.com/news/2026/12/aziende/gunnebo-italia-il-controllo-accessi-entra-in-una-nuova-dimensione_113229_5.html",
+   "source": "Edilportale",
+   "date": "2026-12-10T22:00:00+00:00",
+   "added": "2026-12-13T05:57:04.916451+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.xPXaLMedAF6r9OJLviDJDw&pid=News",
+   "summary": [
+    "Innovazione tecnologica, nuove sfide normative e l’accordo per l’ingresso nel Gruppo ASSA ABLOY segnano il percorso verso il 2027 ..."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
    ],
    "is_norm": true,
    "lang": "it",
