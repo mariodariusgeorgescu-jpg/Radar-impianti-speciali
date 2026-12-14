@@ -1,6 +1,116 @@
 window.NEWS_DATA = {
- "updated": "2026-12-13T21:31:24.133326+00:00",
+ "updated": "2026-12-14T14:00:19.817798+00:00",
  "articles": [
+  {
+   "id": "ec0487a79fb9",
+   "title": "Posto esterno IP 5 MP Hikvision",
+   "title_original": "Posto esterno IP 5 MP Hikvision",
+   "url": "https://www.impiantinews.it/sicurezza/prodotti/posto-esterno-ip-5-mp-hikvision/",
+   "source": "Impianti News",
+   "date": "2026-12-14T10:40:32+00:00",
+   "added": "2026-12-14T14:00:19.817798+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/news-solution-Videocitofono-5MP-100-cop.jpg",
+   "summary": [
+    "Capitolati e committenze evolute chiedono oggi alla videocitofonia ciò che fino a ieri chiedevano alla videosorveglianza: evidenza visiva, risoluzioni oltre i 2 MP, codec di nuova generazione e piena interoperabilità con le infrastrutture già in esercizio.",
+    "Il nuovo posto esterno IP modulare completa la gamma della serie Intercom e trasferisce sul varco gli standard d’immagine e di integrazione propri dei sistemi di videosorveglianza professionali.",
+    "Con gli aggiornamenti firmware più recenti il dispositivo introduce la gestione del codec H.265, che ottimizza banda e occupazione d’archivio senza penalizzare la qualità dell’immagine.",
+    "Risoluzione 5 MP, controllo completo dell’immagine, robustezza dei materiali e interoperabilità: quattro leve che, insieme, ridefiniscono il ruolo del posto esterno nella videocitofonia IP professionale."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "2a876fd4acde",
+   "title": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "title_original": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "url": "https://anie.it/corso-di-formazione-tecnici-manutentori-impianti-irai-ed-evac-in-conformita-al-decreto-controlli-68/",
+   "source": "ANIE",
+   "date": "2026-12-14T09:55:36+00:00",
+   "added": "2026-12-14T14:00:19.817798+00:00",
+   "image": "https://www.anieservizintegrati.it/wp-content/uploads/2025/01/IRAI-EVAC-copertina-corso-legnano.png",
+   "summary": [
+    "Offrire a tutti gli operatori del settore una preparazione puntuale attraverso un programma didattico – sia tecnico che pratico – che fornisce da un lato le competenze necessarie per l’attività di manutenzione dei presìdi e degli impianti di rivelazione e allarme incendio e dall’altro la corretta informazione a tutte le figure che operano nel settore delle tecniche di manutenzione, alla luce delle norme e della legislazione vigente."
+   ],
+   "refs": [],
+   "categories": [
+    "evac",
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "391d2f8a575a",
+   "title": "Smart glasses sul lavoro o per fini di pubblica sicurezza",
+   "title_original": "Smart glasses sul lavoro o per fini di pubblica sicurezza",
+   "url": "https://www.impiantinews.it/sicurezza/norme-leggi/smart-glasses-sul-lavoro-o-per-fini-di-pubblica-sicurezza/",
+   "source": "Impianti News",
+   "date": "2026-12-14T06:00:18+00:00",
+   "added": "2026-12-14T14:00:19.817798+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/OCCHIALI_AdobeStock_2185925909_Editorial_Use_Only_36724381_View-e1796034550733.jpeg",
+   "summary": [
+    "Home » Smart glasses sul lavoro o per fini di pubblica sicurezza «Noto che gli occhiali intelligenti dotati di fotocamera e microfono stanno diventando sempre più diffusi e discre­ti. un datore di lavoro potrebbe fornirli ai dipendenti per documentare le attività sul campo?",
+    "Un operatore delle forze dell’ordine potrebbe utilizzarli per l’identificazione di criminali tramite riconoscimento facciale?» chiede un lettore di Sicurezza.",
+    "Sul posto di lavoro, l’impiego di smart glasses potrebbe trovare applicazione ma dovrebbe sot­tostare ai limiti e alle condizioni dell’art. 4 dello Statuto dei Lavoratori, essendo dispositivi dai quali può facilmente derivare il controllo a di­stanza dei dipendenti."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c27b37a6d28d",
+   "title": "HIKVISION: posto esterno per la videocitofonia professionale",
+   "title_original": "HIKVISION: posto esterno per la videocitofonia professionale",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22184&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-14T03:00:00+00:00",
+   "added": "2026-12-14T14:00:19.817798+00:00",
+   "image": "https://www.secsolution.com/pict/news/22184.jpg",
+   "summary": [
+    "Il posto esterno DS-KD8005-IME1/S integra una telecamera da 5 MP con campo visivo 134°×82°, tecnologia WDR e illuminazione IR, garantendo una verifica degli accessi efficace anche in condizioni di luce difficili.",
+    "Tra le principali caratteristiche, spiccano il supporto ai codec H.265 e al protocollo ONVIF, per l'integrazione con i sistemi di videosorveglianza esistenti e una gestione più efficiente di banda e archiviazione.",
+    "Configurabile con 0, 1 o 2 pulsanti e in grado di gestire fino a 1.000 posti interni, si adatta sia a contesti residenziali sia a installazioni condominiali e direzionali."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "a371fb0168a9",
+   "title": "SICUREZZA 2027 cresce con il mercato delle costruzioni: opere pubbliche…",
+   "title_original": "SICUREZZA 2027 cresce con il mercato delle costruzioni: opere pubbliche, smart building e resilienza tra i motori dello sviluppo",
+   "url": "https://www.secsolution.com/notizia.asp?id=22283&c=2",
+   "source": "SecSolution",
+   "date": "2026-12-14T02:00:00+00:00",
+   "added": "2026-12-14T14:00:19.817798+00:00",
+   "image": "https://www.secsolution.com/pict/news/22283.jpg",
+   "summary": [
+    "La sicurezza degli edifici e delle infrastrutture sarà tra i temi centrali di SICUREZZA 2027, in programma dal 17 al 19 novembre 2027 a Fiera Milano nell'ambito di MIBA - Milan International Building Alliance.",
+    "Uno scenario sostenuto dall'andamento positivo del mercato delle costruzioni che, secondo il 41° Rapporto Congiunturale e Previsionale CRESME, nel 2026 raggiungerà un valore di 327,1 miliardi di euro, con una crescita reale del 2,6% e investimenti in aumento del 2,9%.",
+    "A trainare il settore sono soprattutto le nuove costruzioni (+8%) e le opere pubbliche, che con 95,6 miliardi di euro diventano il primo comparto del mercato."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "162eaec16dcb",
    "title": "Data center: perche’ la sicurezza fisica diventa strategica quanto la cybersecurity",
