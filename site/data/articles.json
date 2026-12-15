@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-14T14:00:19.817798+00:00",
+ "updated": "2026-12-15T11:59:39.734038+00:00",
  "articles": [
+  {
+   "id": "62c727ce3065",
+   "title": "SSAIB accoglie con favore nuovi percorsi di valutazione dei lavoratori",
+   "title_original": "SSAIB welcomes new worker assessment pathways",
+   "url": "https://securityjournaluk.com/ssaib-welcomes-worker-assessment-pathways/",
+   "source": "Security Journal UK",
+   "date": "2026-12-15T07:28:00+00:00",
+   "added": "2026-12-15T11:59:39.734038+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/SSAIB-welcomes-new-worker-assessment-pathways.jpg",
+   "summary": [
+    "SSAIB ha accolto con favore l'introduzione di tre nuovi percorsi di valutazione dei lavoratori esperti (EWA) per sistemi antincendio, di emergenza e di sicurezza (FESS), sviluppati in collaborazione con BPEC, Banham Academy e più ampie parti interessate del settore.",
+    "I nuovi percorsi riguardano i sistemi di allarme antintrusione, i sistemi di controllo degli accessi e i sistemi di videosorveglianza (VSS), fornendo ai professionisti esperti un percorso alternativo per dimostrare la propria competenza professionale e ottenere il riconoscimento formale delle proprie competenze e conoscenze esistenti.",
+    "I nuovi percorsi di valutazione dei lavoratori esperti sono stati sviluppati da BPEC in collaborazione con datori di lavoro, fornitori di formazione e specialisti del settore, garantendo che le valutazioni riflettano le pratiche lavorative del mondo reale e gli standard di competenza tecnica attesi in tutto il settore."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "9127ea74802e",
+   "title": "Doing Security: protezione cyber per telecamere gia’ esistenti",
+   "title_original": "Doing Security: protezione cyber per telecamere gia’ esistenti",
+   "url": "https://www.secsolution.com/notizia.asp?id=22286&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-15T02:30:00+00:00",
+   "added": "2026-12-15T11:59:39.734038+00:00",
+   "image": "https://www.secsolution.com/pict/news/22286.jpg",
+   "summary": [
+    "La cybersecurity dei sistemi di videosorveglianza è una priorità, soprattutto alla luce delle prescrizioni introdotte dalla NIS2 e della crescente esposizione delle telecamere IP agli attacchi informatici.",
+    "Molti dispositivi ancora in servizio utilizzano infatti firmware non aggiornati, presentano vulnerabilità note o adottano credenziali deboli che possono essere sfruttate per accedere ai flussi video, modificarne la configurazione o utilizzare la telecamera come punto di ingresso verso il resto della rete aziendale.",
+    "Per affrontare il problema senza ricorrere alla sostituzione dell'intero parco installato, Doing Security ha presentato KEY VIEW RETROFIT, una soluzione progettata per innalzare il livello di protezione delle telecamere IP esistenti."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "36802ca23dbf",
+   "title": "L'AI sta facendo aumentare il costo della sicurezza fisica?",
+   "title_original": "L'AI sta facendo aumentare il costo della sicurezza fisica?",
+   "url": "https://www.secsolution.com/articolo.asp?id=1676",
+   "source": "SecSolution",
+   "date": "2026-12-15T02:00:00+00:00",
+   "added": "2026-12-15T11:59:39.734038+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1676.jpg",
+   "summary": [
+    "Dopo l’impennata innescata dalla combo pandemia-crisi energetica-guerra in Ucraina, l’inflazione si è ridotta, ma non è tornata ai livelli considerati “normali” (circa il 2%).",
+    "A questo si aggiungono nuovi fattori di pressione, come dazi commerciali e tensioni geopolitiche.",
+    "Il mercato della sicurezza fisica non è indenne da questi flussi e intrecci.",
+    "La supply chain è molto più stabile rispetto agli anni del Covid, ma la corsa globale all’AI sta creando una nuova pressione sui componenti elettronici, con il risultato che telecamere, server, storage e registratori continueranno probabilmente ad aumentare di prezzo anche nei prossimi anni."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "ec0487a79fb9",
    "title": "Posto esterno IP 5 MP Hikvision",
@@ -42,6 +109,49 @@
     "antincendio"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "bc2b46bd8282",
+   "title": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "title_original": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "url": "https://anie.it/corso-di-formazione-tecnici-manutentori-impianti-irai-ed-evac-in-conformita-al-decreto-controlli-67/",
+   "source": "ANIE",
+   "date": "2026-12-14T09:53:24+00:00",
+   "added": "2026-12-15T11:59:39.734038+00:00",
+   "image": "https://www.anieservizintegrati.it/wp-content/uploads/2025/01/IRAI-EVAC-copertina-corso-taranto.png",
+   "summary": [
+    "Offrire a tutti gli operatori del settore una preparazione puntuale attraverso un programma didattico – sia tecnico che pratico – che fornisce da un lato le competenze necessarie per l’attività di manutenzione dei presìdi e degli impianti di rivelazione e allarme incendio e dall’altro la corretta informazione a tutte le figure che operano nel settore delle tecniche di manutenzione, alla luce delle norme e della legislazione vigente."
+   ],
+   "refs": [],
+   "categories": [
+    "evac",
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "b1dd43dab96b",
+   "title": "Gunnebo, il controllo accessi entra in una nuova dimensione",
+   "title_original": "Gunnebo, il controllo accessi entra in una nuova dimensione",
+   "url": "https://www.insic.it/privacy-e-sicurezza/security-articoli/gunnebo-il-controllo-accessi-entra-in-una-nuova-dimensione/",
+   "source": "InSic",
+   "date": "2026-12-14T06:12:00+00:00",
+   "added": "2026-12-15T11:59:39.734038+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/Gunnebo_controllo-accessi-aeroporti.png",
+   "summary": [
+    "Un 2026 che ha visto Gunnebo Italia Entrance Control raggiungere obiettivi ambiziosi, razionalizzare la propria offerta e introdurre importanti innovazioni tecnologiche apre la strada a un 2027 segnato da nuove sfide normative e dall’accordo per l’ingresso nel Gruppo ASSA ABLOY.",
+    "Il 2026 è stato un anno di importanti novità per Gunnebo Italia Entrance Control.",
+    "Manterremo la nostra neutralità tecnologica, garantendo l’interoperabilità dei varchi Gunnebo con le piattaforme e i sistemi di controllo accessi presenti sul mercato."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
