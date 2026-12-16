@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-15T11:59:39.734038+00:00",
+ "updated": "2026-12-16T05:56:04.046067+00:00",
  "articles": [
+  {
+   "id": "b8a39b504ad6",
+   "title": "Note e chiarimenti al DM 03 agosto 2015",
+   "title_original": "Note e chiarimenti al DM 03 agosto 2015",
+   "url": "https://www.certifico.com/prevenzione-incendi/note-e-chiarimenti-al-dm-03-agosto-2015",
+   "source": "Certifico",
+   "date": "2026-12-16T03:59:01+00:00",
+   "added": "2026-12-16T05:56:04.046067+00:00",
+   "image": "https://www.certifico.com/images/articoli/news2021/02/note-e-chiarimenti-al-dm-03-agosto-2015.png",
+   "summary": [
+    "Note e chiarimenti ufficiali VVF al Codice di Prevenzione Incendi DM 03 agosto 2015.",
+    "VVF, Circolare n. 6251 del 18 maggio 2016DPR 151/11 Allegato I Att. n. 18: Esercizi di vendita di...",
+    "Update 06.12.2017: Pubblicato il Decreto 22 Novembre 2017Approvazione della regola tecnica di prevenzione incendi per l’insta...",
+    "Testata editoriale iscritta al n. 22/2024 del registro periodici della cancelleria del Tribunale di Perugia in data 19.11.2024"
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "8425ddf4c85b",
+   "title": "VIMAR: pannello fuoriporta per hospitality",
+   "title_original": "VIMAR: pannello fuoriporta per hospitality",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22222&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-16T02:00:00+00:00",
+   "added": "2026-12-16T05:56:04.046067+00:00",
+   "image": "https://www.secsolution.com/pict/news/22222.jpg",
+   "summary": [
+    "Il nuovo pannello fuoriporta Tactil per il settore hospitality, basato su tecnologia KNX Secure, coniuga design, sicurezza e semplicità d’uso.",
+    "Il dispositivo integra un lettore RFID e Bluetooth, consentendo l’apertura tramite card oppure direttamente da smartphone attraverso l’app View Key.",
+    "Facile da installare su scatole tonde da 2 moduli o rettangolari da 3 moduli, sia in configurazione orizzontale sia verticale, è caratterizzato da un elegante frontale in vetro disponibile nelle finiture bianco e nero.",
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "62c727ce3065",
    "title": "SSAIB accoglie con favore nuovi percorsi di valutazione dei lavoratori",
@@ -22,6 +68,29 @@
    "is_norm": false,
    "lang": "en",
    "translated": true
+  },
+  {
+   "id": "3a3b4cd89d99",
+   "title": "Un nuovo Centro di Formazione per manutentori antincendio",
+   "title_original": "Un nuovo Centro di Formazione per manutentori antincendio",
+   "url": "https://www.insic.it/prevenzione-incendi/un-nuovo-centro-di-formazione-per-manutentori-antincendio/",
+   "source": "InSic",
+   "date": "2026-12-15T07:13:00+00:00",
+   "added": "2026-12-16T05:56:04.046067+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/Il-Centro-di-Formazione-CC-Antincendio.png",
+   "summary": [
+    "Si amplia nel Sud Italia l’offerta formativa dedicata ai professionisti della manutenzione antincendio.",
+    "A Battipaglia nasce un nuovo Centro di Formazione e Sede d’esame per la qualificazione dei Tecnici Manutentori Antincendio, realizzato da C.C.",
+    "Antincendio in convenzione con l’Associazione M.A.I.A.",
+    "Un importante sviluppo è rappresentato dalla recente autorizzazione come Centro di Formazione e Sede d’esame per la qualifica dei Tecnici Manutentori Antincendio, nell’ambito della convenzione con l’Associazione M.A.I.A., secondo quanto previsto dal D.M. 1° settembre 2021."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
   },
   {
    "id": "9127ea74802e",
@@ -121,6 +190,27 @@
    "date": "2026-12-14T09:53:24+00:00",
    "added": "2026-12-15T11:59:39.734038+00:00",
    "image": "https://www.anieservizintegrati.it/wp-content/uploads/2025/01/IRAI-EVAC-copertina-corso-taranto.png",
+   "summary": [
+    "Offrire a tutti gli operatori del settore una preparazione puntuale attraverso un programma didattico – sia tecnico che pratico – che fornisce da un lato le competenze necessarie per l’attività di manutenzione dei presìdi e degli impianti di rivelazione e allarme incendio e dall’altro la corretta informazione a tutte le figure che operano nel settore delle tecniche di manutenzione, alla luce delle norme e della legislazione vigente."
+   ],
+   "refs": [],
+   "categories": [
+    "evac",
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "4df7c7d87a6a",
+   "title": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "title_original": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "url": "https://anie.it/corso-di-formazione-tecnici-manutentori-impianti-irai-ed-evac-in-conformita-al-decreto-controlli-66/",
+   "source": "ANIE",
+   "date": "2026-12-14T09:51:58+00:00",
+   "added": "2026-12-16T05:56:04.046067+00:00",
+   "image": "https://www.anieservizintegrati.it/wp-content/uploads/2025/07/IRAI-EVAC-copertina-corso-SABAUDIA.png",
    "summary": [
     "Offrire a tutti gli operatori del settore una preparazione puntuale attraverso un programma didattico – sia tecnico che pratico – che fornisce da un lato le competenze necessarie per l’attività di manutenzione dei presìdi e degli impianti di rivelazione e allarme incendio e dall’altro la corretta informazione a tutte le figure che operano nel settore delle tecniche di manutenzione, alla luce delle norme e della legislazione vigente."
    ],
