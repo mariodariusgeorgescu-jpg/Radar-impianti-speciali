@@ -1,6 +1,49 @@
 window.NEWS_DATA = {
- "updated": "2026-12-16T05:56:04.046067+00:00",
+ "updated": "2026-12-16T17:12:44.876669+00:00",
  "articles": [
+  {
+   "id": "d40cee413404",
+   "title": "L'Ue porta avanti l'infrazione all'Italia sulle 'case green'",
+   "title_original": "L'Ue porta avanti l'infrazione all'Italia sulle 'case green'",
+   "url": "https://www.msn.com/it-it/notizie/other/lue-porta-avanti-linfrazione-allitalia-sulle-case-green/ar-AA2jGEte",
+   "source": "ANSA on MSN",
+   "date": "2026-12-16T06:28:00+00:00",
+   "added": "2026-12-16T17:12:44.876669+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.Vxm2YNm7TaLN1uulSxwGRQ&pid=News",
+   "summary": [
+    "(ANSA) - BRUXELLES, 16 DIC - La Commissione europea porta avanti la procedura di infrazione contro l'Italia e altri 9 Paesi Ue per non aver recepito \"integralmente\" la direttiva 'case green' sul rendi ..."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "9207aabaf0b9",
+   "title": "Come cambia l’analisi video col linguaggio naturale",
+   "title_original": "Come cambia l’analisi video col linguaggio naturale",
+   "url": "https://www.impiantinews.it/sicurezza/tecnica/come-cambia-lanalisi-video-col-linguaggio-naturale/",
+   "source": "Impianti News",
+   "date": "2026-12-16T06:00:41+00:00",
+   "added": "2026-12-16T17:12:44.876669+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/Telecamera_riconoscimento_6_26-scaled-e1796035035734-1024x733.png",
+   "summary": [
+    "L’elaborazione locale (Edge AI) e i modelli che associano immagini e linguaggio naturale (vlm) ampliano le possibilità della videoanalisi, dalla ricerca nei video alla verifica degli allarmi.",
+    "L’analisi video per la sicurezza è pas­sata dal semplice rilevamento del movimento a sistemi capaci di riconoscere persone e vei­coli, seguirne gli spostamenti e identificare eventi secondo regole definite.",
+    "Il trattamento locale, inoltre, non elimina gli obblighi relativi alla protezione dei dati personali.",
+    "Nel primo caso l’operatore può verificare direttamente i foto­grammi proposti; nel secondo un errore di classificazione può modificare la gestione dell’evento."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "b8a39b504ad6",
    "title": "Note e chiarimenti al DM 03 agosto 2015",
@@ -44,6 +87,26 @@ window.NEWS_DATA = {
     "bms"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0c3eebf13913",
+   "title": "Décret BACS : la France loin des 100 000 GTB visées en 2030",
+   "title_original": "Décret BACS : la France loin des 100 000 GTB visées en 2030",
+   "url": "https://mesinfos.fr/decret-bacs-la-france-loin-des-100-000-gtb-visees-en-2030-345042.html",
+   "source": "mesinfos",
+   "date": "2026-12-15T16:00:00+00:00",
+   "added": "2026-12-16T17:12:44.876669+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.-aDQUWMfZsoKeD5Ug50P5Q&pid=News",
+   "summary": [
+    "Découvrez pourquoi la France est loin d'atteindre son objectif de 100 000 systèmes BACS d'ici 2030, avec seulement 32 000 installations en 2025 selon RTE."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -224,6 +287,27 @@ window.NEWS_DATA = {
    "translated": false
   },
   {
+   "id": "1180aafd7df8",
+   "title": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "title_original": "Corso di formazione | Tecnici Manutentori impianti IRAI ed EVAC in conformità al Decreto Controlli",
+   "url": "https://anie.it/corso-di-formazione-tecnici-manutentori-impianti-irai-ed-evac-in-conformita-al-decreto-controlli-65/",
+   "source": "ANIE",
+   "date": "2026-12-14T09:51:02+00:00",
+   "added": "2026-12-16T17:12:44.876669+00:00",
+   "image": "https://www.anieservizintegrati.it/wp-content/uploads/2025/01/IRAI-EVAC-copertina-corso-legnano.png",
+   "summary": [
+    "Offrire a tutti gli operatori del settore una preparazione puntuale attraverso un programma didattico – sia tecnico che pratico – che fornisce da un lato le competenze necessarie per l’attività di manutenzione dei presìdi e degli impianti di rivelazione e allarme incendio e dall’altro la corretta informazione a tutte le figure che operano nel settore delle tecniche di manutenzione, alla luce delle norme e della legislazione vigente."
+   ],
+   "refs": [],
+   "categories": [
+    "evac",
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
    "id": "b1dd43dab96b",
    "title": "Gunnebo, il controllo accessi entra in una nuova dimensione",
    "title_original": "Gunnebo, il controllo accessi entra in una nuova dimensione",
@@ -306,6 +390,29 @@ window.NEWS_DATA = {
    "refs": [],
    "categories": [
     "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "9f81d37f441c",
+   "title": "Monza, 300mila euro per la sicurezza antincendio della scuola Leonardo da Vinci",
+   "title_original": "Monza, 300mila euro per la sicurezza antincendio della scuola Leonardo da Vinci",
+   "url": "https://www.monza-news.it/news/538687999494/monza-scuola-leonardo-da-vinci-lavori-per-la-sicurezza",
+   "source": "Monza-News",
+   "date": "2026-12-14T01:00:00+00:00",
+   "added": "2026-12-16T17:12:44.876669+00:00",
+   "image": "https://slyvi-tstorage.fra1.cdn.digitaloceanspaces.com/l107192664264_tml428072744705_344332719317_1677538729466447.jpg",
+   "summary": [
+    "Nel quartiere Triante il progetto riguarda gli impianti elettrici, le luci di emergenza e i messaggi vocali per evacuare la scuola di via Monte Amiata La scuola Leonardo da Vinci di Monza, in via Monte Amiata, avrà nuove luci di emergenza e un sistema per diffondere le istruzioni di evacuazione.",
+    "La Giunta comunale ha approvato il progetto esecutivo per adeguare gli impianti della media di Triante alla normativa antincendio.",
+    "Il costo complessivo previsto è di 300mila euro.",
+    "Su proposta dell’assessore Marco Lamperti, la Giunta li ha approvati il 4 dicembre con la delibera n. 462, pubblicata venerdì 11 dicembre all’Albo pretorio."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": false,
    "lang": "it",
