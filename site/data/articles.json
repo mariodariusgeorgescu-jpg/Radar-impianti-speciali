@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T13:00:00.778314+00:00",
+ "updated": "2026-12-17T19:44:26.236809+00:00",
  "articles": [
+  {
+   "id": "ee122c58d47d",
+   "title": "Ottieni di più dai sistemi di controllo accessi che già possiedi",
+   "title_original": "Get more from access control systems you already own",
+   "url": "https://securityjournaluk.com/get-more-from-your-access-control-systems/",
+   "source": "Security Journal UK",
+   "date": "2026-12-17T14:30:00+00:00",
+   "added": "2026-12-17T19:44:26.236809+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/Get-more-from-access-control-systems-you-already-own.jpg",
+   "summary": [
+    "Bartek Bzymek, European Business Development Manager, Controllers presso HID, spiega come gli utenti finali possono aggiornare passo dopo passo i sistemi di controllo degli accessi legacy, proteggendo ciò che funziona ancora e risolvendo ciò che li mette a rischio. Un controller di accesso viene solitamente specificato una volta e poi si prevede che funzioni per molti anni.",
+    "I controller si stanno trasformando in piattaforme software e le credenziali mobili non dipendono più dai nuovi lettori.",
+    "Il disegno di legge sulla sicurezza informatica e la resilienza, che ha completato la fase di relazione della Camera dei Lord nell’ottobre 2026, porterà più organizzazioni e i loro fornitori critici sotto le regole delle reti e dei sistemi informativi del Regno Unito. Chiunque sia coinvolto dovrà mostrare come sono protetti i sistemi da cui dipende e il controllo degli accessi rientra in questa domanda. Gli standard aperti aiutano, ma solo quando vengono applicati con cura."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
   {
    "id": "40103125d424",
    "title": "Daikin Europe e HMS Networks semplificano l’integrazione dei sistemi Hvac nella building automation",
@@ -18,6 +40,50 @@
    "refs": [],
    "categories": [
     "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "6167c5a8fa8e",
+   "title": "Videosorveglianza, la Riviera punta sull’intelligenza artificiale…",
+   "title_original": "Videosorveglianza, la Riviera punta sull’intelligenza artificiale: le telecamere potranno riconoscere situazioni sospette",
+   "url": "https://www.cronachepicene.it/2026/12/17/videosorveglianza-la-riviera-punta-sullintelligenza-artificiale-le-telecamere-potranno-riconoscere-situazioni-sospette/633890/",
+   "source": "Cronache Picene",
+   "date": "2026-12-17T03:30:00+00:00",
+   "added": "2026-12-17T19:44:26.236809+00:00",
+   "image": "https://www.cronachepicene.it/wp-content/uploads/2021/05/Telecamere-videosorveglianza-grottammare.jpg?ogv=1797503411",
+   "summary": [
+    "Le telecamere non si limiteranno più a registrare quello che accade in strada: l’obiettivo è metterle nelle condizioni di analizzare le immagini, riconoscere eventuali anomalie e segnalare situazioni che meritano un approfondimento.",
+    "San Benedetto guarda all’intelligenza artificiale come possibile evoluzione del proprio sistema di videosorveglianza, con l’intento di trasformare la rete di occhi elettronici disseminati sul territorio in uno strumento ancora più efficace per il controllo e la prevenzione.",
+    "La novità è contenuta nella delibera approvata dalla giunta comunale il 15 dicembre, con la quale l’amministrazione guidata dal sindaco Nicola Mozzoni ha fornito un preciso indirizzo al Servizio Informatica, Innovazione e Agenda digitale."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "603911c2152f",
+   "title": "Borgomaro potenzia la videosorveglianza: arrivano sei nuove telecamere attive 24 ore su 24",
+   "title_original": "Borgomaro potenzia la videosorveglianza: arrivano sei nuove telecamere attive 24 ore su 24",
+   "url": "https://www.rivieratime.news/borgomaro-potenzia-la-videosorveglianza-arrivano-sei-telecamere-attive-24-ore-su-24/",
+   "source": "Riviera Time",
+   "date": "2026-12-17T02:31:00+00:00",
+   "added": "2026-12-17T19:44:26.236809+00:00",
+   "image": "https://media.rivieratime.news/wp-content/uploads/2022/04/28125038/comune-borgomaro.jpg",
+   "summary": [
+    "Grazie a un finanziamento della Regione Liguria pari a 40.000 euro, integrato da 25.582,10 euro di fondi propri stanziati dal Comune, per un investimento complessivo di oltre 65.500 euro, Borgomaro amplia il sistema di videosorveglianza sul territorio.",
+    "L’amministrazione comunale ha infatti completato l’installazione di sei nuove telecamere con tecnologia Targa System, creando una rete di controllo attiva 24 ore su 24 lungo le principali vie di ingresso e uscita dal territorio comunale.",
+    "L’intera rete opera nel rispetto della normativa sulla privacy e sulla protezione dei dati personali, in conformità con l’apposito regolamento comunale e l’informativa già pubblicati all’albo pretorio e sul sito istituzionale dell’ente."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
