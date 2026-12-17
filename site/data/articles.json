@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-17T05:50:22.517883+00:00",
+ "updated": "2026-12-17T13:00:00.778314+00:00",
  "articles": [
+  {
+   "id": "40103125d424",
+   "title": "Daikin Europe e HMS Networks semplificano l’integrazione dei sistemi Hvac nella building automation",
+   "title_original": "Daikin Europe e HMS Networks semplificano l’integrazione dei sistemi Hvac nella building automation",
+   "url": "https://automazione-plus.it/daikin-europe-e-hms-networks-semplificano-lintegrazione-dei-sistemi-hvac-nella-building-automation_178012/",
+   "source": "Automazione Plus",
+   "date": "2026-12-17T10:01:12+00:00",
+   "added": "2026-12-17T13:00:00.778314+00:00",
+   "image": "https://automazione-plus.it/wp-content/uploads/sites/3/2026/12/web_hms_daikin-150x150.jpg",
+   "summary": [
+    "Ciò consente agli integratori di sistemi di definire le specifiche, installare e mettere in servizio i sistemi Daikin adottando un unico approccio collaudato.",
+    "Grazie alla partnership, gli integratori di sistemi, gli specialisti dell’automazione degli edifici, i consulenti e i distributori possono rivolgersi a un unico fornitore di soluzioni di connettività in grado di coprire l’intera gamma Daikin, anziché ricorrere a una soluzione diversa per ciascun sistema.",
+    "HMS Networks vanta oltre 25 anni di esperienza nell’integrazione dei sistemi Hvac e i suoi prodotti Intesis connettono già oltre 2 milioni di unità di climatizzazione di tutti i principali produttori di apparecchiature Hvac a livello mondiale."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "872e664a7653",
+   "title": "Direttiva case green ancora senza una legge italiana di recepimento",
+   "title_original": "Direttiva case green ancora senza una legge italiana di recepimento",
+   "url": "https://www.msn.com/it-it/notizie/other/direttiva-case-green-ancora-senza-una-legge-italiana-di-recepimento/ar-AA2jLuKa",
+   "source": "PMI.it on MSN",
+   "date": "2026-12-17T01:55:01+00:00",
+   "added": "2026-12-17T13:00:00.778314+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.SSFQ10u0RNTB9P_13Z4C-Q&pid=News",
+   "summary": [
+    "Direttiva Case Green, nuovo parere motivato all'Italia dopo quello sul Piano edifici: la simulazione dei costi per lo Stato e cosa rischia chi ha una casa ..."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "4b18e8253a10",
+   "title": "Prevenzione incendi negli edifici residenziali: un nuovo quaderno tecnico sulla RTV V.14",
+   "title_original": "Prevenzione incendi negli edifici residenziali: un nuovo quaderno tecnico sulla RTV V.14",
+   "url": "https://www.buildnews.it/articolo/prevenzione-incendi-negli-edifici-residenziali-un-nuovo-quaderno-tecnico-sulla-rtv-v14",
+   "source": "Build News",
+   "date": "2026-12-17T00:51:00+00:00",
+   "added": "2026-12-17T13:00:00.778314+00:00",
+   "image": "https://www.buildnews.it/storage/media/19531/conversions/shutterstock_2195979631-large.jpg",
+   "summary": [
+    "La progettazione antincendio degli edifici residenziali è al centro di un nuovo quaderno tecnico realizzato grazie alla collaborazione tra INAIL, Corpo Nazionale dei Vigili del Fuoco e Consiglio Nazionale degli Ingegneri (CNI).",
+    "La pubblicazione, intitolata \"Prevenzione incendi negli edifici di civile abitazione – La Regola Tecnica Verticale V.14 del Codice di prevenzione incendi\", è stata pubblicata da INAIL e mette a disposizione dei professionisti uno strumento di approfondimento per affrontare le principali questioni legate alla sicurezza antincendio nel settore residenziale.",
+    "Il progetto viene sviluppato attraverso due differenti impostazioni normative: da una parte il decreto ministeriale 16 maggio 1987, n. 246 e successive modifiche e integrazioni, dall'altra la Regola Tecnica Verticale V.14 del Codice di prevenzione incendi."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "6228cfd4bfc0",
    "title": "Rivelazione incendio wireless: come cambia la progettazione con la ridondanza",
@@ -266,6 +330,29 @@
    "is_norm": false,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "6c0c2ca97fce",
+   "title": "Allarmi antincendio HMO: i test settimanali, il registro e il servizio semestrale dei proprietari non possono saltare",
+   "title_original": "HMO fire alarms: the weekly tests, logbook and six-monthly service landlords can’t skip",
+   "url": "https://www.landlordtoday.co.uk/article/2026/12/hmo-fire-alarms-the-weekly-tests-logbook-and-six-monthly-service-landlords-cant-skip/",
+   "source": "Landlord Today",
+   "date": "2026-12-15T04:42:00+00:00",
+   "added": "2026-12-17T13:00:00.778314+00:00",
+   "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_4248024837.jpg",
+   "summary": [
+    "Installare il giusto allarme antincendio è solo metà del lavoro di un proprietario HMO.",
+    "Controlla che si carichi su un sistema che non ha installato, che rilasci un certificato dopo ogni visita e che registri il suo lavoro nel tuo diario di bordo.",
+    "È utile anche tenere traccia della scadenza del prossimo servizio, in modo che la scadenza semestrale o annuale non venga mai spostata.",
+    "Chiunque utilizzi, mantieni la routine in corso e il diario di bordo aggiornato e avrai le prove quando è importante."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "9127ea74802e",
