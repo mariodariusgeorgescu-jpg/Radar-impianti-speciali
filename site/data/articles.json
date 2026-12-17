@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:03:28.155971+00:00",
+ "updated": "2026-12-17T05:50:22.517883+00:00",
  "articles": [
   {
    "id": "6228cfd4bfc0",
@@ -21,6 +21,27 @@
     "antincendio"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "1eafcec5db7f",
+   "title": "Direttiva Case Green, ultimatum UE all’Italia: due mesi per il recepimento",
+   "title_original": "Direttiva Case Green, ultimatum UE all’Italia: due mesi per il recepimento",
+   "url": "https://www.edilportale.com/news/2026/12/normativa/direttiva-case-green-ultimatum-ue-e-rischio-sanzioni_113291_15.html",
+   "source": "Edilportale",
+   "date": "2026-12-16T16:00:00+00:00",
+   "added": "2026-12-17T05:50:22.517883+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.ImufORinvD4QZ8NpDJvJlA&pid=News",
+   "summary": [
+    "L’Italia rischia il deferimento alla Corte di giustizia UE e sanzioni pecuniarie.",
+    "In ritardo anche il Piano nazionale di ristrutturazione degli edifici ..."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
