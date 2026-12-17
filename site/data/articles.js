@@ -1,6 +1,75 @@
 window.NEWS_DATA = {
- "updated": "2026-12-16T17:12:44.876669+00:00",
+ "updated": "2026-12-17T00:03:28.155971+00:00",
  "articles": [
+  {
+   "id": "6228cfd4bfc0",
+   "title": "Rivelazione incendio wireless: come cambia la progettazione con la ridondanza",
+   "title_original": "Rivelazione incendio wireless: come cambia la progettazione con la ridondanza",
+   "url": "https://www.secsolution.com/articolo.asp?id=1679",
+   "source": "SecSolution",
+   "date": "2026-12-17T00:03:28.155971+00:00",
+   "added": "2026-12-17T00:03:28.155971+00:00",
+   "image": "https://www.secsolution.com/pict/articoli/1679.jpg",
+   "summary": [
+    "Introdurre la ridondanza in un sistema di rivelazione incendio wireless non significa soltanto aggiungere un componente all'infrastruttura.",
+    "Il risultato può essere un'architettura differente, spesso più razionale, ma che continua a richiedere una progettazione strettamente legata alle caratteristiche dell'edificio e alle condizioni reali di propagazione radio.",
+    "La presenza di due gateway distinti in grado di svolgere la stessa funzione modifica questo presupposto.",
+    "A cambiare è il dimensionamento dell'infrastruttura."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "9e65cfb594c4",
+   "title": "Case green, le norme sul risparmio energetico che non ci sono: l’ultimatum di Bruxelles all’Italia…",
+   "title_original": "Case green, le norme sul risparmio energetico che non ci sono: l’ultimatum di Bruxelles all’Italia, due mesi per evitare la Corte Ue",
+   "url": "https://www.corriere.it/economia/casa/26_dicembre_16/case-green-le-norme-sul-risparmio-energetico-che-non-ci-sono-l-ultimatum-di-bruxelles-all-italia-due-mesi-per-evitare-la-corte-ue-2bb061fb-96bd-4d0d-96e3-ebc6166c2xlk.shtml",
+   "source": "Corriere della Sera",
+   "date": "2026-12-16T10:08:00+00:00",
+   "added": "2026-12-17T00:03:28.155971+00:00",
+   "image": "https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2024/04/11/66179eb2757bc.jpeg",
+   "summary": [
+    "Stellantis crolla in Borsa e perde il 10%, il sorpasso di Renault: cosa succede all’ex Fiat-Chrysler (e il caso dei fornitori non pagati) Bruxelles invia un parere motivato a Roma e ad altri nove Paesi per il mancato recepimento della direttiva.",
+    "Due mesi per adeguarsi, poi il possibile deferimento alla Corte Ue e il rischio di sanzioni.",
+    "In caso contrario, la Commissione potrà decidere di deferire l’Italia alla Corte di giustizia europea, chiedendo anche l’applicazione di sanzioni pecuniarie.",
+    "Si tratta dei dieci Paesi che, a cinque mesi dall’avvio della procedura, non hanno ancora completato il recepimento della direttiva europea sul rendimento energetico degli edifici (Epbd), approvata nel 2024."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "08a18046792b",
+   "title": "Case green, l'Ue porta avanti la procedura di infrazione per Italia e altri nove Paesi",
+   "title_original": "Case green, l'Ue porta avanti la procedura di infrazione per Italia e altri nove Paesi",
+   "url": "https://www.tgcom24.mediaset.it/tgcomlab/focus/case-green-ue-porta-procedura-infrazione-italia_120202704-202602k.shtml",
+   "source": "TGCOM24",
+   "date": "2026-12-16T07:59:00+00:00",
+   "added": "2026-12-17T00:03:28.155971+00:00",
+   "image": "https://img-api.cloud.mediaset.net/api/images/kn/v1/image_main/1200/675/120202739?r=21",
+   "summary": [
+    "La Commissione europea contesta la mancata ricezione \"integrale\" della direttiva \"case green\" sul rendimento energetico degli edifici.",
+    "Due i mesi per adeguarsi La Commissione europea porta avanti la procedura di infrazione contro l'Italia e altri 9 Paesi Ue per non aver recepito \"integralmente\" la direttiva \"case green\" sul rendimento energetico degli edifici.",
+    "In caso contrario, la Commissione potrà decidere di portare il caso in Corte di giustizia Ue con la richiesta di imporre sanzioni pecuniarie.",
+    "La Direttiva Case Green (Energy Performance of Buildings Directive, EPBD – Direttiva UE 2024/1275) è una normativa europea che fissa obiettivi ambiziosi per ridurre i consumi energetici degli edifici entro il 2050."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "d40cee413404",
    "title": "L'Ue porta avanti l'infrazione all'Italia sulle 'case green'",
@@ -64,6 +133,28 @@ window.NEWS_DATA = {
     "antincendio"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "e298d494d51d",
+   "title": "Case green, l’Ue porta avanti la procedura d’infrazione contro l’Italia",
+   "title_original": "Case green, l’Ue porta avanti la procedura d’infrazione contro l’Italia",
+   "url": "https://www.ilsole24ore.com/art/case-green-l-ue-porta-avanti-procedura-d-infrazione-contro-l-italia-AJXaXqnC",
+   "source": "Il Sole 24 Ore",
+   "date": "2026-12-16T03:33:00+00:00",
+   "added": "2026-12-17T00:03:28.155971+00:00",
+   "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/CASE%20GREEN-U11581111857SzB-1440x752@IlSole24Ore-Web.jpg?r=1170x507",
+   "summary": [
+    "Translated by AI.For feedback, please contact english@ilsole24ore.com Translated by AI.For feedback, please contact english@ilsole24ore.com L’Italia avanza verso una possibile sanzione per non avere recepito la direttiva Case green. La Commissione europea ha, infatti, notificato formalmente l’avvio della seconda fase della procedura di infrazione a carico del nostro paese e di altri nove Stati membri dell’Ue.",
+    "La direttiva - va ricordato - fissa alcuni obiettivi di lungo termine, legati al taglio dei consumi medi degli immobili: riduzione del 16% entro il 2030 e del 20-22% entro il 2035, con la piena decarbonizzazione entro il 2050.",
+    "A partire dalla Lega, da sempre radicalmente contraria alla direttiva «L’ennesima eurofollia - spiegano in una nota -."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
