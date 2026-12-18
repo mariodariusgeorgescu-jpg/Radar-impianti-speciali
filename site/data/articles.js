@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-12-18T09:33:25.798250+00:00",
+ "updated": "2026-12-18T17:45:43.447688+00:00",
  "articles": [
+  {
+   "id": "ed6fc480d4ca",
+   "title": "Protezione antincendio e perizie, prorogati i tempi",
+   "title_original": "Protezione antincendio e perizie, prorogati i tempi",
+   "url": "https://www.laregione.ch/cantone/ticino/1969446/protezione-dicembre-tecnici-controlli-riconosciuti",
+   "source": "laRegione",
+   "date": "2026-12-18T06:45:00+00:00",
+   "added": "2026-12-18T17:45:43.447688+00:00",
+   "image": "https://media.laregione.ch/files/domains/laregione.ch/images/4cc4/f_-protezione-dicembre-tecnici-controlli-riconosciuti-1p54l.jpg?v=1",
+   "summary": [
+    "La rivista norma concede a proprietari, Municipi e tecnici riconosciuti un lieve prolungamento dei tempi per la presentazione delle perizie: il 31 dicembre 2027 per le categorie soggette a controlli biennali o quinquennali e il 31 dicembre 2028 per quelle soggette a controlli decennali.",
+    "È quanto prevede il nuovo articolo 13 del Regolamento cantonale sulla protezione antincendio approvato nella seduta di mercoledì dal Consiglio di Stato su proposta del Dipartimento del territorio.",
+    "In settembre il Tribunale federale ha respinto il ricorso dell’Act e di altri Comuni contro le modifiche al Regolamento adottate dal Consiglio di Stato a inizio primavera.",
+    "Il nuovo articolo 13 è stato pubblicato sul ‘Bollettino ufficiale delle leggi’ di oggi: numero 43, pagine 416 e 417."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "1b16c00cfcdf",
    "title": "Analisi rapida ed economica della salubrità dell’acqua",
@@ -21,6 +44,50 @@ window.NEWS_DATA = {
     "antincendio"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "91a76b942379",
+   "title": "Misure antincendio in Ticino, prorogate le scadenze",
+   "title_original": "Misure antincendio in Ticino, prorogate le scadenze",
+   "url": "https://www.rsi.ch/info/ticino-grigioni-e-insubria/Misure-antincendio-in-Ticino-prorogate-le-scadenze--4326706.html",
+   "source": "RSI Radiotelevisione svizzera",
+   "date": "2026-12-18T03:00:00+00:00",
+   "added": "2026-12-18T17:45:43.447688+00:00",
+   "image": "https://cleaver.cue.rsi.ch/public/info/ticino-grigioni-e-insubria/4326754-8faqoe-Ti_Press_SA_TPR519990.jpg/alternates/r16x9_1000/4326754-8faqoe-Ti_Press_SA_TPR519990.jpg",
+   "summary": [
+    "Proprietari, Municipi e tecnici riconosciuti avranno un po’ più di tempo per le procedure antincendio.",
+    "Il Consiglio di Stato ha approvato una modifica dell’art. 13 del Regolamento sulla protezione antincendio (RPA), approvata dall’Associazione dei Comuni Ticinesi (ACT).",
+    "Il 14 settembre 2026 il Tribunale federale ha respinto il ricorso dell’ACT e di altri Comuni contro le modifiche al RPA, adottate dal Consiglio di Stato il 25 marzo 2026.",
+    "I proprietari sono invitati a verificare per tempo la situazione dei propri immobili, accertare se rientrano nelle categorie soggette agli obblighi e affidare gli incarichi a professionisti qualificati."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "6609ba4154b3",
+   "title": "Direttiva Case Green, nuovo ultimatum dell'UE all'Italia: due mesi per evitare il deferimento",
+   "title_original": "Direttiva Case Green, nuovo ultimatum dell'UE all'Italia: due mesi per evitare il deferimento",
+   "url": "https://www.buildnews.it/articolo/direttiva-case-green-nuovo-ultimatum-dellue-allitalia-due-mesi-per-evitare-il-deferimento",
+   "source": "Build News",
+   "date": "2026-12-18T02:25:00+00:00",
+   "added": "2026-12-18T17:45:43.447688+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.UonMwF9EuBux-cbS0jZykA&pid=News",
+   "summary": [
+    "La Commissione europea ha inviato un parere motivato per il mancato recepimento integrale della Direttiva EPBD 2024/1275.",
+    "In caso di mancato adeguamento, l'Italia rischia il deferimento alla Corte di ..."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -91,6 +158,32 @@ window.NEWS_DATA = {
     "antincendio"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "f669ae99909a",
+   "title": "UNI EN 15493:2026: nuove specifiche per la sicurezza antincendio delle candele",
+   "title_original": "UNI EN 15493:2026: nuove specifiche per la sicurezza antincendio delle candele",
+   "url": "https://www.insic.it/prevenzione-incendi/uni-en-154932026-nuove-specifiche-per-la-sicurezza-antincendio-delle-candele/",
+   "source": "InSic",
+   "date": "2026-12-17T20:12:00+00:00",
+   "added": "2026-12-18T17:45:43.447688+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/Candele.png",
+   "summary": [
+    "Pubblicata la nuova norma tecnica che definisce requisiti e metodi di prova per valutare la sicurezza antincendio delle candele destinate agli ambienti interni.",
+    "Tra le novità, criteri specifici per le candele in contenitore e quelle con più stoppini.",
+    "Per rispondere a queste esigenze è stata pubblicata la UNI EN 15493:2026 – Candele – Specifiche per la sicurezza antincendio, disponibile dal 5 novembre 2026 e in vigore dalla stessa data.",
+    "Tra le principali modifiche introdotte dalla UNI EN 15493:2026 figurano l’aggiornamento delle definizioni, l’introduzione di requisiti per l’infiammabilità dei contenitori e per le candele con più stoppini, nonché nuovi metodi di prova per i contenitori."
+   ],
+   "refs": [
+    "UNI EN 15493:2026",
+    "EN 15493:2026"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -1043,6 +1136,26 @@ window.NEWS_DATA = {
     "antincendio"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "51decf219558",
+   "title": "Tecno Antincendio: la prevenzione degli incendi è un investimento, non soltanto un obbligo",
+   "title_original": "Tecno Antincendio: la prevenzione degli incendi è un investimento, non soltanto un obbligo",
+   "url": "https://www.corrieredelleconomia.it/2026/12/11/tecno-antincendio-la-prevenzione-degli-incendi-e-un-investimento-non-soltanto-un-obbligo/",
+   "source": "Corriere dell'Economia",
+   "date": "2026-12-11T02:30:00+00:00",
+   "added": "2026-12-18T17:45:43.447688+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.ApGn-73juwKMEGhCYh0c2Q&pid=News",
+   "summary": [
+    "Dagli estintori alla qualificazione dei tecnici, l'azienda ternana richiama l'attenzione sui rischi e sui costi di una prevenzione trascurata."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
