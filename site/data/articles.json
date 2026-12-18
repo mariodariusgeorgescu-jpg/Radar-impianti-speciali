@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-17T19:44:26.236809+00:00",
+ "updated": "2026-12-18T00:33:10.206332+00:00",
  "articles": [
+  {
+   "id": "1e4c03897728",
+   "title": "Coriano investe in sicurezza: 240 mila euro per Targa System e videosorveglianza",
+   "title_original": "Coriano investe in sicurezza: 240 mila euro per Targa System e videosorveglianza",
+   "url": "https://www.secsolution.com/notizia.asp?id=22292&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-18T00:33:10.206332+00:00",
+   "added": "2026-12-18T00:33:10.206332+00:00",
+   "image": "https://www.secsolution.com/pict/news/22292.jpg",
+   "summary": [
+    "Controllo dei veicoli ai varchi di accesso e rafforzamento della videosorveglianza sul territorio.",
+    "Sono questi i due pilastri del piano per la sicurezza che il Comune di Coriano realizzerà grazie a un finanziamento governativo di 240 mila euro, destinato all’installazione del sistema di lettura targhe Targa System e al completamento della rete di telecamere nelle frazioni.",
+    "Il progetto prevede l’installazione di postazioni Targa System in corrispondenza dei principali varchi di ingresso e uscita dal comune.",
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c2db3b83a1b2",
+   "title": "URMET: sistema antintrusione professionale",
+   "title_original": "URMET: sistema antintrusione professionale",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22223&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-18T00:33:10.206332+00:00",
+   "added": "2026-12-18T00:33:10.206332+00:00",
+   "image": "https://www.secsolution.com/pict/news/22223.jpg",
+   "summary": [
+    "Skudo è il sistema professionale di Urmet, progettato per la massima flessibilità, integrazione e scalabilità per residenziale e terziario.",
+    "Semplifica l’attività dell’installatore e offre un’intuitiva esperienza d’uso: configurazione, monitoraggio e controllo del sistema sono possibili anche da remoto attraverso il portale Urmet Cloud, l’app Skudo Pro (per il professionista) e l’app Skudo Alarm (per l’utente).",
+    "Skudo integra una connessione LAN e può essere ampliato con moduli opzionali per il collegamento Wi Fi e 4G.",
+    "Skudo, è Compliant EN50131 grado 2 e permette l’aggiornamento del firmware da remoto per la massima sicurezza."
+   ],
+   "refs": [
+    "EN50131"
+   ],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "02f90dfb706b",
+   "title": "Rivelazione incendio wireless di Hyfire : la ridondanza cambia il modo di progettare",
+   "title_original": "Rivelazione incendio wireless di Hyfire : la ridondanza cambia il modo di progettare",
+   "url": "https://www.secsolution.com/notizia.asp?id=22306&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-18T00:33:10.206332+00:00",
+   "added": "2026-12-18T00:33:10.206332+00:00",
+   "image": "https://www.secsolution.com/pict/news/22306.jpg",
+   "summary": [
+    "Introdurre la ridondanza hardware nei sistemi di rivelazione incendio wireless non significa soltanto aumentare l'affidabilità: può cambiare radicalmente l'architettura dell'impianto, con effetti sul numero di componenti, sui collegamenti e sui costi di installazione.",
+    "Un progetto Hyfire realizzato su un edificio storico di quattro piani mostra concretamente le potenzialità di questo approccio.",
+    "A parità di edificio e di condizioni progettuali, il confronto tra una configurazione tradizionale e una con gateway ridondati evidenzia una riduzione dei traslatori da 40 a 12, degli expander da 30 a 8 e dei loop da quattro a due, con un risparmio superiore al 20% sul materiale complessivo."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "ee122c58d47d",
    "title": "Ottieni di più dai sistemi di controllo accessi che già possiedi",
@@ -42,6 +112,28 @@
     "bms"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ead98b8b73c0",
+   "title": "Direttiva Case green: quanto costa vivere in un’abitazione poco efficiente? La riqualificazione può aumentarne il…",
+   "title_original": "Direttiva Case green: quanto costa vivere in un’abitazione poco efficiente? La riqualificazione può aumentarne il valore fino al 45%",
+   "url": "https://prometeo.adnkronos.com/green-economy/case-green-riqualificazione-abitazioni-risparmio-energetico/",
+   "source": "Adnkronos",
+   "date": "2026-12-17T04:34:00+00:00",
+   "added": "2026-12-18T00:33:10.206332+00:00",
+   "image": "https://wpmedia.adnkronos.com/prometeo/wp-content/uploads/2025/05/12140232/edilizia_sostenibile_adobe_free-YiCAk9.png",
+   "summary": [
+    "Una casa costruita prima del 1945 presenta un indice di prestazione energetica quasi triplo rispetto a un’abitazione realizzata nell’ultimo decennio.",
+    "Due numeri che aiutano a comprendere la portata economica e ambientale della direttiva Case green, sulla quale l’Italia è nuovamente chiamata a intervenire.",
+    "Uno studio pubblicato nel 2023 da Banca d’Italia, basato sugli annunci immobiliari del periodo 2018-2022, ha stimato che, a parità di altre caratteristiche, il prezzo richiesto per le abitazioni appartenenti alle classi energetiche da A1 ad A4 è mediamente superiore del 25% rispetto a quello degli immobili in classe G."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -149,6 +241,27 @@
    "refs": [],
    "categories": [
     "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ebf6bcb4530e",
+   "title": "Bruxelles ci attacca sulle case green",
+   "title_original": "Bruxelles ci attacca sulle case green",
+   "url": "https://www.laverita.info/i-nodi-dellue/europa-italia-case-green",
+   "source": "La Verità",
+   "date": "2026-12-16T22:55:00+00:00",
+   "added": "2026-12-18T00:33:10.206332+00:00",
+   "image": "https://www.laverita.info/wp-content/uploads/2026/12/ue-case-green-1200x675.jpg",
+   "summary": [
+    "A Bruxelles, però, preferiscono il pugno duro all’autocritica: dopo aver messo in mora a luglio tutti e 27 gli Stati membri per il mancato recepimento della direttiva «case green», ieri la Commissione europea ha tirato dritto, spedendo il parere motivato a dieci Paesi ancora ritardatari, tra i quali non c’è soltanto l’Italia ma anche colossi del rigore come Germania, Belgio e Danimarca.",
+    "Le dieci capitali hanno ora due mesi per adeguarsi prima del deferimento alla Corte di Giustizia Ue, con richiesta di sanzioni pecuniarie."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
    ],
    "is_norm": false,
    "lang": "it",
