@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:45:43.447688+00:00",
+ "updated": "2026-12-18T21:57:57.942465+00:00",
  "articles": [
   {
    "id": "ed6fc480d4ca",
@@ -862,6 +862,29 @@
    "refs": [],
    "categories": [
     "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "36f530e012d2",
+   "title": "Cesena, ztl: nel 2027 due nuove telecamere in via Braschi e vicolo Cappuccine",
+   "title_original": "Cesena, ztl: nel 2027 due nuove telecamere in via Braschi e vicolo Cappuccine",
+   "url": "https://www.corriereromagna.it/cesena/cesena-ztl-nel-2027-due-nuove-telecamere-in-via-braschi-e-vicolo-cappuccine-AK2369367",
+   "source": "Corriere Romagna",
+   "date": "2026-12-14T02:11:00+00:00",
+   "added": "2026-12-18T21:57:57.942465+00:00",
+   "image": "https://www.corriereromagna.it/binrepository/580x423/0c2/580d420/none/11807/UASO/varco-di-via-braschi_3248178_20261214121616.png",
+   "summary": [
+    "Prosegue il percorso di potenziamento del sistema di controllo elettronico della Zona a Traffico Limitato (Ztl) del centro di Cesena.",
+    "Grazie a un finanziamento della Regione Emilia-Romagna, il Comune nel corso del 2027 procederà con l’installazione di due nuovi occhi elettronici in via Braschi e nel vicolo Cappuccine.",
+    "Le due nuove telecamere saranno collocate in punti individuati per rafforzare il presidio degli accessi e migliorare il controllo della circolazione nelle aree soggette alle limitazioni della Ztl.",
+    "L’avvio dei lavori è previsto nel corso del 2027, con conclusione entro il 31 luglio dello stesso anno."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
