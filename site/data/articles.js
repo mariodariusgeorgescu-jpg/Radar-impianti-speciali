@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-12-18T00:33:10.206332+00:00",
+ "updated": "2026-12-18T09:33:25.798250+00:00",
  "articles": [
+  {
+   "id": "1b16c00cfcdf",
+   "title": "Analisi rapida ed economica della salubrità dell’acqua",
+   "title_original": "Analisi rapida ed economica della salubrità dell’acqua",
+   "url": "https://www.impiantinews.it/gt/lidea-a-portata-di-mano/analisi-rapida-ed-economica-della-salubrita-dellacqua-pfas/",
+   "source": "Impianti News",
+   "date": "2026-12-18T06:00:03+00:00",
+   "added": "2026-12-18T09:33:25.798250+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/11/01-idea-10-26-e1795689676881.jpg",
+   "summary": [
+    "Home » Analisi rapida ed economica della salubrità dell’acqua I PFAS sono composti organi­ci a base di fluoruri alchilici con proprietà tensioattive, in particolare idrorepellenti e ole­orepellenti.",
+    "Utilizzati dal 1938, con l’invenzione del teflon, so­no impiegati in numerosissi­mi prodotti: tessuti impermea­bili, abbigliamento, arredi, pen­tole, igiene personale, cosmeti­ci, touchscreen, vernici, adesivi, imballaggi alimentari, schiume antincendio e isolanti per cavi elettrici.",
+    "Grazie alla loro elevata stabili­tà chimica, i PFAS non si degra­dano naturalmente nell’ambien­te: per questo motivo sono defi­niti “inquinanti eterni”.",
+    "Ryan Davis e Nathan Bays, ri­cercatori dei Sandia National Laboratories di Albuquerque (New Mexico) hanno risolto il problema, mettendo a punto un metodo più rapido ed econo­mico per testare i PFAS."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "1e4c03897728",
    "title": "Coriano investe in sicurezza: 240 mila euro per Targa System e videosorveglianza",
