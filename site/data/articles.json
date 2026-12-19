@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T21:15:45.348040+00:00",
+ "updated": "2026-12-19T23:53:44.200276+00:00",
  "articles": [
+  {
+   "id": "478dc0ebdd03",
+   "title": "Hikvision porta la videocitofonia a 5 MP",
+   "title_original": "Hikvision porta la videocitofonia a 5 MP",
+   "url": "https://www.secsolution.com/notizia.asp?id=22302&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-19T23:53:44.200276+00:00",
+   "added": "2026-12-19T23:53:44.200276+00:00",
+   "image": "https://www.secsolution.com/pict/news/22302.jpg",
+   "summary": [
+    "La qualità delle immagini richieste ai sistemi di sicurezza sta ridefinendo anche il mercato della videocitofonia.",
+    "In questo contesto si inserisce il nuovo posto esterno IP modulare DS-KD8005-IME1/S di Hikvision, con caratteristiche tipiche della videosorveglianza professionale.",
+    "Tra le principali novità figura il supporto al codec H.265, che permette di ottimizzare il consumo di banda e lo spazio di archiviazione, e la compatibilità con il protocollo ONVIF, che facilita l’integrazione dei flussi video con i sistemi di videosorveglianza esistenti."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "ed51daeae857",
    "title": "Case Green, l’Ue avvia procedura d’infrazione contro l’Italia per il mancato recepimento delle direttive",
@@ -21,6 +43,29 @@
     "bms"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "49dd8d22d007",
+   "title": "Telecamere nascoste e intelligenza artificiale contro chi abbandona i rifiuti",
+   "title_original": "Telecamere nascoste e intelligenza artificiale contro chi abbandona i rifiuti",
+   "url": "https://www.civonline.it/news/cronaca/1361039/telecamere-nascoste-e-intelligenza-artificiale-contro-chi-abbandona-i-rifiuti.html",
+   "source": "Civonline",
+   "date": "2026-12-19T03:43:00+00:00",
+   "added": "2026-12-19T23:53:44.200276+00:00",
+   "image": "https://civonline.cdn.m33cloud.com/resizer/600/315/true/import/2025_07_04/1772131685595.webp--telecamere_nascoste_e_intelligenza_artificiale_contro_chi_abbandona_i_rifiuti.webp",
+   "summary": [
+    "Dieci nuove fototrappole dotate di intelligenza artificiale e un dispositivo mobile di videosorveglianza occultata.",
+    "Il Comune di Civitavecchia potenzia gli strumenti a disposizione della Polizia locale per contrastare gli illeciti ambientali, a partire dall'abbandono indiscriminato dei rifiuti.",
+    "Il nuovo investimento rafforza la dotazione tecnologica della Polizia locale sul fronte della vigilanza ambientale, in una città che continua a fare i conti con il fenomeno dell'abbandono dei rifiuti e delle discariche abusive.",
+    "Resta ora da conoscere il bilancio dell'attività svolta attraverso i dispositivi già in dotazione al comando: il numero delle violazioni accertate, delle sanzioni elevate e l'effettiva incidenza di questi strumenti nel contrasto agli illeciti ambientali."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
@@ -1892,6 +1937,49 @@
    "is_norm": false,
    "lang": "en",
    "translated": true
+  },
+  {
+   "id": "916604cf87a8",
+   "title": "Trieste Airport vince i KNX Award Italia: premiato il progetto di building automation e gestione intelligente delle…",
+   "title_original": "Trieste Airport vince i KNX Award Italia: premiato il progetto di building automation e gestione intelligente delle infrastrutture aeroportuali",
+   "url": "https://www.il-meridiano.it/notizie/cronaca/29009-trieste-airport-vince-i-knx-award-italia-premiato-il-progetto-di-building-automation-e-gestione-intelligente-delle-infrastrutture-aeroportuali-411554.html",
+   "source": "il-meridiano",
+   "date": "2026-12-07T07:30:00+00:00",
+   "added": "2026-12-19T23:53:44.200276+00:00",
+   "image": "https://ilmeridianogestionale.com/video/social/2026/12/trieste-airport-vince-i-knx-award-italia-premiato-671ea890.jpg",
+   "summary": [
+    "Trieste Airport si aggiudica i KNX Award Italia, ottenendo il riconoscimento come miglior progetto a livello nazionale per il proprio sistema di building automation basato sul protocollo KNX, uno standard internazionale di riferimento per l'automazione e il controllo degli edifici.Il progetto rappresenta un esempio significativo di innovazione tecnologica applicata alla gestione di un'infrastruttura complessa come quella aeroportuale, dove l'integrazione tra impianti, sistemi e servizi riveste un ruolo fondamentale per garantire efficienza operativa, sicurezza e ottimizzazione delle risorse."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "e7885efb31dc",
+   "title": "Trieste Airport premiato come miglior progetto italiano di automazione degli edifici",
+   "title_original": "Trieste Airport premiato come miglior progetto italiano di automazione degli edifici",
+   "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/trieste-airport-premiato-come-miglior-progetto-italiano-di-automazione-degli-edifici-6abf4052-e16c-4d3a-8573-ef1a85f5dff2.html",
+   "source": "Rai News",
+   "date": "2026-12-07T06:39:00+00:00",
+   "added": "2026-12-19T23:53:44.200276+00:00",
+   "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2025/03/27/1743092833998_aeroporto.PNG",
+   "summary": [
+    "Trieste Airport conquista i KNX Award Italia 2026, aggiudicandosi il riconoscimento come miglior progetto nazionale nella categoria dedicata alla building automation. Il premio valorizza il sistema tecnologico dello scalo, basato sul protocollo internazionale KNX, utilizzato per integrare e controllare impianti e servizi aeroportuali.",
+    "Il progetto ha preso avvio nel 2008 con un sistema di teleallertamento per coordinare le comunicazioni tra gli enti aeroportuali in caso di emergenza.",
+    "A ritirare il premio, durante la cerimonia all'Accademia Dallara di Parma, è stato Michele Nobile, referente interno certificato KNX che dal 2014 segue programmazione ed evoluzione del sistema.",
+    "Il progetto sarà inoltre raccontato sul KNX Journal, pubblicazione internazionale dedicata allo standard."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
   },
   {
    "id": "016c95d3a0ca",
