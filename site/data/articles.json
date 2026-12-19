@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-19T12:01:35.288110+00:00",
+ "updated": "2026-12-19T17:02:15.616478+00:00",
  "articles": [
+  {
+   "id": "ed51daeae857",
+   "title": "Case Green, l’Ue avvia procedura d’infrazione contro l’Italia per il mancato recepimento delle direttive",
+   "title_original": "Case Green, l’Ue avvia procedura d’infrazione contro l’Italia per il mancato recepimento delle direttive",
+   "url": "https://www.ecoblog.it/2026/12/19/case-green-direttiva-italia-infrazione/",
+   "source": "Ecoblog",
+   "date": "2026-12-19T05:31:00+00:00",
+   "added": "2026-12-19T17:02:15.616478+00:00",
+   "image": "https://www.ecoblog.it/wp-content/uploads/2026/12/24cacedd8fae45b7a3b9e06ef002d5e8.webp",
+   "summary": [
+    "La Commissione Ue ha avviato procedura d'infrazione contro l'Italia per il mancato recepimento della direttiva Case Green EPBD.",
+    "Per l’Italia, che avrebbe dovuto completare il recepimento entro il 29 maggio 2026, il tempo stringe in modo concreto.",
+    "Se l’Italia non dovesse adeguarsi entro quella finestra, la Commissione può portare il caso davanti alla Corte di giustizia dell’Unione europea e chiedere l’applicazione di sanzioni pecuniarie.",
+    "Con il termine dei due mesi che scade nei prossimi mesi, l’Italia si trova a dover scegliere tra accelerare concretamente il processo di recepimento — anche attraverso un decreto legislativo che traduca la direttiva in norme nazionali — oppure affrontare il rischio di un ricorso alla Corte di giustizia dell’UE, con le conseguenti sanzioni economiche."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "391937f4aa20",
    "title": "Il 100% delle scuole metropolitane avrà il certificato di prevenzione incendi entro il 2027",
@@ -44,6 +67,31 @@
     "antintrusione"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c7b78296d08b",
+   "title": "Case Green, l’UE dà due mesi all’Italia: la direttiva resta fuori dalla delega",
+   "title_original": "Case Green, l’UE dà due mesi all’Italia: la direttiva resta fuori dalla delega",
+   "url": "https://www.edilizia.com/leggi-normative/case-green-parere-motivato-ue-due-mesi-italia-delega-2026/",
+   "source": "Edilizia.com",
+   "date": "2026-12-18T06:57:00+00:00",
+   "added": "2026-12-19T17:02:15.616478+00:00",
+   "image": "https://www.edilizia.com/wp-content/uploads/2026/12/case-green-riqualificazione-condominio.webp",
+   "summary": [
+    "Nuovo parere motivato per il mancato recepimento della direttiva EPBD.",
+    "La Commissione europea ha deciso il 16 dicembre di inviare all’Italia un parere motivato per il mancato recepimento integrale della direttiva Case Green. L’Italia e altri nove Stati membri hanno adesso due mesi per rispondere alla contestazione e adottare le misure necessarie.",
+    "Il giorno successivo, il 17 dicembre, il Senato ha approvato il disegno di legge di delegazione europea 2026 senza inserire la delega per il recepimento della direttiva sulla prestazione energetica degli edifici.",
+    "La direttiva (UE) 2024/1275, conosciuta come EPBD, stabilisce un percorso per arrivare a un patrimonio edilizio ad alta efficienza energetica e progressivamente decarbonizzato entro il 2050."
+   ],
+   "refs": [
+    "direttiva (UE) 2024/1275"
+   ],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -1160,6 +1208,28 @@
     "antintrusione"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "1a98b69f4ca0",
+   "title": "Via Zezio, maxi investimento da 1,7 milioni per antincendio e manutenzione di materna e nido (e il caso della villa…",
+   "title_original": "Via Zezio, maxi investimento da 1,7 milioni per antincendio e manutenzione di materna e nido (e il caso della villa sottoterra)",
+   "url": "https://comozero.it/attualita/via-zezio-maxi-investimento-da-17-milioni-per-antincendio-e-manutenzione-di-materna-e-nido-e-il-caso-della-villa-sottoterra/",
+   "source": "ComoZero",
+   "date": "2026-12-11T06:39:00+00:00",
+   "added": "2026-12-19T17:02:15.616478+00:00",
+   "image": "https://comozero.it/wp-content/uploads/2026/12/Scuola-Rodari-Via-Zezio-2.jpeg",
+   "summary": [
+    "Nella seduta del 10 dicembre 2026, la Giunta comunale ha approvato i relativi Documenti di indirizzo alla progettazione – aggiornando per “Caravella” e “Panda” il precedente atto del novembre 2025 – e ha dichiarato tutte le delibere immediatamente eseguibili.",
+    "In via Zezio, l’intervento riguarda un edificio a tre piani (con il primo fuori terra parzialmente seminterrato sul lato nord-est) realizzato a metà degli anni Settanta su progetto dell’architetta Luigia Martinelli in un’area recintata di circa 8.400 metri quadrati tra via Zezio e via Tommaso Grossi.",
+    "Dopo quasi cinquant’anni, la facciata prefabbricata in cemento armato presenta fessurazioni, perdita di copriferro e alterazioni cromatiche, la scala interna sul lato nord-est non è utilizzabile e la rampa pedonale per il nido mostra corrosione delle armature e distacco del copriferro."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
