@@ -1,6 +1,29 @@
 window.NEWS_DATA = {
- "updated": "2026-12-18T21:57:57.942465+00:00",
+ "updated": "2026-12-19T05:09:35.130663+00:00",
  "articles": [
+  {
+   "id": "f5542f4716a4",
+   "title": "Furti di rame, gli impianti di bonifica corrono ai ripari con l’antintrusione",
+   "title_original": "Furti di rame, gli impianti di bonifica corrono ai ripari con l’antintrusione",
+   "url": "https://www.secsolution.com/notizia.asp?id=22293&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-19T02:00:00+00:00",
+   "added": "2026-12-19T05:09:35.130663+00:00",
+   "image": "https://www.secsolution.com/pict/news/22293.jpg",
+   "summary": [
+    "La sicurezza delle infrastrutture critiche passa anche attraverso i sistemi antintrusione.",
+    "È quanto emerge dall’allarme lanciato da ANBI - Associazione Nazionale Consorzi di gestione e tutela del territorio e acque irrigue - sui ripetuti furti di rameche stanno colpendo gli impianti idraulici e di bonifica, con conseguenze che vanno ben oltre il danno economico.",
+    "Negli ultimi mesi diversi impianti nel territorio veneto sono stati presi di mira da bande criminali specializzate.",
+    "In particolare, il Consorzio Delta del Po ha avviato un piano straordinario per l’installazione di sistemi di allarme e antintrusione sugli impianti più esposti."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "ed6fc480d4ca",
    "title": "Protezione antincendio e perizie, prorogati i tempi",
@@ -1754,6 +1777,28 @@ window.NEWS_DATA = {
    "is_norm": true,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "fddbf2f2eeab",
+   "title": "Una guida completa agli allarmi antincendio residenziali: installazione, selezione e sostituzione...",
+   "title_original": "A Complete Guide to Residential Fire Alarms: Installation, Selection, and Replacement, Compiled by Fire Safety Professionals",
+   "url": "https://note.com/yamadanotayama/n/n8c301811d221?hl=en",
+   "source": "note",
+   "date": "2026-12-08T03:03:00+00:00",
+   "added": "2026-12-19T05:09:35.130663+00:00",
+   "image": "https://assets.st-note.com/production/uploads/images/345779411/rectangle_large_type_2_c876e4075a23f7636d0f7b14f8bbb83b.png?fit=bounds&quality=85&width=1280",
+   "summary": [
+    "\"Il mio allarme antincendio è installato, ma suonerà davvero?\" Questa è una preoccupazione che sento spesso nei siti di ispezione. Gli allarmi antincendio residenziali sono obbligatori in tutte le case. Tuttavia, molte case dispongono di allarmi che non sono mai stati controllati dopo l'installazione, che hanno batterie scariche o che hanno superato la loro durata utile.",
+    "In questo articolo ho raccolto tutto, dalle regole e tipologie di installazione alla selezione, alle procedure di sostituzione e alla risoluzione dei problemi relativi ai falsi allarmi, in base alla mia esperienza professionale nelle ispezioni di sicurezza antincendio.",
+    "L'installazione di allarmi antincendio residenziali è obbligatoria dalla legge sui vigili del fuoco."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "016c95d3a0ca",
