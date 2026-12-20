@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-20T17:19:51.124369+00:00",
+ "updated": "2026-12-20T21:35:06.609401+00:00",
  "articles": [
   {
    "id": "478dc0ebdd03",
@@ -114,6 +114,29 @@ window.NEWS_DATA = {
    "is_norm": false,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "25072e661b8d",
+   "title": "La videosorveglianza diventerà obbligatoria nei macelli tedeschi",
+   "title_original": "Video surveillance to become mandatory in German slaughterhouses",
+   "url": "https://www.yahoo.com/news/world/articles/video-surveillance-become-mandatory-german-173328957.html",
+   "source": "Yahoo",
+   "date": "2026-12-18T09:33:00+00:00",
+   "added": "2026-12-20T21:35:06.609401+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/e53de3862dd923aef072409d59d18a38a260602ddcd70e976f96a447dfdd66f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F01c7f772de5d4aba3fcb17f2107a8ffa.jpg",
+   "summary": [
+    "In Germania le telecamere di videosorveglianza diventeranno obbligatorie nei mattatoi più grandi per monitorare il rispetto delle norme sul benessere degli animali.",
+    "Il Bundesrat, la camera alta del parlamento tedesco, ha approvato venerdì la nuova legge.",
+    "Secondo la nuova legislazione, in futuro i macelli dovranno documentare \"procedure sensibili al benessere degli animali\" e mettere le registrazioni a disposizione delle autorità. Uno dei principali ambiti di intervento è lo stordimento degli animali prima che vengano uccisi.",
+    "La modifica alla legge sulla protezione degli animali entrerà in vigore il 1° gennaio."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": true,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "c7b78296d08b",
