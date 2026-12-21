@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-20T21:35:06.609401+00:00",
+ "updated": "2026-12-21T05:37:40.150759+00:00",
  "articles": [
+  {
+   "id": "279b171d9481",
+   "title": "Selargius, il primo condominio digitale della Sardegna punta su KNX e gestione energetica",
+   "title_original": "Selargius, il primo condominio digitale della Sardegna punta su KNX e gestione energetica",
+   "url": "https://www.infobuildenergia.it/selargius-condominio-digitale-sardegna-knx-gestione-energetica/",
+   "source": "Infobuild Energia",
+   "date": "2026-12-21T03:05:37+00:00",
+   "added": "2026-12-21T05:37:40.150759+00:00",
+   "image": "https://www.infobuildenergia.it/wp-content/uploads/2026/12/sardegna-primo-condominio-digitale.jpg",
+   "summary": [
+    "A Selargius, alle porte di Cagliari, Studio Castello Engineering ha completato il primo condominio digitale della Sardegna.",
+    "Le aree comuni sono automatizzate con le soluzioni Smart Buildings di ABB, su standard KNX, e il complesso unisce building automation, monitoraggio energetico e gestione condominiale in un’unica infrastruttura.",
+    "L’impianto KNX coordina illuminazione, sensori e dati ambientali.",
+    "I dati di consumo e produzione confluiscono poi nel sistema di gestione energetica."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "478dc0ebdd03",
    "title": "Hikvision porta la videocitofonia a 5 MP",
