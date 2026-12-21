@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-21T15:15:16.658051+00:00",
+ "updated": "2026-12-21T22:38:44.150018+00:00",
  "articles": [
   {
    "id": "c2f7f77cdb89",
@@ -21,6 +21,82 @@ window.NEWS_DATA = {
     "bms"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0cbb5a10922c",
+   "title": "DIRETTIVA CASE GREEN, ITALIA SOTTO PRESSIONE: GLI OBBLIGHI EUROPEI E IL FUTURO DEL PATRIMONIO EDILIZIO 2050",
+   "title_original": "DIRETTIVA CASE GREEN, ITALIA SOTTO PRESSIONE: GLI OBBLIGHI EUROPEI E IL FUTURO DEL PATRIMONIO EDILIZIO 2050",
+   "url": "https://www.donnegeometra.it/portfolio/direttiva-case-green-italia-sotto-pressione-gli-obblighi-europei-e-il-futuro-del-patrimonio-edilizio-2050",
+   "source": "donnegeometra",
+   "date": "2026-12-21T14:05:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "https://www.donnegeometra.it/wp-content/uploads/2026/12/470b0ab5-0444-4781-906c-723babe2c9ae-1024x576.png",
+   "summary": [
+    "Direttiva Case Green, Italia a rischio sanzioni UE: tutte le scadenze della EPBD IV dal 2027 al 2050 Bruxelles stringe i tempi sul recepimento della direttiva europea sulla prestazione energetica degli edifici.",
+    "L’Italia è chiamata ad accelerare il recepimento della Direttiva (UE) 2024/1275, meglio conosciuta come EPBD IV (Energy Performance of Buildings Directive) o Direttiva Case Green, che delinea il percorso verso la decarbonizzazione del patrimonio edilizio europeo entro il 2050.",
+    "La EPBD IV introduce un nuovo approccio alla riqualificazione energetica, orientato alla valutazione complessiva dell’edificio e delle sue prestazioni nel tempo.",
+    "Entro il 2030 gli edifici interessati dovranno rispettare una soglia individuata sulla base del 16% del patrimonio non residenziale nazionale con le prestazioni peggiori."
+   ],
+   "refs": [
+    "Direttiva (UE) 2024/1275"
+   ],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "7afbe090d211",
+   "title": "GIELLE: 61 anni di storia e innovazione nella prevenzione incendi",
+   "title_original": "GIELLE: 61 anni di storia e innovazione nella prevenzione incendi",
+   "url": "https://www.insic.it/prevenzione-incendi/gielle-61-anni-di-storia-e-innovazione-nella-prevenzione-incendi/",
+   "source": "InSic",
+   "date": "2026-12-21T13:12:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "https://www.insic.it/wp-content/uploads/2026/12/Gielle_piazza-del-parlamento-Roma.png",
+   "summary": [
+    "Un articolo pubblicato su Antincendio n. 11/2026 racconta il percorso di GIELLE: dalla prima officina aperta ad Altamura nel 1965 alla crescita di un gruppo industriale oggi presente in 47 Paesi, specializzato nella protezione antincendio di infrastrutture e siti strategici.",
+    "La storia di GIELLE è al centro dell’articolo firmato da Rosanna e Vincenzo Galantucci e pubblicato sulla rivista Antincendio di novembre 2026, nella rubrica Le Aziende Informano. Il racconto ripercorre le tappe di un’impresa nata il 20 marzo 1965 ad Altamura, quando Luigi Galantucci inaugurò la sua prima officina.",
+    "L’articolo presenta le attività di GIELLE nella progettazione, produzione, installazione e manutenzione di sistemi per la rivelazione e lo spegnimento degli incendi.",
+    "Ferri 32 Z.I.70022 Altamura (Ba) Italy+39 080.3118998info@gielle.ithttps://www.gielle.it/it/"
+   ],
+   "refs": [
+    "ISO 45001",
+    "ISO 14001"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "99ef4207c99a",
+   "title": "Case green, l’Europa richiama ancora l’Italia",
+   "title_original": "Case green, l’Europa richiama ancora l’Italia",
+   "url": "https://www.massa-critica.it/2026/12/case-green-leuropa-richiama-ancora-litalia/",
+   "source": "Massa Critica",
+   "date": "2026-12-21T08:25:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "https://www.massa-critica.it/wp-content/uploads/2017/12/torre-mirafiori-qp-e1797870322515-539x600.jpg",
+   "summary": [
+    "La Commissione europea invia all’Italia un parere motivato per l’incompleto recepimento della direttiva sulla prestazione energetica degli edifici.",
+    "Tra le questioni richiamate dalla normativa europea figura il divieto, in vigore dal 1° gennaio 2025, di concedere incentivi finanziari all’installazione di caldaie autonome alimentate a combustibili fossili.",
+    "Inoltre, di questo passo, per l’associazione ambientalista, l’Italia dopo il 2030 rischia di andare incontro a nuove procedure di infrazione sulla qualità dell’aria, soprattutto rispetto ai nuovi limiti della direttiva europea che saranno vincolanti a partire dal 2030.",
+    "Il TQRIF, il Testo unico sulla qualità del servizio rifiuti, è stato adottato nel 2022 ed è in applicazione dal 2023."
+   ],
+   "refs": [
+    "direttiva 2024/1275"
+   ],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -67,6 +143,30 @@ window.NEWS_DATA = {
     "tvcc"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "350102ddf194",
+   "title": "Associazioni ambientaliste: “L’UE richiama l’Italia per incompleto recepimento direttiva su case green”",
+   "title_original": "Associazioni ambientaliste: “L’UE richiama l’Italia per incompleto recepimento direttiva su case green”",
+   "url": "https://www.primapaginanews.it/adi-news/associazioni-ambientaliste-lue-richiama-litalia-per-incompleto-recepimento-direttiva-su-case-green-24438/",
+   "source": "Prima Pagina News",
+   "date": "2026-12-21T05:07:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "",
+   "summary": [
+    "Associazioni ambientaliste: “L’UE richiama l’Italia per incompleto recepimento direttiva su case green” – Roma, 21 dicembre 2026 – (ADI NEWS) – “La Commissione europea invia all’Italia un parere motivato per l’incompleto recepimento della direttiva sulla prestazione energetica degli edifici.",
+    "Tra le questioni richiamate dalla normativa europea figura il divieto, in vigore dal 1 gennaio 2025, di concedere incentivi finanziari all’installazione di caldaie autonome alimentate a combustibili fossili.",
+    "Dal 1° gennaio 2025 non possono essere concessi contributi, prestiti agevolati o agevolazioni fiscali per l’acquisto, il montaggio e la messa in funzione di nuove caldaie autonome alimentate a gas naturale, petrolio o carbone, anche quando l’installazione avvenga nell’ambito di una più ampia ristrutturazione."
+   ],
+   "refs": [
+    "direttiva 2024/1275"
+   ],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
@@ -947,6 +1047,27 @@ window.NEWS_DATA = {
    "is_norm": true,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "a2b7b5a9877a",
+   "title": "Kord Fire Protection pubblica la guida al regolamento n. 4 del capo di Los Angeles",
+   "title_original": "Kord Fire Protection Publishes Guide to Los Angeles Chief’s Regulation No. 4",
+   "url": "https://www.send2press.com/wire/kord-fire-protection-publishes-guide-to-los-angeles-chiefs-regulation-no-4/",
+   "source": "Send2Press",
+   "date": "2026-12-14T11:00:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "https://www.send2press.com/wire/images/26-1214-s2p-kord-fire-800x600.jpg",
+   "summary": [
+    "Fonte: Protezione antincendio Kord | Lunedì, 14 dicembre 2026, 14:00:43 EST STUDIO CITY, California, 14 dicembre 2026 (SEND2PRESS NEWSWIRE) — Kord Fire Protection ha pubblicato una guida in linguaggio semplice al regolamento n. 4 del capo dei vigili del fuoco di Los Angeles (LAFD), un programma della città di Los Angeles che richiede test ricorrenti delle prestazioni dei sistemi di protezione antincendio e di costruzione designati.",
+    "I test del Regolamento 4 si applicano agli edifici all'interno della città di Los Angeles. Il programma copre una gamma di sistemi, tra cui allarmi antincendio, monitoraggio delle stazioni di supervisione, pompe antincendio, generatori di emergenza, illuminazione di emergenza, controllo del fumo, servizi antincendio per ascensori, porte tagliafuoco, scale antincendio, rilevamento di gas metano, sprinkler e tubi di livello. La frequenza dei test dipende dal sistema."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "ec0487a79fb9",
@@ -4875,6 +4996,29 @@ window.NEWS_DATA = {
    "is_norm": true,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "352de607bbd8",
+   "title": "Allarmi antincendio",
+   "title_original": "Fire Alarms",
+   "url": "https://www.bu.edu/oehs/residential-safety-home/residential-safety-programs-services/campus-and-clinical-safety/fire-safety/fire-alarms/",
+   "source": "Boston University",
+   "date": "2026-11-12T10:54:00+00:00",
+   "added": "2026-12-21T22:38:44.150018+00:00",
+   "image": "",
+   "summary": [
+    "Un sistema di allarme antincendio è una parte cruciale della sicurezza antincendio e della vita di un edificio e dei suoi occupanti.",
+    "Questi componenti funzionano collettivamente per identificare l'incendio o la minaccia di incendio ed emettono un allarme acustico e visivo per allertare gli occupanti dell'edificio in modo che abbiano tutto il tempo per l'evacuazione. Alla Boston University, oltre ai sistemi di allarme antincendio standard progettati per interi edifici, disponiamo anche di allarmi per grattacieli che funzionano in modo diverso rispetto agli allarmi antincendio standard.",
+    "Un allarme antincendio standard si attiverà in tutto l'edificio con avvisatori acustici e luci lampeggianti richiedendo l'evacuazione dell'intero edificio.",
+    "Ecco alcuni aspetti chiave dei sistemi di allarme antincendio per grattacieli: Come descritto sopra, un allarme antincendio standard per un edificio suonerà in caso di attivazione di un allarme antincendio che richiederà l'evacuazione dell'intero edificio."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "e3a2522030bb",
