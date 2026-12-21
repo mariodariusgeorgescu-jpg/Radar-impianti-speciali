@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-21T05:37:40.150759+00:00",
+ "updated": "2026-12-21T15:15:16.658051+00:00",
  "articles": [
+  {
+   "id": "c2f7f77cdb89",
+   "title": "Upskilling: le competenze saranno l’energia delle startup nel 2027",
+   "title_original": "Upskilling: le competenze saranno l’energia delle startup nel 2027",
+   "url": "https://www.impiantinews.it/elettro/attualita/upskilling-le-competenze-saranno-lenergia-delle-startup-nel-2027/",
+   "source": "Impianti News",
+   "date": "2026-12-21T14:09:44+00:00",
+   "added": "2026-12-21T15:15:16.658051+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/01_copertina_team_tecnici-scaled-e1797861030917.jpg",
+   "summary": [
+    "Questo significa che la disponibilità finanziaria da sola non basta a garantire il vantaggio competitivo.",
+    "La variabile critica è nella qualità, nella complementarità e nella tenuta delle competenze tecniche e gestionali: il capitale umano è l’energia che permette a un’impresa impiantistica o a una startup energetica di trasformare l’innovazione tecnologica in efficienza misurabile e affidabilità operativa.",
+    "Chi guida oggi un’azienda impiantistica, una ESCO o una startup del settore energetico in Italia si confronta con una dinamica del mercato del lavoro, confermata anche dalle rilevazioni ISTAT sull’andamento occupazionale, che indica un alto fabbisogno di figure tecniche specializzate.",
+    "In questo contesto, i grandi gruppi energetici e impiantistici consolidati e le startup energy-tech affrontano sfide complementari."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0e49d16a0f45",
+   "title": "Hanwha Vision introduce l'interfono AI con video e audio avanzati",
+   "title_original": "Hanwha Vision introduces AI Intercom with advanced video and audio",
+   "url": "https://securityjournaluk.com/ai-intercom-with-advanced-video-and-audio/",
+   "source": "Security Journal UK",
+   "date": "2026-12-21T07:55:00+00:00",
+   "added": "2026-12-21T15:15:16.658051+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/Hanwha-Vision-introduces-AI-Intercom-with-advanced-video-and-audio.jpg",
+   "summary": [
+    "Hanwha Vision ha presentato TID-A800, una soluzione di sicurezza aziendale di prossima generazione progettata per combinare sorveglianza intelligente, comunicazione audio e controllo degli accessi in un unico dispositivo compatto.",
+    "Integrando l'analisi video basata sull'intelligenza artificiale, la messaggistica audio proattiva e la comunicazione bidirezionale full-duplex in un'unica piattaforma, TID-A800 riduce significativamente la complessità dell'installazione e garantisce operazioni ininterrotte anche negli ambienti più difficili.",
+    "Al centro del TID-A800 c’è il SoC Wisenet 9 ad alte prestazioni di Hanwha Vision.",
+    "Il TID-A800 è dotato di microfoni MEMS a doppio beamforming aggiornati che sopprimono efficacemente il traffico, i macchinari e il rumore del vento, isolando la voce di chi parla per fornire un audio cristallino all'operatore."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "60aa5b4a309c",
+   "title": "Senza perdere di vista la privacy",
+   "title_original": "Senza perdere di vista la privacy",
+   "url": "https://www.impiantinews.it/sicurezza/norme-leggi/senza-perdere-di-vista-la-privacy/",
+   "source": "Impianti News",
+   "date": "2026-12-21T06:00:53+00:00",
+   "added": "2026-12-21T15:15:16.658051+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/pomante-e1797248809936.jpg",
+   "summary": [
+    "La diffusione (anche in ambito pubblico) di occhiali provvisti di videocamere, microfoni e sensori biometrici richiede di porre sempre più attenzione alla tutela dei diritti individuali, per evitare il rischio della sorveglianza di massa.",
+    "L’installazione e l’impiego degli smart glasses sono inoltre sog­getti all’obbligo di preventiva informazione ai dipendenti e a chiari elementi di identifi­cazione da parte di visitatori e altri utenti, che dovrebbero essere messi nella condizione di individuare il soggetto che indossa gli smart glasses pri­ma di entrare nel loro raggio d’azione, come richiesto per le telecamere di sorveglianza."
+   ],
+   "refs": [
+    "D.Lgs. 51/2018"
+   ],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "279b171d9481",
    "title": "Selargius, il primo condominio digitale della Sardegna punta su KNX e gestione energetica",
