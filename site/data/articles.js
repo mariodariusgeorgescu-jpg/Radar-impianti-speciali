@@ -1,6 +1,28 @@
 window.NEWS_DATA = {
- "updated": "2026-12-22T06:42:12.882678+00:00",
+ "updated": "2026-12-22T16:44:15.426357+00:00",
  "articles": [
+  {
+   "id": "e89228b525fa",
+   "title": "Sicurezza antincendio negli edifici residenziali: una nuova guida tecnica per i professionisti",
+   "title_original": "Sicurezza antincendio negli edifici residenziali: una nuova guida tecnica per i professionisti",
+   "url": "https://anie.it/sicurezza-antincendio-negli-edifici-residenziali-una-nuova-guida-tecnica-per-i-professionisti/",
+   "source": "ANIE",
+   "date": "2026-12-22T09:11:05+00:00",
+   "added": "2026-12-22T16:44:15.426357+00:00",
+   "image": "",
+   "summary": [
+    "Un nuovo strumento di approfondimento per migliorare la sicurezza antincendio negli edifici residenziali.",
+    "INAIL, Corpo Nazionale dei Vigili del Fuoco e Consiglio Nazionale degli Ingegneri hanno realizzato un quaderno tecnico dedicato all’applicazione della Regola Tecnica Verticale V.14, che disciplina la progettazione antincendio degli edifici di civile abitazione rientranti nel suo campo di applicazione.",
+    "La pubblicazione, intitolata “Prevenzione incendi negli edifici di civile abitazione – La Regola Tecnica Verticale V.14 del Codice di prevenzione incendi”, offre ai professionisti indicazioni ed esempi pratici per comprendere come applicare le disposizioni normative nella progettazione e nella riqualificazione degli immobili."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "a371bcefa382",
    "title": "Peoplelink e controllo accessi: e se fosse il controller a prendere le decisioni?",
@@ -18,6 +40,27 @@ window.NEWS_DATA = {
     "antintrusione"
    ],
    "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "08308e9b1ff0",
+   "title": "Risparmiare energia in casa: quali interventi fare e che cosa cambia con la Direttiva Case Green",
+   "title_original": "Risparmiare energia in casa: quali interventi fare e che cosa cambia con la Direttiva Case Green",
+   "url": "https://www.cosedicasa.com/ristrutturare/risparmiare-energia-in-casa-quali-interventi-fare-e-che-cosa-cambia-con-la-direttiva-case-green-27283",
+   "source": "Cose di Casa",
+   "date": "2026-12-22T00:00:00+00:00",
+   "added": "2026-12-22T16:44:15.426357+00:00",
+   "image": "https://cdn.cosedicasa.com/wp-content/uploads/2026/10/Risparmio-energetico-.jpg",
+   "summary": [
+    "La direttiva europea “case green” e la nuova classificazione degli edifici richiedono strategie per tagliare i consumi e aumentare il comfort In Italia il 74,1% degli edifici residenziali è stato costruito prima delle normative sul risparmio energetico e circa 9 milioni rientrano nelle categorie più inefficienti (E, F e G).",
+    "La Direttiva UE 2024/1275, nota come EPBD IV o “Direttiva Case Green”, entrata in vigore il 28 maggio 2024, si prefigge però un patrimonio edilizio europeo a emissioni zero entro il 2050, con tappe intermedie affidate ai singoli stati membri."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
    "lang": "it",
    "translated": false
   },
