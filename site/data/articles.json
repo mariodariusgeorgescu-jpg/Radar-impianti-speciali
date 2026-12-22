@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-21T22:38:44.150018+00:00",
+ "updated": "2026-12-22T06:42:12.882678+00:00",
  "articles": [
+  {
+   "id": "a371bcefa382",
+   "title": "Peoplelink e controllo accessi: e se fosse il controller a prendere le decisioni?",
+   "title_original": "Peoplelink e controllo accessi: e se fosse il controller a prendere le decisioni?",
+   "url": "https://www.secsolution.com/notizia.asp?id=22337&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-22T02:00:00+00:00",
+   "added": "2026-12-22T06:42:12.882678+00:00",
+   "image": "https://www.secsolution.com/pict/news/22337.jpg",
+   "summary": [
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "c2f7f77cdb89",
    "title": "Upskilling: le competenze saranno l’energia delle startup nel 2027",
@@ -118,6 +138,29 @@
    "refs": [],
    "categories": [
     "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "fc3d0fe88db6",
+   "title": "Il prototipo di allarme antincendio ESP32-S3 ottiene un punteggio del 91% su un set di dati",
+   "title_original": "ESP32-S3 Fire Alarm Prototype Scores 91% on One Dataset",
+   "url": "https://bioengineer.org/esp32-s3-fire-alarm-prototype-scores-91-on-one-dataset/",
+   "source": "BIOENGINEER",
+   "date": "2026-12-21T06:13:00+00:00",
+   "added": "2026-12-22T06:42:12.882678+00:00",
+   "image": "https://bioengineer.org/wp-content/uploads/2026/12/stackrss-featured-10245.png",
+   "summary": [
+    "Un prototipo di classificazione degli allarmi antincendio costruito attorno a un microcontrollore ESP32-S3 ha raggiunto una precisione del 91,05% in un test offline su un set di dati pubblico di rilevamento del fumo, ma ha mancato 1.121 campioni con etichetta antincendio. Il sistema combina le letture di diversi sensori ambientali con un piccolo modello di apprendimento automatico destinato a funzionare sul dispositivo.",
+    "I ricercatori non hanno eseguito la validazione “leave-one-event-out” e notano che il numero di eventi di incendio indipendenti è piccolo. Inoltre, non segnalano alcun controllo indipendente delle etichette dei set di dati o dell'allineamento tra l'insorgenza degli allarmi e le osservazioni.",
+    "Affermano inoltre che non è stato dimostrato che il prototipo sia conforme agli standard applicabili in materia di allarme antincendio.",
+    "Il prototipo di allarme antincendio ESP32-S3 ottiene un punteggio del 91% su un set di dati."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": false,
    "lang": "en",
@@ -2103,6 +2146,28 @@
    "is_norm": true,
    "lang": "it",
    "translated": false
+  },
+  {
+   "id": "30735b10af05",
+   "title": "L'intelligenza artificiale sta cambiando ciò che ci aspettiamo dalla videosorveglianza",
+   "title_original": "AI Is Changing What We Expect From Video Surveillance",
+   "url": "https://www.forbes.com/sites/garydrenik/2026/12/08/ai-is-changing-what-we-expect-from-video-surveillance/",
+   "source": "Forbes",
+   "date": "2026-12-08T07:00:00+00:00",
+   "added": "2026-12-22T06:42:12.882678+00:00",
+   "image": "",
+   "summary": [
+    "Questa esperienza vocale è generata dall'intelligenza artificiale.",
+    "Questa esperienza vocale è generata dall'intelligenza artificiale.",
+    "I nuovi sistemi di sorveglianza basati sull'intelligenza artificiale consentono ai professionisti della sicurezza di recuperare..."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
   },
   {
    "id": "09851c5b7da8",
