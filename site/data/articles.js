@@ -1,6 +1,51 @@
 window.NEWS_DATA = {
- "updated": "2026-12-22T16:44:15.426357+00:00",
+ "updated": "2026-12-22T23:04:31.547133+00:00",
  "articles": [
+  {
+   "id": "6b2ef5112074",
+   "title": "GALEELEO: Digital Core Convergente per Infrastrutture Intelligenti",
+   "title_original": "GALEELEO: Digital Core Convergente per Infrastrutture Intelligenti",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22185&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-22T23:04:31.547133+00:00",
+   "added": "2026-12-22T23:04:31.547133+00:00",
+   "image": "https://www.secsolution.com/pict/news/22185.jpg",
+   "summary": [
+    "AION è la piattaforma software di GALEELEO che integra in un unico ambiente operativo sicurezza fisica, Building & Energy Management e infrastrutture distribuite.",
+    "Basata su architettura cloud-native a microservizi, raccoglie e correla dati da videosorveglianza, controllo accessi, antintrusione, rivelazione incendi, sistemi SCADA e sensoristica avanzata, trasformandoli in informazioni utili alle decisioni.",
+    "Il motore proprietario di Artificial Intelligence classifica eventi e incidenti, riduce i falsi positivi e supporta gli operatori con analytics avanzati e procedure guidate.",
+    "Scalabile e interoperabile, migliora efficienza operativa e resilienza di Smart Building, utility, infrastrutture critiche e siti industriali."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "73a90c7c4fd7",
+   "title": "Case green, l’ultimatum di Bruxelles all’Italia: ecco cosa rischia chi ha un appartamento datato (anche a Torino)",
+   "title_original": "Case green, l’ultimatum di Bruxelles all’Italia: ecco cosa rischia chi ha un appartamento datato (anche a Torino)",
+   "url": "https://www.torinocronaca.it/news/torino/751569/case-green-lultimatum-di-bruxelles-allitalia-ecco-cosa-rischia-chi-ha-un-appartamento-datato-anche-a-torino.html",
+   "source": "Torino Cronaca",
+   "date": "2026-12-22T13:30:00+00:00",
+   "added": "2026-12-22T23:04:31.547133+00:00",
+   "image": "https://torinocronaca.cdn.m33cloud.com/resizer/600/315/true/2026_12_22/case_green_torino-1797966129373_1797966156.jpg--case_green__l_ultimatum_di_bruxelles_all_italia__ecco_cosa_rischia_chi_ha_un_appartamento_datato__anche_a_torino_.webp?1797966157041",
+   "summary": [
+    "L’ultimatum di Bruxelles riaccende i riflettori sulle «Case green», ma prima che torni la psicosi dei cantieri obbligatori o delle case invendibili conviene separare i fatti dalla paura.",
+    "La scadenza fissata da Bruxelles è di due mesi, intorno a metà febbraio 2027: se il governo non completerà le norme mancanti, la Commissione potrà deferire l’Italia alla Corte di giustizia dell’Ue con il rischio di sanzioni economiche.",
+    "La direttiva fissa obiettivi nazionali sull’intero parco immobiliare: l’Italia dovrà ridurre il consumo medio di energia primaria delle abitazioni del 16% entro il 2030 e del 20-22% entro il 2035, con almeno il 55% del taglio che dovrà arrivare proprio dagli edifici meno efficienti."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "e89228b525fa",
    "title": "Sicurezza antincendio negli edifici residenziali: una nuova guida tecnica per i professionisti",
