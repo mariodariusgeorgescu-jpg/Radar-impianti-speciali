@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-23T13:45:33.808107+00:00",
+ "updated": "2026-12-23T20:40:34.137171+00:00",
  "articles": [
   {
    "id": "2874c0f42400",
@@ -45,6 +45,27 @@ window.NEWS_DATA = {
    ],
    "is_norm": false,
    "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c51a85d3dd19",
+   "title": "Global Lithium Battery Fire Suppression Systems Market Strategy Report 2026-2031 | Market to Reach $3.06 Billion at…",
+   "title_original": "Global Lithium Battery Fire Suppression Systems Market Strategy Report 2026-2031 | Market to Reach $3.06 Billion at 14.5% CAGR as BESS and Water Mist Demand Surges",
+   "url": "https://finance.yahoo.com/energy/articles/global-lithium-battery-fire-suppression-155900671.html",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23T07:59:00+00:00",
+   "added": "2026-12-23T20:40:34.137171+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+   "summary": [
+    "Contact the press release distributor directly with any inquiries. Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Global Lithium Battery Fire Suppression System Market Strategic Research Report 2026-2031\" has been added to ResearchAndMarkets.com's offering. The global lithium battery fire suppression system market is valued at an estimated US$1.35 billion in 2025 and is projected to reach US$3.06 billion by 2031.",
+    "This represents a compound annual growth rate (CAGR) of 14.5% during 2025-2031, supported by expanding battery energy storage capacity, electric vehicle adoption, charging infrastructure investment, battery production and data center development."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
    "translated": false
   },
   {
@@ -114,6 +135,29 @@ window.NEWS_DATA = {
    ],
    "is_norm": true,
    "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "3c2b49a3807d",
+   "title": "Armored Vehicle Fire Suppression Systems Market to Reach US$ 2.62 Billion by 2034 at 7.55% CAGR as Crew Survivability…",
+   "title_original": "Armored Vehicle Fire Suppression Systems Market to Reach US$ 2.62 Billion by 2034 at 7.55% CAGR as Crew Survivability and Military Fleet Modernization Gain Priority | Exclusive ...",
+   "url": "https://finance.yahoo.com/markets/articles/armored-vehicle-fire-suppression-systems-082600895.html",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23T00:26:00+00:00",
+   "added": "2026-12-23T20:40:34.137171+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/6b237370017b9786608053a1daf90368d0bf5c1d110b969ff66309b5834bf8c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F30cfe6e5f5c1fc4be5c45fd2f8d5c6ab.jpg",
+   "summary": [
+    "New York, Dec. 23, 2026 (GLOBE NEWSWIRE) -- The Insight Partners – The global Armored Vehicle Fire Suppression Systems Market is projected to grow from US$ 1.36 Billion in 2025 to US$ 2.62 Billion by 2034, registering a 7.55% CAGR from 2026 to 2034, according to a new market study.",
+    "The growing focus on crew safety, operational readiness, and vehicle protection is further influencing the development of fire suppression systems across global defense markets.",
+    "China's established defense manufacturing system and armored vehicle manufacturing will drive demand for integrated protection solutions.",
+    "Japan and South Korea will play a role by developing defense technology and building up their capabilities in modern military vehicles. In Australia, the modernization of armored vehicles will drive demand for protective solutions."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
    "translated": false
   },
   {
@@ -374,6 +418,29 @@ window.NEWS_DATA = {
    "is_norm": false,
    "lang": "en",
    "translated": true
+  },
+  {
+   "id": "7c75ff739e6c",
+   "title": "HON Gains From Robust Building Automation Segment: What's Ahead?",
+   "title_original": "HON Gains From Robust Building Automation Segment: What's Ahead?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hon-gains-robust-building-automation-145300320.html",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21T06:53:00+00:00",
+   "added": "2026-12-23T20:40:34.137171+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/c402620d354b548dce6cf28f2a1b17cb38800739d6466073f56b0884aea30d66/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F1b52d31540a4ef5a5795817baf5f79d2.jpg_up.jpg",
+   "summary": [
+    "Honeywell Technologies HON continues to benefit from strength in its Building Automation segment.",
+    "This marked the completion of Honeywell's multi-year portfolio restructuring, creating three stand-alone publicly traded companies. The move allows Honeywell Technologies to sharpen its focus on industrial automation and benefit from improved operational focus, capital allocation and financial flexibility.Building Automation segment maintained solid momentum during the first nine months of 2026.",
+    "Carlisle's segment's organic revenues rose 8.5% year over year in the quarter.",
+    "Click to get this free report Honeywell International Inc. (HON) : Free Stock Analysis Report Carlisle Companies Incorporated (CSL) : Free Stock Analysis Report This article originally published on Zacks Investment Research (zacks.com)."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
   },
   {
    "id": "fc3d0fe88db6",
