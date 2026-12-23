@@ -1,6 +1,121 @@
 window.NEWS_DATA = {
- "updated": "2026-12-23T05:58:27.417858+00:00",
+ "updated": "2026-12-23T13:45:33.808107+00:00",
  "articles": [
+  {
+   "id": "2874c0f42400",
+   "title": "BauWatch per la sicurezza dei cantieri energetici",
+   "title_original": "BauWatch per la sicurezza dei cantieri energetici",
+   "url": "https://www.impiantinews.it/te/attualita/sicurezza-dei-cantieri-energetici-i-rischi-per-bauwatch/",
+   "source": "Impianti News",
+   "date": "2026-12-23T10:18:27+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/BauWatch-product-Solar-Solar-Parc_0001-2-2-2-scaled.png",
+   "summary": [
+    "Furti di rame, intrusioni e vandalismi possono far salire i costi e ritardare l’entrata in esercizio degli impianti rinnovabili.",
+    "Un documento realizzato da BauWatch analizza i rischi e le strategie di prevenzione La crescita delle rinnovabili in Italia porta con sé un problema spesso sottovalutato: la sicurezza dei cantieri e delle infrastrutture energetiche.",
+    "Se ne occupa “Sicurezza nel settore energetico”, il documento realizzato da BauWatch e consultabile gratuitamente online.",
+    "Tra i materiali più colpiti figurano il rame, indicato dal 54% degli operatori, e i cavi, dal 35%."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "ab2cff3f48c0",
+   "title": "Telecamere Polymer di Hikvision, bullet e PTZ con box anticorrosione",
+   "title_original": "Telecamere Polymer di Hikvision, bullet e PTZ con box anticorrosione",
+   "url": "https://www.impiantinews.it/elettro/prodotti/videosorveglianza-telecamere-polymer-hikvision/",
+   "source": "Impianti News",
+   "date": "2026-12-23T08:27:14+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/News-polymer-PE-riviste-e1798013872379.png",
+   "summary": [
+    "Home » Telecamere Polymer di Hikvision, bullet e PTZ con box anticorrosione In un porto turistico è necessaria un’inquadratura stabile sul varco d’ingresso e la possibilità di visualizzare un dettaglio in fondo alla banchina.",
+    "La gamma Polymer di Hikvision della selezione ProExpert permette di combinare queste due modalità di ripresa grazie alle telecamere in poliammide rinforzata e box di giunzione anticorrosione dedicati.",
+    "Completano la gamma in polimero due box di giunzione anticorrosione per alloggiare i collegamenti nel punto di installazione.",
+    "Il box DS-1280ZJ-S-428C-ACY, in lega di alluminio, è dedicato al modello bullet, mentre quello DS-4680ZJ-GP, in policarbonato, si abbina alla versione speed dome."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "b407d3d5631f",
+   "title": "AVE: tastierini numerici per il controllo accessi in hotel e uffici",
+   "title_original": "AVE: tastierini numerici per il controllo accessi in hotel e uffici",
+   "url": "https://www.impiantinews.it/elettro/prodotti/ave-tastierini-numerici-per-il-controllo-accessi-in-hotel-e-uffici/",
+   "source": "Impianti News",
+   "date": "2026-12-23T07:20:04+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/controllo-accessi-intelligente-tastierini-numerici-ave.jpg",
+   "summary": [
+    "Home » AVE: tastierini numerici per il controllo accessi in hotel e uffici I tastierini numerici AVE Domina Pro Hotel consentono di gestire gli accessi in strutture ricettive, uffici e ambienti del terziario.",
+    "Disponibili nelle versioni touch da interno e antivandalo da esterno, integrano funzionalità di controllo tramite AVE Cloud.",
+    "Il sistema di gestione alberghiera stand-alone AVE Domina Pro Hotel offre una gamma completa di tastierini numerici per il controllo degli accessi, progettati per unire massima sicurezza e flessibilità gestionale.",
+    "La gamma è stata sviluppata per assicurare prestazioni elevate in ogni contesto: I tastierini AVE rappresentano la soluzione ottimale per la gestione di strutture non presidiate, come case vacanze o affittacamere, uffici e ambienti del settore terziario."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "3586709e5a41",
+   "title": "Anima Confindustria: “L’Ecobonus al 65% rilancia investimenti ed efficienza energetica degli edifici”",
+   "title_original": "Anima Confindustria: “L’Ecobonus al 65% rilancia investimenti ed efficienza energetica degli edifici”",
+   "url": "https://www.impiantinews.it/gt/attualita/anima-confindustria-lecobonus-al-65-rilancia-investimenti-ed-efficienza-energetica-degli-edifici/",
+   "source": "Impianti News",
+   "date": "2026-12-23T06:00:06+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/ALMICI-ANIMA.jpg",
+   "summary": [
+    "Le proposte, che hanno avuto una ampia convergenza bipartisan, confermano che l’efficienza energetica degli edifici è una priorità condivisa per il Paese, anche alla luce del costo dell’energia che sta incidendo pesantemente su cittadini ed imprese.",
+    "L’innalzamento al 65% inoltre è in linea con quanto auspicato nei precedenti mesi dal Governo, che però non ha trovato spazio nel testo del Disegno di Legge approvato dal Consiglio dei Ministri.",
+    "«Questa è un’istanza che Anima sostiene da tempo», dichiara il presidente Pietro Almici.",
+    "Sostiene infine la domanda nelle filiere dell’edilizia, dell’impiantistica e dei componenti per l’efficienza energetica, in larga parte di produzione nazionale."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "1354c1ec3f67",
+   "title": "Milleproroghe 2027, occhio ai differimenti: PNRR, lavori pubblici, antincendio, verifiche sismiche",
+   "title_original": "Milleproroghe 2027, occhio ai differimenti: PNRR, lavori pubblici, antincendio, verifiche sismiche",
+   "url": "https://www.ingenio-web.it/articoli/milleproroghe-2027-proroghe-lavori-pubblici-pnrr-verifiche-sismiche-antincendio/",
+   "source": "Ingenio",
+   "date": "2026-12-23T02:30:00+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://www.ingenio-web.it/upload/blog/6/6/1/07b0361703381468ace833d6d702f585503417ee_og.jpg",
+   "summary": [
+    "Tra le misure principali figurano la proroga al 30 giugno 2027 della sospensione del recupero dell'anticipazione contrattuale, il termine al 31 dicembre 2027 per ultimare e collaudare gli interventi del PNC, il rinvio delle disposizioni sulle classi d'uso degli uffici pubblici ai fini delle verifiche sismiche e un anno in più per gli adeguamenti antincendio degli immobili vincolati.",
+    "La bozza del Milleproroghe interviene sull’articolo 8, comma 3, del DL 200/2025, spostando dal 31 dicembre 2026 al 31 dicembre 2027 il termine per l’attuazione delle misure di sicurezza antincendio negli immobili sottoposti a vincolo ai sensi del Codice dei beni culturali e del paesaggio (D.Lgs. 42/2004), nonché negli istituti e nei luoghi della cultura."
+   ],
+   "refs": [
+    "D.Lgs. 42/2004"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "6b2ef5112074",
    "title": "GALEELEO: Digital Core Convergente per Infrastrutture Intelligenti",
@@ -104,6 +219,35 @@ window.NEWS_DATA = {
    "refs": [],
    "categories": [
     "bms"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c0de5db67e14",
+   "title": "PFAS nelle schiume antincendio: il Regolamento 2025/1988",
+   "title_original": "PFAS nelle schiume antincendio: il Regolamento 2025/1988",
+   "url": "https://www.puntosicuro.it/rischio-chimico-C-33/pfas-nelle-schiume-antincendio-il-regolamento-2025/1988-AR-27053/",
+   "source": "PuntoSicuro",
+   "date": "2026-12-21T16:00:00+00:00",
+   "added": "2026-12-23T13:45:33.808107+00:00",
+   "image": "https://www.puntosicuro.it/_resources/images/__PS_IMMAGINI/antincendio-9.jpg",
+   "summary": [
+    "Il MASE pubblica il numero 3 del bollettino “Sostanze chimiche – ambiente & salute”: focus su REACH, soglie, deroghe, piano di gestione dal 2026, divieto dal 2030 e raccordo con il D.Lgs. 81/2008 per RSPP e HSE manager.",
+    "Il fascicolo è dedicato al Regolamento (UE) 2025/1988, che modifica l’allegato XVII del regolamento REACH disciplinando le sostanze per- e polifluoroalchiliche (PFAS) nelle schiume antincendio e accompagnando il settore verso formulazioni prive di fluoro.",
+    "Pubblicato nell’ottobre 2025, il Regolamento (UE) 2025/1988 recepisce la definizione dell’OCSE, individuando come PFAS “qualsiasi sostanza contenente almeno un atomo di carbonio di metile (CF3) o di metilene (CF2) completamente fluorurato (senza alcun H/Cl/Br/I legato a esso)”.",
+    "Il Regolamento (UE) 2025/1988 fissa una scadenza intermedia di immediata rilevanza gestionale."
+   ],
+   "refs": [
+    "Regolamento 2025/1988",
+    "Regolamento (UE) 2025/1988",
+    "D.Lgs. 81/2008",
+    "Regolamento (UE) 2019/1021",
+    "D.Lgs. 105/2015"
+   ],
+   "categories": [
+    "antincendio"
    ],
    "is_norm": true,
    "lang": "it",
