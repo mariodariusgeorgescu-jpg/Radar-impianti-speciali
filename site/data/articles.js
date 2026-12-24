@@ -1,6 +1,51 @@
 window.NEWS_DATA = {
- "updated": "2026-12-23T20:40:34.137171+00:00",
+ "updated": "2026-12-24T01:27:26.266425+00:00",
  "articles": [
+  {
+   "id": "49ec81777797",
+   "title": "PEOPLELINK: software per il controllo degli accessi",
+   "title_original": "PEOPLELINK: software per il controllo degli accessi",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22339&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-24T01:27:26.266425+00:00",
+   "added": "2026-12-24T01:27:26.266425+00:00",
+   "image": "https://www.secsolution.com/pict/news/22339.jpg",
+   "summary": [
+    "Censor è il sistema di controllo accessi con migliaia di installazioni attive.",
+    "È una soluzione modulare, in grado di adattarsi sia a esigenze di controllo semplici sia a scenari complessi, ad alta criticità e con numerosi varchi.",
+    "La piattaforma è composta da una parte hardware e una parte software progettate per lavorare in modo sinergico.",
+    "In ogni configurazione, i Controller comunicano in tempo reale con l’applicazione centrale, garantendo l’aggiornamento dei diritti di accesso e la registrazione degli eventi."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "aaa71389998c",
+   "title": "Desenzano del Garda, accordo tra Comune e Aler: più controlli e videosorveglianza negli alloggi pubblici",
+   "title_original": "Desenzano del Garda, accordo tra Comune e Aler: più controlli e videosorveglianza negli alloggi pubblici",
+   "url": "https://www.radiobrunobrescia.it/territori/garda-bresciano/2026/12/23/desenzano-garda-aler-accordo-sicurezza-videosorveglianza-2026/",
+   "source": "Radio Bruno Brescia",
+   "date": "2026-12-23T11:26:00+00:00",
+   "added": "2026-12-24T01:27:26.266425+00:00",
+   "image": "https://www.radiobrunobrescia.it/wp-content/uploads/2026/12/Radio-Bruno-Brescia-Notizie-sito36-4.png",
+   "summary": [
+    "Rafforzare la sicurezza nei complessi di edilizia residenziale pubblica, intensificare i controlli negli spazi comuni e contrastare le situazioni di degrado e irregolarità.",
+    "Sono gli obiettivi dell’accordo sottoscritto tra Aler Brescia-Cremona-Mantova e il Comune di Desenzano del Garda, presentato martedì 22 dicembre 2026 alla presenza del presidente di Aler Amedeo Ghidini, del sindaco Guido Malinverno e dell’assessore alla Sicurezza Pietro Avanzi.",
+    "L’intesa, della durata di quattro anni, definisce le rispettive responsabilità operative e punta a consolidare la collaborazione tra le istituzioni nella gestione delle criticità legate agli alloggi pubblici."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "2874c0f42400",
    "title": "BauWatch per la sicurezza dei cantieri energetici",
