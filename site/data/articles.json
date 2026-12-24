@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:27:26.266425+00:00",
+ "updated": "2026-12-24T10:19:02.917816+00:00",
  "articles": [
   {
    "id": "49ec81777797",
@@ -247,6 +247,28 @@
     "bms"
    ],
    "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "d3408b1b0326",
+   "title": "Sicurezza antincendio in tre edifici, il Comune stanzia 140mila euro per il rinnovo degli impianti",
+   "title_original": "Sicurezza antincendio in tre edifici, il Comune stanzia 140mila euro per il rinnovo degli impianti",
+   "url": "https://www.pordenonetoday.it/cronaca/sicurezza-antincendio-rinnovo-impianti-edifici.html",
+   "source": "PordenoneToday",
+   "date": "2026-12-22T09:49:00+00:00",
+   "added": "2026-12-24T10:19:02.917816+00:00",
+   "image": "https://www.pordenonetoday.it/~media/horizontal-hi/28735350718310/ex-convento-san-francesco.jpg",
+   "summary": [
+    "Il Comune ha stanziato 140 mila euro per il rinnovo di tre impianti antincendio di tre edifici della città: la Biblioteca civica di piazzale XX Settembre, l’ex convento di San Francesco in piazza della Motta, e Palazzo Badini in via Mazzini.",
+    "Il finanziamento è stato reso noto dopo il via libera al documento di indirizzo alla progettazione, proposto dalla vicesindaco Mara Piccin. Un intervento che si è reso necessario a seguito degli ultimi controlli periodici sui presidi antincendio.",
+    "Dalle verifiche è emersa sia la necessità di sostituire alcuni impianti di rilevazione antincendio ormai obsoleti, sia quella di ripristinare la piena funzionalità di alcuni dispositivi."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
    "lang": "it",
    "translated": false
   },
