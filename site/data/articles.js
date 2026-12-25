@@ -1,6 +1,30 @@
 window.NEWS_DATA = {
- "updated": "2026-12-25T01:19:05.458706+00:00",
+ "updated": "2026-12-25T10:28:40.900450+00:00",
  "articles": [
+  {
+   "id": "e4ab738d87bb",
+   "title": "DKC amplia la Serie Grafi con soluzioni per quadri elettrici outdoor",
+   "title_original": "DKC amplia la Serie Grafi con soluzioni per quadri elettrici outdoor",
+   "url": "https://www.impiantinews.it/elettro/prodotti/dkc-amplia-la-serie-grafi-con-soluzioni-per-quadri-elettrici-outdoor/",
+   "source": "Impianti News",
+   "date": "2026-12-25T07:37:42+00:00",
+   "added": "2026-12-25T10:28:40.900450+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/Cestelli-e1797852573599-1024x802.png",
+   "summary": [
+    "Home » DKC amplia la Serie Grafi con soluzioni per quadri elettrici outdoor Il Gruppo DKC Europe amplia la Serie Grafi della Linea Conchiglia con accessori per integrare apparecchiature modulari e interruttori scatolati e una maniglia elettromeccanica per il controllo degli accessi agli armadi stradali.",
+    "Fotovoltaico e infrastrutture di ricarica EV stanno portando nei quadri elettrici potenze crescenti e, con esse, la necessità di integrare apparecchiature con caratteristiche e funzioni differenti.",
+    "Il Gruppo DKC Europe risponde a queste necessità con due importanti novità per la Serie Grafi della Linea Conchiglia: accessori per apparecchiature modulari e interruttori scatolati e una maniglia elettromeccanica."
+   ],
+   "refs": [
+    "CEI EN 62208"
+   ],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "49ec81777797",
    "title": "PEOPLELINK: software per il controllo degli accessi",
