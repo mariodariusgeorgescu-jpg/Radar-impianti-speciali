@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:28:40.900450+00:00",
+ "updated": "2026-12-25T18:42:22.571744+00:00",
  "articles": [
   {
    "id": "e4ab738d87bb",
@@ -621,6 +621,28 @@
    "refs": [],
    "categories": [
     "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "248354e8a8fe",
+   "title": "Bellinzago, sicurezza: boom di richieste per antifurti e telecamere",
+   "title_original": "Bellinzago, sicurezza: boom di richieste per antifurti e telecamere",
+   "url": "https://sdnews.it/bellinzago-sicurezza-boom-di-richieste-per-antifurti-e-telecamere/",
+   "source": "sdnews",
+   "date": "2026-12-20T02:00:00+00:00",
+   "added": "2026-12-25T18:42:22.571744+00:00",
+   "image": "https://sdnews.it/wp-content/uploads/2023/01/comune-di-bellinzago.jpeg",
+   "summary": [
+    "Cresce la richiesta di impianti antifurto, telecamere e sistemi di videosorveglianza a Bellinzago, Oleggio, Cameri e negli altri Comuni dell’Ovest Ticino. La preoccupazione per i furti e i tentativi di intrusione nelle abitazioni sta portando sempre più famiglie a investire nella sicurezza domestica, con tempi di attesa per alcune installazioni che arrivano fino a sei mesi.",
+    "A Bellinzago si riaccende intanto il dibattito sul Controllo di vicinato.",
+    "I consiglieri di minoranza Michele Cotugno e Federico Mazzaron rilanciano la necessità di coinvolgere maggiormente i cittadini nella prevenzione, anche alla luce delle recenti segnalazioni dei residenti."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
