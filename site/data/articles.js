@@ -1,6 +1,76 @@
 window.NEWS_DATA = {
- "updated": "2026-12-26T09:55:39.154861+00:00",
+ "updated": "2026-12-26T17:39:45.590900+00:00",
  "articles": [
+  {
+   "id": "8fc902dcb812",
+   "title": "Dalla Silicon Valley alla sicurezza antincendio: come il giovane Jin Cho sta esplorando il ruolo dell'intelligenza artificiale nella prevenzione dei disastri",
+   "title_original": "From Silicon Valley to Fire Safety: How Young Jin Cho Is Exploring the Role of AI in Disaster Prevention",
+   "url": "https://www.ibtimes.com/silicon-valley-fire-safety-how-young-jin-cho-exploring-role-ai-disaster-prevention-3811289",
+   "source": "International Business Times",
+   "date": "2026-12-26T08:45:00+00:00",
+   "added": "2026-12-26T17:39:45.590900+00:00",
+   "image": "https://d.ibtimes.com/en/full/4655152/silicon-valley-fire-safety-how-young-jin-cho-exploring-role-ai-disaster-prevention.jpg",
+   "summary": [
+    "L'ex ingegnere dei semiconduttori sta applicando il suo background tecnologico a una sfida di lunga data nel campo della sicurezza degli edifici: identificare potenziali rischi di incendio prima che si aggravino.",
+    "Il giovane Jin Cho ha iniziato la sua carriera professionale progettando semiconduttori nella Silicon Valley.",
+    "I sistemi predittivi devono tenere conto delle variazioni delle condizioni operative, della qualità dei dati dei sensori e dei falsi allarmi.",
+    "La misura di questi sistemi dipenderà in ultima analisi dalla coerenza con cui identificano i rischi significativi e dall’efficacia con cui le informazioni aiutano le persone a rispondere."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "6562bb3f08ed",
+   "title": "What Hotels Need to Know About Building Automation ROI",
+   "title_original": "What Hotels Need to Know About Building Automation ROI",
+   "url": "https://www.netnewsledger.com/2026/12/26/what-hotels-need-to-know-about-building-automation-roi/",
+   "source": "NetNewsLedger",
+   "date": "2026-12-26T04:04:00+00:00",
+   "added": "2026-12-26T17:39:45.590900+00:00",
+   "image": "https://www.netnewsledger.com/wp-content/uploads/2014/08/Ritz-Carleton-Dubai-1.jpg",
+   "summary": [
+    "Building automation systems have moved from a luxury upgrade to a near-necessity for properties that want to stay competitive, but the question every general manager and ownership group asks before signing a contract is simple: will this actually pay for itself?",
+    "This guide breaks down what hotels need to know before investing in building automation, how to calculate realistic returns, and what separates a smart investment from an expensive mistake.",
+    "Engineering staff spends hours on manual rounds, checking thermostats, inspecting equipment, and responding to guest complaints about room temperature that could have been prevented with proactive monitoring. Automation reduces the need for reactive maintenance and allows smaller teams to manage larger properties effectively.",
+    "What’s the biggest mistake hotels make when evaluating automation ROI?"
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "58ff9d56af41",
+   "title": "Basilica Palladiana, 300mila euro in sicurezza: nuovi impianti antincendio e videosorveglianza",
+   "title_original": "Basilica Palladiana, 300mila euro in sicurezza: nuovi impianti antincendio e videosorveglianza",
+   "url": "https://www.ecovicentino.it/in-evidenza/basilica-palladiana-300mila-euro-in-sicurezza-nuovi-impianti-antincendio-e-videosorveglianza/",
+   "source": "L'Eco Vicentino",
+   "date": "2026-12-26T04:03:00+00:00",
+   "added": "2026-12-26T17:39:45.590900+00:00",
+   "image": "https://www.ecovicentino.it/wp-content/uploads/2022/12/Basilica-Palladiana_01.jpg",
+   "summary": [
+    "La Basilica Palladiana si prepara a un importante intervento di ammodernamento tecnologico.",
+    "La giunta comunale di Vicenza ha approvato il progetto esecutivo da 300mila euro destinato al rinnovo degli impianti di sicurezza e di emergenza di uno dei monumenti simbolo della città.",
+    "L’adeguamento coinvolgerà anche la sala espositiva-negozio, mentre le apparecchiature più recenti dell’aula polifunzionale saranno integrate nel nuovo impianto.",
+    "Novità anche per il sistema di evacuazione sonora e di emergenza, destinato a essere rinnovato attraverso la sostituzione delle apparecchiature centrali, degli amplificatori, delle alimentazioni e dei diffusori."
+   ],
+   "refs": [],
+   "categories": [
+    "antincendio",
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "e4ab738d87bb",
    "title": "DKC amplia la Serie Grafi con soluzioni per quadri elettrici outdoor",
