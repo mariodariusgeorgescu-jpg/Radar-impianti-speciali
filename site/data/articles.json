@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:13:44.321843+00:00",
+ "updated": "2026-12-27T19:44:50.152436+00:00",
  "articles": [
   {
    "id": "31e6d3243d5c",
@@ -66,6 +66,29 @@
    "refs": [],
    "categories": [
     "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "af16e52bb9f4",
+   "title": "Building automation system: Smart systems for better maintenance & bills",
+   "title_original": "Building automation system: Smart systems for better maintenance & bills",
+   "url": "https://www.thedailystar.net/supplements/your-property-guru/news/building-automation-system-smart-systems-better-maintenance-bills-4369916",
+   "source": "The Daily Star",
+   "date": "2026-12-26T06:22:00+00:00",
+   "added": "2026-12-27T19:44:50.152436+00:00",
+   "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/egor-komarov-io5clS15h9Q-unsplash.jpg",
+   "summary": [
+    "The rising cost of electricity is a major budgeting challenge for everyone in Bangladesh.",
+    "Apart from the electricity required to run the trains, each station consumes electricity for lighting, ventilation, lifts and escalators.",
+    "The scope for regulating lighting and ventilation according to passenger footfall will be particularly significant at the underground stations of MRT Line 1.",
+    "Unlike the largely open stations of Line 6, these will require considerably more ventilation and cooling. Provisions for an integrated building management system were also incorporated into the design of the third terminal of Hazrat Shahjalal International Airport."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
    ],
    "is_norm": false,
    "lang": "it",
