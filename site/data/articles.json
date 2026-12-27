@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T05:42:38.070255+00:00",
+ "updated": "2026-12-27T13:13:44.321843+00:00",
  "articles": [
+  {
+   "id": "31e6d3243d5c",
+   "title": "Panduit TX6-ER: connessioni Ethernet e PoE fino a 150 metri",
+   "title_original": "Panduit TX6-ER: connessioni Ethernet e PoE fino a 150 metri",
+   "url": "https://www.impiantinews.it/elettro/prodotti/panduit-tx6-er-connessioni-ethernet-e-poe-fino-a-150-metri/",
+   "source": "Impianti News",
+   "date": "2026-12-27T11:49:11+00:00",
+   "added": "2026-12-27T13:13:44.321843+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/cat-6-ext-reach-22-awg-copper-cable-e1797858436762.jpg",
+   "summary": [
+    "Home » Panduit TX6-ER: connessioni Ethernet e PoE fino a 150 metri Il cavo in rame Cat. 6 TX6-ER di Panduit supporta connessioni Gigabit Ethernet e PoE fino a 90 W su distanze di 150 metri, riducendo la necessità di apparati intermedi e migliorando l’efficienza delle infrastrutture di rete.",
+    "Il cavo in rame di Categoria 6 TX6-ER (Extended Reach) di Panduit è progettato per estendere le connessioni Ethernet e PoE oltre il tradizionale limite di 100 metri previsto per i canali di cablaggio strutturato.",
+    "Progettato per ambienti connessi sempre più distribuiti, TX6-ER di Panduit supporta connessioni Ethernet a 100 Mbps e 1 Gbps, unitamente a PoE di Tipo 4 fino a 90 W, su distanze punto-punto fino a 150 metri, come dimostrato dai test di validazione e applicativi condotti da Panduit."
+   ],
+   "refs": [
+    "IEC 61156-5"
+   ],
+   "categories": [
+    "cablaggio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "8fc902dcb812",
    "title": "Dalla Silicon Valley alla sicurezza antincendio: come il giovane Jin Cho sta esplorando il ruolo dell'intelligenza artificiale nella prevenzione dei disastri",
