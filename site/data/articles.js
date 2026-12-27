@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-26T21:47:54.782923+00:00",
+ "updated": "2026-12-27T05:42:38.070255+00:00",
  "articles": [
   {
    "id": "8fc902dcb812",
@@ -23,6 +23,29 @@ window.NEWS_DATA = {
    "is_norm": false,
    "lang": "en",
    "translated": true
+  },
+  {
+   "id": "0b7f2000260c",
+   "title": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "title_original": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/cinque-varchi-elettronici-per-controllare-9a791ce1",
+   "source": "Il Resto del Carlino",
+   "date": "2026-12-26T08:05:00+00:00",
+   "added": "2026-12-27T05:42:38.070255+00:00",
+   "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/ZDc3NTcyNWYtZjJmMy00/0/cinque-varchi-elettronici-per-controllare-gli-accessi-in-arrivo-le-nuove-telecamere.jpg?f=16:9&w=1200&h=675",
+   "summary": [
+    "L’intervento riguarda alcuni punti della città: piazza Nettuno, via Bovio, via Curiel, via Rossini e piazza Giardini De Amicis.",
+    "La macchina organizzativa si è già messa in moto, nel 2027 si entra nel vivo Le prime telecamere non sono ancora arrivate, ma il progetto per i cinque varchi elettronici a Cattolica ha cominciato a prendere forma.",
+    "Nei primi mesi dell’anno nuovo dovremmo vedere gli impianti installati, poi seguirà l’installazione della segnaletica e successivamente il periodo di sperimentazione per l’utilizzo\", spiega l’assessora Claudia Gabellini.",
+    "Soltanto a quel punto si entrerà nella fase di sperimentazione, durante la quale il nuovo sistema comincerà a essere testato prima di arrivare alla piena operatività."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
   },
   {
    "id": "6562bb3f08ed",
