@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
- "updated": "2026-12-28T11:26:59.890335+00:00",
+ "updated": "2026-12-28T22:25:53.076869+00:00",
  "articles": [
   {
    "id": "a9812eb3d683",
@@ -125,6 +125,28 @@ window.NEWS_DATA = {
     "L’AI sta già cambiando le regole dell’automazione degli edifici.",
     "Particolarmente significativo è quanto emerso in occasione di Proptech Connect: alcuni operatori del real estate hanno manifestato l’ambizione di “riscrivere completamente da zero le regole della building automation”, sviluppando piattaforme di automazione a partire dall’intelligenza artificiale.",
     "In tutto questo percorso evolutivo, che spazia dalla diffusione della building automation all’impiego dell’intelligenza artificiale in edilizia, occorre poter contare su figure professionali adeguatamente formate, oltre che sull’alfabetizzazione degli utenti finali, ovvero di chi abita gli edifici."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "6e0769f0de5a",
+   "title": "Top 10 Smart Lighting Companies for Modern Smart Buildings",
+   "title_original": "Top 10 Smart Lighting Companies for Modern Smart Buildings",
+   "url": "https://market.us/press-release/top-10-smart-lighting-companies/",
+   "source": "market",
+   "date": "2026-12-28T03:49:00+00:00",
+   "added": "2026-12-28T22:25:53.076869+00:00",
+   "image": "https://market.us/wp-content/uploads/2026/12/Smart-Lighting-Market-Infographic-e1798457748854.png",
+   "summary": [
+    "Home ➤ Press Releases ➤ Top 10 Smart Lighting Companies for Modern Smart Buildings The global smart lighting market is moving from conventional LED replacement toward connected, automated and data-enabled lighting systems.",
+    "However, these figures do not represent smart-lighting revenue.",
+    "Its Lightcloud platform adds wireless control, scheduling, occupancy sensing and energy-management functions to compatible lighting installations, supporting retrofit and new-building projects."
    ],
    "refs": [],
    "categories": [
