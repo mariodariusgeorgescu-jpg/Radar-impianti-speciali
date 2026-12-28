@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-27T19:44:50.152436+00:00",
+ "updated": "2026-12-28T01:04:08.120158+00:00",
  "articles": [
+  {
+   "id": "7fe431f1e886",
+   "title": "Controllo accessi: tra sicurezza, governance e compliance",
+   "title_original": "Controllo accessi: tra sicurezza, governance e compliance",
+   "url": "https://www.secsolution.com/notizia.asp?id=22319&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-28T01:04:08.120158+00:00",
+   "added": "2026-12-28T01:04:08.120158+00:00",
+   "image": "https://www.secsolution.com/pict/news/22319.jpg",
+   "summary": [
+    "A cambiare è ciò che accade quando si apre.",
+    "Oggi, un semplice gesto – avvicinare uno smartphone a un lettore o autenticarsi con una credenziale digitale – mette in moto un ecosistema di tecnologie che coinvolge cloud, Internet of Things, intelligenza artificiale e piattaforme di cybersecurity.",
+    "Il controllo accessi non è più soltanto una barriera fisica: è diventato uno dei principali punti di connessione tra sicurezza, governance e compliance.",
+    "Per proseguire la lettura dell’articolo di Annalisa Coviello, questo è il link La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "c5be65086306",
+   "title": "APP for security: il cliente contesta l’impianto? L’installatore deve poter dimostrare che cosa ha realizzato",
+   "title_original": "APP for security: il cliente contesta l’impianto? L’installatore deve poter dimostrare che cosa ha realizzato",
+   "url": "https://www.secsolution.com/notizia.asp?id=22342&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-28T01:04:08.120158+00:00",
+   "added": "2026-12-28T01:04:08.120158+00:00",
+   "image": "https://www.secsolution.com/pict/news/22342.jpg",
+   "summary": [
+    "Un impianto di sicurezza non finisce con la consegna al cliente.",
+    "Nel tempo può essere modificato, integrato, manomesso o semplicemente utilizzato in modo diverso da quanto previsto.",
+    "E quando nasce una contestazione, l'installatore può trovarsi nella condizione di dover ricostruire che cosa aveva effettivamente realizzato, quali componenti aveva installato e quali indicazioni aveva fornito.",
+    "APP for security, nasce per documentare oggi per non dover ricostruire domani."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "31e6d3243d5c",
    "title": "Panduit TX6-ER: connessioni Ethernet e PoE fino a 150 metri",
@@ -20,6 +66,50 @@
    ],
    "categories": [
     "cablaggio"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "6771ec942e02",
+   "title": "Cervere, Bilancio 2027-2029: 110 mila Euro per la videosorveglianza e 500 mila per piazza San Sebastiano",
+   "title_original": "Cervere, Bilancio 2027-2029: 110 mila Euro per la videosorveglianza e 500 mila per piazza San Sebastiano",
+   "url": "https://www.lafedelta.it/news/attualita/207735/cervere-bilancio-2027-2029-110-mila-euro-per-la-videosorveglianza-e-500-mila-per-piazza-san-sebastiano.html",
+   "source": "La Fedeltà",
+   "date": "2026-12-27T03:29:00+00:00",
+   "added": "2026-12-28T01:04:08.120158+00:00",
+   "image": "https://lafedelta.cdn.m33cloud.com/resizer/600/315/true/2026_04_20/Comune_di_Cervere_Corrado_Marchisio-1776677807377.jpg--cervere__bilancio_2027_2029__110_mila_euro_per_la_videosorveglianza_e_500_mila_per_piazza_san_sebastiano.jpg?1787667936000",
+   "summary": [
+    "Sono alcuni degli elementi del Bilancio di previsione 2027-2029 approvato dal Consiglio comunale di Cervere nella seduta di martedì 22 dicembre, insieme a una serie di aggiornamenti dei regolamenti comunali.",
+    "L’investimento complessivo è di 124 mila Euro, con una quota di 57 mila Euro prevista sul bilancio 2027.",
+    "Sul fronte delle entrate tributarie, il Comune conferma per il 2027 le aliquote Imu già in vigore nel 2026 e negli anni precedenti.",
+    "Approvato inoltre, con la deliberazione numero 32, il nuovo regolamento del Canone unico patrimoniale."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "8f1945583867",
+   "title": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "title_original": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "url": "https://www.msn.com/it-it/tecnologia/hardware-e-dispositivi/cinque-varchi-elettronici-per-controllare-gli-accessi-in-arrivo-le-nuove-telecamere/ar-AA2kp35k",
+   "source": "Il Resto del Carlino on MSN",
+   "date": "2026-12-26T21:05:15+00:00",
+   "added": "2026-12-28T01:04:08.120158+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.Lfzv8PyPNWdULpCXkb6Jpw&pid=News",
+   "summary": [
+    "L’intervento riguarda alcuni punti della città: piazza Nettuno, via Bovio, via Curiel, via Rossini e piazza Giardini De Amicis.",
+    "La macchina organizzativa si è già messa in moto, nel 2027 si entra nel ..."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
    ],
    "is_norm": false,
    "lang": "it",
