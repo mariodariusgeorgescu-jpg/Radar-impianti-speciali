@@ -1,6 +1,139 @@
 window.NEWS_DATA = {
- "updated": "2026-12-28T01:04:08.120158+00:00",
+ "updated": "2026-12-28T11:26:59.890335+00:00",
  "articles": [
+  {
+   "id": "a9812eb3d683",
+   "title": "AVE: domotica e controllo accessi per una casa e un B&B ad Alba Adriatica",
+   "title_original": "AVE: domotica e controllo accessi per una casa e un B&B ad Alba Adriatica",
+   "url": "https://www.impiantinews.it/elettro/realizzazioni/ave-domotica-e-controllo-accessi-per-una-casa-e-un-bb-ad-alba-adriatica/",
+   "source": "Impianti News",
+   "date": "2026-12-28T10:33:33+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/COVER-supervisore-touch-alluminio.jpg",
+   "summary": [
+    "Home » AVE: domotica e controllo accessi per una casa e un B&B ad Alba Adriatica Le soluzioni AVE trasformano un edificio che ospita un’abitazione privata e il B&B Room47 ad Alba Adriatica in un ambiente smart, grazie all’integrazione di domotica, videocitofonia IP, controllo accessi e gestione intelligente dei consumi.",
+    "Nella rinomata località balneare di Alba Adriatica, sulla costa teramana, sorge un edificio che ospita sia un’abitazione privata sia il B&B Room47.",
+    "In questo contesto, dove accoglienza e qualità della vita sono elementi centrali, le soluzioni tecnologiche AVE hanno permesso di realizzare un impianto evoluto, capace di coniugare comfort, sicurezza e semplicità d’uso."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione",
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "3ff843dc480e",
+   "title": "La sfida della protezione dei dati nascosti rappresentata dalla divulgazione delle telecamere a circuito chiuso",
+   "title_original": "The hidden data-protection challenge of CCTV disclosure",
+   "url": "https://securityjournaluk.com/data-protection-challenge-of-cctv-disclosure/",
+   "source": "Security Journal UK",
+   "date": "2026-12-28T08:30:00+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://securityjournaluk.com/wp-content/uploads/2026/12/The-hidden-data-protection-challenge-of-CCTV-disclosure.jpg",
+   "summary": [
+    "Phil Davies, direttore di SEiNG, di Alert Data, spiega perché consegnare i filmati delle telecamere a circuito chiuso sembra semplice, ma farlo legalmente raramente lo è Un cliente scivola nella corsia di un supermercato e il suo assicuratore chiede il filmato.",
+    "Nessuno di loro fa parte del reclamo, ma tutti hanno diritti di protezione dei dati e l’organizzazione che preme “export” è responsabile di assicurarsi che tali diritti sopravvivano alla divulgazione.",
+    "L’Information Commissioner’s Office (ICO) è stato esplicito da tempo sul fatto che gli operatori CCTV devono applicare la minimizzazione dei dati a tutto ciò che divulgano.",
+    "Questa cifra abbraccia i reclami sulla protezione dei dati in generale, non la CCTV nello specifico, ma indica un pubblico più consapevole dei propri diritti e più disposto a presentare un reclamo quando ritiene che tali diritti non siano stati rispettati."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "en",
+   "translated": true
+  },
+  {
+   "id": "e96cc77e8e78",
+   "title": "Sicurezza fisica 2027: 5 tendenze che cambieranno il modo di proteggere persone e infrastrutture",
+   "title_original": "Sicurezza fisica 2027: 5 tendenze che cambieranno il modo di proteggere persone e infrastrutture",
+   "url": "https://automazione-plus.it/sicurezza-fisica-2027-5-tendenze-che-cambieranno-il-modo-di-proteggere-persone-e-infrastrutture_177859/",
+   "source": "Automazione Plus",
+   "date": "2026-12-28T07:49:03+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://automazione-plus.it/wp-content/uploads/sites/3/2026/12/web_commend_security-management-150x150.jpg",
+   "summary": [
+    "Le infrastrutture sono sempre più digitalizzate, le normative europee introducono nuovi requisiti di security e accessibilità, mentre l’intelligenza artificiale (IA) apre interessanti prospettive nella gestione delle attività quotidiane delle centrali operative.",
+    "La direttiva NIS2 e il Cyber Resilience Act (CRA), i cui obblighi di segnalazione delle vulnerabilità si applicano da settembre 2026 e le cui principali disposizioni saranno applicabili da dicembre 2027, avranno un peso crescente nelle scelte di investimento, soprattutto da parte dei gestori di infrastrutture critiche."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0e3a52f07faf",
+   "title": "Sistema di continuità outdoor da palo per la videosorveglianza in ciclo lampione",
+   "title_original": "Sistema di continuità outdoor da palo per la videosorveglianza in ciclo lampione",
+   "url": "https://www.impiantinews.it/elettro/professione/sistema-di-continuita-outdoor-da-palo-per-la-videosorveglianza-in-ciclo-lampione/",
+   "source": "Impianti News",
+   "date": "2026-12-28T06:00:57+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/sell_in_Microset_10_26_2-e1797419430683.jpg",
+   "summary": [
+    "Home » Sistema di continuità outdoor da palo per la videosorveglianza in ciclo lampione Progettato per applicazioni di videosorveglianza urbana e stradale, COMBY CAB integra alimentazione, continuità operativa e monitoraggio remoto in un’unica soluzione outdoor: un sistema pensato per garantire il funzionamento h24 degli apparati alimentati da linee di pubblica illuminazione.",
+    "Il COMBY CAB di Microset, nelle versioni da 12 V, 24 V, 48 V, è un sistema completo di alimentatore di continuità con uscita DC stabilizzata in cabinet da esterno progettato per alimentare i sistemi di videosorveglianza urbana e stradale in ciclo lampione."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "0bbab87bc72d",
+   "title": "La videosorveglianza per l’ecosistema smart home",
+   "title_original": "La videosorveglianza per l’ecosistema smart home",
+   "url": "https://www.impiantinews.it/sicurezza/prodotti/la-videosorveglianza-per-lecosistema-smart-home/",
+   "source": "Impianti News",
+   "date": "2026-12-28T06:00:06+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/Apertura_telecamere-gamma_6_26.png",
+   "summary": [
+    "Il denominatore delle nuove telecamere Homematic IP è l’integrazione nell’o­monima piattaforma: gestione tramite un’unica app, inserimento nel sistema di allarme e un’architettura di sicurezza condivisa con il resto dell’ecosistema.",
+    "La nuova gamma di telecamere estende l’ecosistema alla vide­osorveglianza e alla videoco­municazione con sei modelli: due da interno, tre da esterno (uno a batteria, uno motoriz­zato e uno con luce integrata) e un video-campanello.",
+    "Il tratto distintivo della nuova gamma è l’integrazione della videosorveglianza nell’ecosi­stema Homematic IP.",
+    "L’audio è semiduplex sulle telecamere e full duplex sul video-campanello."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "fb9c9e911733",
+   "title": "Building automation, come l’AI può riscrivere le regole degli edifici",
+   "title_original": "Building automation, come l’AI può riscrivere le regole degli edifici",
+   "url": "https://elettricomagazine.it/blog/building-automation-come-ai-riscrivere-regole-edifici/",
+   "source": "Elettricomagazine",
+   "date": "2026-12-28T04:22:00+00:00",
+   "added": "2026-12-28T11:26:59.890335+00:00",
+   "image": "https://elettricomagazine.it/wp-content/uploads/2026/12/building-automation-intelligenza-artificiale-edifici.jpg",
+   "summary": [
+    "L’AI sta già cambiando le regole dell’automazione degli edifici.",
+    "Particolarmente significativo è quanto emerso in occasione di Proptech Connect: alcuni operatori del real estate hanno manifestato l’ambizione di “riscrivere completamente da zero le regole della building automation”, sviluppando piattaforme di automazione a partire dall’intelligenza artificiale.",
+    "In tutto questo percorso evolutivo, che spazia dalla diffusione della building automation all’impiego dell’intelligenza artificiale in edilizia, occorre poter contare su figure professionali adeguatamente formate, oltre che sull’alfabetizzazione degli utenti finali, ovvero di chi abita gli edifici."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "7fe431f1e886",
    "title": "Controllo accessi: tra sicurezza, governance e compliance",
