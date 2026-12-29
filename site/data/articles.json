@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-29T17:14:51.820153+00:00",
+ "updated": "2026-12-29T23:35:36.644325+00:00",
  "articles": [
+  {
+   "id": "ac69c8c5e360",
+   "title": "T-SEC: sistema antintrusione perimetrale per recinzioni",
+   "title_original": "T-SEC: sistema antintrusione perimetrale per recinzioni",
+   "url": "https://www.secsolution.com/tecnologia.asp?id=22232&c=5",
+   "source": "SecSolution",
+   "date": "2026-12-29T23:35:36.644325+00:00",
+   "added": "2026-12-29T23:35:36.644325+00:00",
+   "image": "https://www.secsolution.com/pict/news/22232.jpg",
+   "summary": [
+    "Macs è il sistema di antintrusione perimetrale per recinzioni metalliche rigide, semirigide e a rete magliata.",
+    "Sfruttando la tecnologia MEMS e grazie ad un sofisticato algoritmo proprietario, Macs è in grado di rilevare qualsiasi tentativo di scavalcamento, garantendo al tempo stesso elevata immunità nei confronti di eventi climatici avversi.",
+    "Ad esempio pioggia, vento, presenza di vegetazione, strade, ferrovie o macchinari situati nelle vicinanze della recinzione e azioni umane non assimilabili allo scavalcamento.",
+    "La flessibilità e la facilità di installazione e programmazione rendono il sistema MACS particolarmente adatto a recinzioni estese di qualsiasi dimensione e complessità."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "06e7db9e1ea2",
    "title": "Sesto san Giovanni, completato l’affidamento dei lavori per l’ampliamento e l’aggiornamento della rete di…",
