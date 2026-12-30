@@ -1,6 +1,51 @@
 window.NEWS_DATA = {
- "updated": "2026-12-29T23:35:36.644325+00:00",
+ "updated": "2026-12-30T06:22:00.200071+00:00",
  "articles": [
+  {
+   "id": "768eb453bd1b",
+   "title": "L’incremento di efficienza energetica degli edifici in Europa",
+   "title_original": "L’incremento di efficienza energetica degli edifici in Europa",
+   "url": "https://www.impiantinews.it/rci/attualita/lincremento-di-efficienza-energetica-degli-edifici-in-europa/",
+   "source": "Impianti News",
+   "date": "2026-12-30T06:00:39+00:00",
+   "added": "2026-12-30T06:22:00.200071+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/AdobeStock_715558199_29192462_View-e1797582830184.jpeg",
+   "summary": [
+    "Le principali attività di ristrutturazione contemplate dall’indicatore utilizzato da Eurostat sono: I dati rilevati mostrano che, nel 2025, il 23,9% della popolazione dell’Unione europea viveva in un’abitazione in cui l’efficienza energetica era stata migliorata nel suddetto periodo di cinque anni.",
+    "Le percentuali più elevate di persone residenti in abitazioni con un’incrementata efficienza energetica sono state registrate nei Paesi Bassi (60,5%), in Danimarca (34,0%), in Francia e in Slovenia (entrambe al 33,3%).",
+    "Le percentuali più basse si sono registrate in Grecia (9,5%), a Malta (7,8%) e in Italia (2,6%)."
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "a165e0f78272",
+   "title": "Davvero la tecnologia rende tutti installatori?",
+   "title_original": "Davvero la tecnologia rende tutti installatori?",
+   "url": "https://www.impiantinews.it/sicurezza/professione/davvero-la-tecnologia-rende-tutti-installatori/",
+   "source": "Impianti News",
+   "date": "2026-12-30T06:00:21+00:00",
+   "added": "2026-12-30T06:22:00.200071+00:00",
+   "image": "https://static.tecnichenuove.it/impiantinews/2026/12/AdobeStock_1813777503_36707541_View-scaled-e1797585925222.jpeg",
+   "summary": [
+    "È vero che l’evoluzione tecnologica ha reso notevolmente più facile l’installazione degli impianti di allarme intrusione.",
+    "La domanda, quindi, non è soltanto se oggi sia più facile installare un impianto di al­larme.",
+    "Anche l’ampliamento di un sistema esistente può diven­tare più semplice: aggiungere un dispositivo, associarlo alla centrale e configurarne le di­verse funzioni può richiedere un impegno decisamente in­feriore rispetto a quello neces­sario per realizzare un nuovo collegamento cablato.",
+    "Un sistema facile da installare può essere un ottimo sistema."
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "ac69c8c5e360",
    "title": "T-SEC: sistema antintrusione perimetrale per recinzioni",
@@ -303,6 +348,27 @@ window.NEWS_DATA = {
    "source": "Il Resto del Carlino on MSN",
    "date": "2026-12-26T21:05:15+00:00",
    "added": "2026-12-28T01:04:08.120158+00:00",
+   "image": "https://www.bing.com/th?id=ONUT.Lfzv8PyPNWdULpCXkb6Jpw&pid=News",
+   "summary": [
+    "L’intervento riguarda alcuni punti della città: piazza Nettuno, via Bovio, via Curiel, via Rossini e piazza Giardini De Amicis.",
+    "La macchina organizzativa si è già messa in moto, nel 2027 si entra nel ..."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "1859c2199cae",
+   "title": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "title_original": "Cinque varchi elettronici per controllare gli accessi: in arrivo le nuove telecamere",
+   "url": "https://www.msn.com/it-it/notizie/other/cinque-varchi-elettronici-per-controllare-gli-accessi-in-arrivo-le-nuove-telecamere/ar-AA2kp35k",
+   "source": "Il Resto del Carlino on MSN",
+   "date": "2026-12-26T21:05:15+00:00",
+   "added": "2026-12-30T06:22:00.200071+00:00",
    "image": "https://www.bing.com/th?id=ONUT.Lfzv8PyPNWdULpCXkb6Jpw&pid=News",
    "summary": [
     "L’intervento riguarda alcuni punti della città: piazza Nettuno, via Bovio, via Curiel, via Rossini e piazza Giardini De Amicis.",
