@@ -1,6 +1,34 @@
 window.NEWS_DATA = {
- "updated": "2026-12-31T06:17:33.602957+00:00",
+ "updated": "2026-12-31T17:10:10.585256+00:00",
  "articles": [
+  {
+   "id": "3936dfe7d1cc",
+   "title": "Norme armonizzate Regolamento macchine (UE) 2023/1230 (RM)",
+   "title_original": "Norme armonizzate Regolamento macchine (UE) 2023/1230 (RM)",
+   "url": "https://www.certifico.com/marcatura-ce/norme-armonizzate-click/norme-armonizzate-regolamento-macchine-ue-2023-1230-rm",
+   "source": "Certifico",
+   "date": "2026-12-31T06:54:40+00:00",
+   "added": "2026-12-31T17:10:10.585256+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/Norme_armonizzate_regolamento_macchine_.png",
+   "summary": [
+    "Con la Decisione di esecuzione (UE) 2023/2813 del 16 dicembre 2026, in GU L 2026/2813 del 31.12.2026, è pubblicato il primo elenco delle norme armonizzate relativo alle norme armonizzate per le macchine redatte a sostegno del regolamento (UE) 2023/1230 del Parlamento europeo e del Consiglio.",
+    "EN 528:2021+A1:2022Trasloelevatori - Requisiti di sicurezza per macchine S/R la presente norma armonizzata non conferisce una presunzione di conformità ai requisiti essenziali di sicurezza e di tutela della salute di cui ai seguenti punti dell'allegato III del regolamento (UE) 2023/1230: 1.1.6."
+   ],
+   "refs": [
+    "regolamento (UE) 2023/1230",
+    "EN 1846-3:2026",
+    "EN 1915-2:2026",
+    "EN 12312-20:2026",
+    "EN 13001-3-6:2026",
+    "EN 13135:2026"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "768eb453bd1b",
    "title": "L’incremento di efficienza energetica degli edifici in Europa",
