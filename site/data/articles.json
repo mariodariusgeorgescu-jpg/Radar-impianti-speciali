@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-31T17:10:10.585256+00:00",
+ "updated": "2026-12-31T23:35:35.306236+00:00",
  "articles": [
+  {
+   "id": "08aabf9493f5",
+   "title": "Controllo accessi: se il badge e’ lo smartphone",
+   "title_original": "Controllo accessi: se il badge e’ lo smartphone",
+   "url": "https://www.secsolution.com/notizia.asp?id=22321&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-31T23:35:35.306236+00:00",
+   "added": "2026-12-31T23:35:35.306236+00:00",
+   "image": "https://www.secsolution.com/pict/news/22321.jpg",
+   "summary": [
+    "Lo smartphone al posto del badge o del transponder.",
+    "Credenziali digitali invece di carte plastiche e PIN. Possibilità per il lettore che presiede il varco di leggerlo sia a contatto che a prossimità (tecnologie NFC, QR Code) oppure a distanza (BLE).",
+    "Nei sistemi elettronici di controllo accessi è sempre più diffuso l’impiego dei dispositivi mobili (cellulari, smartwatch, tablet ecc.) in sostituzione del badge fisico.",
+    "La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "antintrusione"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "4898d8c1db67",
+   "title": "Sicurezza integrata: cresce la protezione tecnologica delle poste italiane",
+   "title_original": "Sicurezza integrata: cresce la protezione tecnologica delle poste italiane",
+   "url": "https://www.secsolution.com/notizia.asp?id=22291&c=1",
+   "source": "SecSolution",
+   "date": "2026-12-31T23:35:35.306236+00:00",
+   "added": "2026-12-31T23:35:35.306236+00:00",
+   "image": "https://www.secsolution.com/pict/news/22291.jpg",
+   "summary": [
+    "La protezione delle infrastrutture aperte al pubblico richiede oggi un approccio sempre più integrato, capace di combinare monitoraggio remoto, sistemi antintrusione e difese fisiche avanzate.",
+    "Ne è un esempio il modello adottato da una delle principali reti postali italiane, che ha progressivamente rafforzato i propri dispositivi di sicurezza per tutelare sedi operative, sportelli automatici e utenti.",
+    "Sul territorio di Gorizia e provincia decine di uffici, ATM e strutture di servizio sono protetti da una rete composta da telecamere, impianti antintrusione e sistemi di videosorveglianza collegati a una centrale operativa.",
+    "Accanto ai tradizionali sistemi di videosorveglianza, trovano oggi spazio soluzioni dedicate alla protezione degli sportelli automatici e degli apparati più esposti ai tentativi di manomissione o attacco."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "3936dfe7d1cc",
    "title": "Norme armonizzate Regolamento macchine (UE) 2023/1230 (RM)",
