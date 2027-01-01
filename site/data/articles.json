@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:35:35.306236+00:00",
+ "updated": "2027-01-01T06:51:09.266610+00:00",
  "articles": [
   {
    "id": "08aabf9493f5",
@@ -68,6 +68,27 @@
     "EN 13001-3-6:2026",
     "EN 13135:2026"
    ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "2307a930b543",
+   "title": "Edifici tutelati: proroga adeguamento antincendio",
+   "title_original": "Edifici tutelati: proroga adeguamento antincendio",
+   "url": "https://www.certifico.com/prevenzione-incendi/news-prevenzioni-incendi/edifici-tutelati-proroga-adeguamento-antincendio",
+   "source": "Certifico",
+   "date": "2026-12-31T04:58:25+00:00",
+   "added": "2027-01-01T06:51:09.266610+00:00",
+   "image": "https://www.certifico.com/images/content/2026/12/Edifici%20tutelati_proroga%20adeguamento%20antincendio.png",
+   "summary": [
+    "Timeline delle proroghe del termine per adeguamento alle norme di prevenzione degli edifici tutelati (tutti istituti MIC, luoghi della cultura e sedi, nonche' nelle sedi degli altri Ministeri soggetti PI - vedi a seguire quali sono i beni culturali e gli Istituti e luoghi della cultura) di cui al decreto legislativo 22 gennaio 2004, n. 42.",
+    "Decreto-Legge 31 dicembre 2026 n. 244 (GU n.303 del 31.12.2026) / Milleproroghe 2027 Art. 7 (Proroga di termini in materie di competenza del Ministero della cultura) 4."
+   ],
+   "refs": [],
    "categories": [
     "antincendio"
    ],
