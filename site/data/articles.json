@@ -1,6 +1,53 @@
 {
- "updated": "2027-01-01T17:22:37.304515+00:00",
+ "updated": "2027-01-01T23:35:20.882066+00:00",
  "articles": [
+  {
+   "id": "edf091836049",
+   "title": "Efficienza energetica, i guardiani invisibili sono dati e algoritmi",
+   "title_original": "Efficienza energetica, i guardiani invisibili sono dati e algoritmi",
+   "url": "https://www.secsolution.com/notizia.asp?id=22322&c=1",
+   "source": "SecSolution",
+   "date": "2027-01-01T23:35:20.882066+00:00",
+   "added": "2027-01-01T23:35:20.882066+00:00",
+   "image": "https://www.secsolution.com/pict/news/22322.jpg",
+   "summary": [
+    "Dalla gestione intelligente degli edifici all’intelligenza artificiale, dai sistemi predittivi ai digital twin: le nuove tecnologie offrono alle aziende strumenti sempre più evoluti per controllare i consumi e contenere la spesa energetica.",
+    "Un mercato in crescita, nel quale l’investimento non riguarda soltanto gli impianti, ma anche software, sensoristica e capacità di analisi.",
+    "Per proseguire la lettura dell’articolo di Annalisa Coviello, questo è il link La cybersicurezza dei sistemi di videosorveglianza Corso riconosciuto da TÜV Italia Corsi in programmazione riconosciuti per il mantenimento e la preparazione alla certificazione TÜV Italia Scenari, tecnologia e formazione sulla sicurezza in formato audio"
+   ],
+   "refs": [],
+   "categories": [
+    "bms"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "e624716baae0",
+   "title": "ANTINCENDIO NEGLI EDIFICI STORICI TUTELATI: PROROGATO AL 31 DICEMBRE 2027 IL TERMINE PER L’ADEGUAMENTO",
+   "title_original": "ANTINCENDIO NEGLI EDIFICI STORICI TUTELATI: PROROGATO AL 31 DICEMBRE 2027 IL TERMINE PER L’ADEGUAMENTO",
+   "url": "https://www.donnegeometra.it/portfolio/antincendio-negli-edifici-storici-tutelati-prorogato-al-31-dicembre-2027-il-termine-per-ladeguamento",
+   "source": "donnegeometra",
+   "date": "2027-01-01T10:03:00+00:00",
+   "added": "2027-01-01T23:35:20.882066+00:00",
+   "image": "https://www.donnegeometra.it/wp-content/uploads/2027/01/Designer-2027-01-01T185606.243-1024x683.png",
+   "summary": [
+    "Il Decreto Milleproroghe 2027 concede un ulteriore anno per completare gli interventi di adeguamento antincendio negli immobili sottoposti a tutela e negli istituti e luoghi della cultura.",
+    "La proroga riguarda le strutture interessate dalle procedure di prevenzione incendi previste dal D.P.R. 151/2011, ma non elimina gli obblighi di sicurezza e di gestione del rischio.",
+    "Con la pubblicazione del decreto-legge 31 dicembre 2026, n. 244, nella Gazzetta Ufficiale n. 303 del 31 dicembre 2026, è stato prorogato al 31 dicembre 2027 il termine per l’attuazione delle misure di adeguamento antincendio negli immobili storici tutelati e negli istituti e luoghi della cultura individuati dalla normativa.",
+    "Il nuovo termine del 31 dicembre 2027 non deve essere interpretato come una sospensione generalizzata degli obblighi di prevenzione incendi."
+   ],
+   "refs": [
+    "D.Lgs. 42/2004"
+   ],
+   "categories": [
+    "antincendio"
+   ],
+   "is_norm": true,
+   "lang": "it",
+   "translated": false
+  },
   {
    "id": "08aabf9493f5",
    "title": "Controllo accessi: se il badge e’ lo smartphone",
@@ -2394,6 +2441,28 @@
     "I tre Comuni figurano nella graduatoria definitiva approvata con decreto ministeriale del 3 dicembre 2026, nell’ambito del programma di cofinanziamento destinato a rafforzare la sicurezza urbana e la prevenzione dei reati.",
     "A comunicarlo è il prefetto di Napoli, Michele Di Bari, che ha reso noto l’esito della procedura rivolta ai Comuni dell’area metropolitana.",
     "Le telecamere potranno rappresentare uno strumento di supporto alle forze dell’ordine nelle attività di prevenzione e nelle indagini, oltre a svolgere una funzione deterrente contro furti, vandalismi e fenomeni di microcriminalità."
+   ],
+   "refs": [],
+   "categories": [
+    "tvcc"
+   ],
+   "is_norm": false,
+   "lang": "it",
+   "translated": false
+  },
+  {
+   "id": "5d516c40143c",
+   "title": "Finanziati impianti di videosorveglianza per tre Comuni del Napoletano",
+   "title_original": "Finanziati impianti di videosorveglianza per tre Comuni del Napoletano",
+   "url": "https://www.ansa.it/campania/notizie/2026/12/12/finanziati-impianti-di-videosorveglianza-per-tre-comuni-del-napoletano_b5136861-0b2e-4787-bfff-7c278b72648f.html",
+   "source": "ANSA",
+   "date": "2026-12-12T03:27:00+00:00",
+   "added": "2027-01-01T23:35:20.882066+00:00",
+   "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/66cd3a5800f66ed155dcb24eff76f14d.jpg",
+   "summary": [
+    "Approvati i finanziamenti per i progetti di videosorveglianza per tre comuni dell'area metropolitana di Napoli: Massa Lubrense, San Paolo Bel Sito e Casola di Napoli.",
+    "E' il prefetto di Napoli, Michele di Bari, a rendere noto che con decreto del ministro dell'Interno, il 3 dicembre è stata approvata la graduatoria definitiva dei progetti presentati dai Comuni per la realizzazione di sistemi di videosorveglianza cofinanziati dallo stesso ministero, finalizzati a rafforzare la sicurezza urbana e prevenire i reati sul territorio.",
+    "L'installazione di sistemi di videosorveglianza, oltre ad uno scopo repressivo, assolve ad una funzione deterrente, efficace contro i reati comuni come furti, vandalismi e atti di microcriminalità, che hanno un forte impatto sulla qualità della vita delle comunità."
    ],
    "refs": [],
    "categories": [
